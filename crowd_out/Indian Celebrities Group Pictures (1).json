@@ -1,0 +1,131 @@
+{
+  "image": "Indian Celebrities Group Pictures (1).jpeg",
+  "faces": [
+    {
+      "box": [
+        -11.406944274902344,
+        11.827985763549805,
+        20.486604690551758,
+        47.95781326293945
+      ],
+      "det_prob": 0.9999244213104248,
+      "pred_label": "nagarjuna",
+      "cosine": 0.6554368734359741,
+      "second_label": "soumithra_chatterjee",
+      "second_cosine": 0.5916801691055298,
+      "final_label": "nagarjuna"
+    },
+    {
+      "box": [
+        27.944063186645508,
+        35.571983337402344,
+        45.280757904052734,
+        60.478946685791016
+      ],
+      "det_prob": 0.9993898868560791,
+      "pred_label": "katrina_kaif",
+      "cosine": 0.684754490852356,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.6767357587814331,
+      "final_label": "katrina_kaif"
+    },
+    {
+      "box": [
+        66.75763702392578,
+        43.37620544433594,
+        83.34478759765625,
+        67.260009765625
+      ],
+      "det_prob": 0.9993276596069336,
+      "pred_label": "tenniskrishna",
+      "cosine": 0.6648780107498169,
+      "second_label": "trisha",
+      "second_cosine": 0.6503686904907227,
+      "final_label": "tenniskrishna"
+    },
+    {
+      "box": [
+        208.87339782714844,
+        42.23375701904297,
+        223.63507080078125,
+        60.81269836425781
+      ],
+      "det_prob": 0.9989080429077148,
+      "pred_label": "sailendra_mukherjee",
+      "cosine": 0.7417365312576294,
+      "second_label": "anr",
+      "second_cosine": 0.7334505915641785,
+      "final_label": "sailendra_mukherjee"
+    },
+    {
+      "box": [
+        133.76171875,
+        45.27058410644531,
+        147.550537109375,
+        64.09706115722656
+      ],
+      "det_prob": 0.9990414977073669,
+      "pred_label": "rakhee_gulzar",
+      "cosine": 0.603140652179718,
+      "second_label": "leelavathi",
+      "second_cosine": 0.5938007235527039,
+      "final_label": "rakhee_gulzar"
+    },
+    {
+      "box": [
+        109.89910125732422,
+        58.21987533569336,
+        123.45513916015625,
+        76.02503204345703
+      ],
+      "det_prob": 0.9987998008728027,
+      "pred_label": "innocent",
+      "cosine": 0.7311186194419861,
+      "second_label": "venkatesh",
+      "second_cosine": 0.729902982711792,
+      "final_label": "innocent"
+    },
+    {
+      "box": [
+        84.15811157226562,
+        62.23777389526367,
+        97.34902954101562,
+        80.10163116455078
+      ],
+      "det_prob": 0.9995880722999573,
+      "pred_label": "ramya_krishna",
+      "cosine": 0.7059223055839539,
+      "second_label": "suryakantham",
+      "second_cosine": 0.6882783770561218,
+      "final_label": "ramya_krishna"
+    },
+    {
+      "box": [
+        165.30328369140625,
+        34.055084228515625,
+        178.5239715576172,
+        51.00625228881836
+      ],
+      "det_prob": 0.999338686466217,
+      "pred_label": "hrithik_roshan",
+      "cosine": 0.6552528738975525,
+      "second_label": "pavithralokesh",
+      "second_cosine": 0.6234442591667175,
+      "final_label": "hrithik_roshan"
+    },
+    {
+      "box": [
+        185.65548706054688,
+        54.5831184387207,
+        198.6952667236328,
+        71.1193618774414
+      ],
+      "det_prob": 0.8875205516815186,
+      "pred_label": "annapoorna",
+      "cosine": 0.7843316197395325,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.7121796607971191,
+      "final_label": "annapoorna"
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+{
+  "aamair_khan": {
+    "precision": 0.7,
+    "recall": 0.7129629629629629,
+    "f1-score": 0.7064220183486238,
+    "support": 108.0
+  },
+  "aarthi": {
+    "precision": 0.4264705882352941,
+    "recall": 0.6444444444444445,
+    "f1-score": 0.5132743362831859,
+    "support": 45.0
+  },
+  "abhay": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1-score": 0.6666666666666666,
+    "support": 3.0
+  },
+  "abhay_deol": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "adil_hussain": {
+    "precision": 0.6923076923076923,
+    "recall": 0.9,
+    "f1-score": 0.782608695652174,
+    "support": 10.0
+  },
+  "aditi": {
+    "precision": 0.14285714285714285,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.23529411764705882,
+    "support": 3.0
+  },
+  "aisvarrya": {
+    "precision": 0.07407407407407407,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.13333333333333333,
+    "support": 3.0
+  },
+  "ajay_devgn": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "akshay_kumar": {
+    "precision": 0.7692307692307693,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.7142857142857143,
+    "support": 105.0
+  },
+  "akshaye_khanna": {
+    "precision": 0.6923076923076923,
+    "recall": 1.0,
+    "f1-score": 0.8181818181818182,
+    "support": 9.0
+  },
+  "ali": {
+    "precision": 0.5344827586206896,
+    "recall": 0.543859649122807,
+    "f1-score": 0.5391304347826087,
+    "support": 57.0
+  },
+  "ambresh": {
+    "precision": 0.5909090909090909,
+    "recall": 0.43333333333333335,
+    "f1-score": 0.5,
+    "support": 60.0
+  },
+  "amitabh_bachchan": {
+    "precision": 0.6219512195121951,
+    "recall": 0.6538461538461539,
+    "f1-score": 0.6375,
+    "support": 78.0
+  },
+  "amjad_khan": {
+    "precision": 0.42857142857142855,
+    "recall": 1.0,
+    "f1-score": 0.6,
+    "support": 6.0
+  },
+  "amol_palekar": {
+    "precision": 0.875,
+    "recall": 1.0,
+    "f1-score": 0.9333333333333333,
+    "support": 7.0
+  },
+  "amole_gupte": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1-score": 0.8888888888888888,
+    "support": 8.0
+  },
+  "amrish_puri": {
+    "precision": 0.7567567567567568,
+    "recall": 0.8115942028985508,
+    "f1-score": 0.7832167832167832,
+    "support": 69.0
+  },
+  "anil_kapoor": {
+    "precision": 0.7938144329896907,
+    "recall": 0.6875,
+    "f1-score": 0.7368421052631579,
+    "support": 112.0
+  },
+  "annapoorna": {
+    "precision": 0.42857142857142855,
+    "recall": 0.4125,
+    "f1-score": 0.42038216560509556,
+    "support": 80.0
+  },
+  "annu_kapoor": {
+    "precision": 0.5555555555555556,
+    "recall": 0.5555555555555556,
+    "f1-score": 0.5555555555555556,
+    "support": 9.0
+  },
+  "anr": {
+    "precision": 0.7619047619047619,
+    "recall": 0.1702127659574468,
+    "f1-score": 0.2782608695652174,
+    "support": 94.0
+  },
+  "anupam_kher": {
+    "precision": 0.7972972972972973,
+    "recall": 0.855072463768116,
+    "f1-score": 0.8251748251748252,
+    "support": 69.0
+  },
+  "anushka_shetty": {
+    "precision": 0.7142857142857143,
+    "recall": 0.625,
+    "f1-score": 0.6666666666666666,
+    "support": 8.0
+  },
+  "arshad_warsi": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8888888888888888,
+    "support": 9.0
+  },
+  "aruna_irani": {
+    "precision": 0.35,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.4827586206896552,
+    "support": 9.0
+  },
+  "ashish_vidyarthi": {
+    "precision": 0.7777777777777778,
+    "recall": 0.7,
+    "f1-score": 0.7368421052631579,
+    "support": 10.0
+  },
+  "ashwath": {
+    "precision": 0.35714285714285715,
+    "recall": 0.4444444444444444,
+    "f1-score": 0.39603960396039606,
+    "support": 45.0
+  },
+  "asrani": {
+    "precision": 0.875,
+    "recall": 1.0,
+    "f1-score": 0.9333333333333333,
+    "support": 7.0
+  },
+  "atul_kulkarni": {
+    "precision": 0.5,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.6086956521739131,
+    "support": 9.0
+  },
+  "avinash": {
+    "precision": 0.5517241379310345,
+    "recall": 0.6153846153846154,
+    "f1-score": 0.5818181818181818,
+    "support": 52.0
+  },
+  "ayusha": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 3.0
+  },
+  "ayushmann_khurrana": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 9.0
+  },
+  "babu_mohan": {
+    "precision": 0.6179775280898876,
+    "recall": 0.7432432432432432,
+    "f1-score": 0.6748466257668712,
+    "support": 74.0
+  },
+  "balakrishna": {
+    "precision": 0.4727272727272727,
+    "recall": 0.5909090909090909,
+    "f1-score": 0.5252525252525253,
+    "support": 44.0
+  },
+  "bhanupriya": {
+    "precision": 0.6521739130434783,
+    "recall": 0.26785714285714285,
+    "f1-score": 0.379746835443038,
+    "support": 56.0
+  },
+  "bharathi": {
+    "precision": 0.4461538461538462,
+    "recall": 0.37662337662337664,
+    "f1-score": 0.4084507042253521,
+    "support": 77.0
+  },
+  "boman_irani": {
+    "precision": 0.7454545454545455,
+    "recall": 0.7735849056603774,
+    "f1-score": 0.7592592592592593,
+    "support": 53.0
+  },
+  "brahmanandam": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6086956521739131,
+    "f1-score": 0.6363636363636364,
+    "support": 115.0
+  },
+  "chinoy": {
+    "precision": 0.16666666666666666,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.26666666666666666,
+    "support": 3.0
+  },
+  "chiranjeevi": {
+    "precision": 0.6153846153846154,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7272727272727273,
+    "support": 9.0
+  },
+  "chunky_panday": {
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1-score": 0.6,
+    "support": 8.0
+  },
+  "cochinhaneefa": {
+    "precision": 0.34782608695652173,
+    "recall": 0.1702127659574468,
+    "f1-score": 0.22857142857142856,
+    "support": 47.0
+  },
+  "danny_denzongpa": {
+    "precision": 0.3,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.41379310344827586,
+    "support": 9.0
+  },
+  "darsheel_safary": {
+    "precision": 0.7272727272727273,
+    "recall": 1.0,
+    "f1-score": 0.8421052631578947,
+    "support": 8.0
+  },
+  "deepika_padukone": {
+    "precision": 0.7,
+    "recall": 0.875,
+    "f1-score": 0.7777777777777778,
+    "support": 8.0
+  },
+  "deepti_naval": {
+    "precision": 0.7142857142857143,
+    "recall": 1.0,
+    "f1-score": 0.8333333333333334,
+    "support": 10.0
+  },
+  "dev_anand": {
+    "precision": 0.6153846153846154,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7272727272727273,
+    "support": 9.0
+  },
+  "dharmendra": {
+    "precision": 0.6363636363636364,
+    "recall": 0.7,
+    "f1-score": 0.6666666666666666,
+    "support": 10.0
+  },
+  "dileep": {
+    "precision": 0.4090909090909091,
+    "recall": 0.54,
+    "f1-score": 0.46551724137931033,
+    "support": 50.0
+  },
+  "dilip_kumar": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "dimple_kapadia": {
+    "precision": 0.7272727272727273,
+    "recall": 1.0,
+    "f1-score": 0.8421052631578947,
+    "support": 8.0
+  },
+  "dr_rajkumar": {
+    "precision": 0.6330275229357798,
+    "recall": 0.7040816326530612,
+    "f1-score": 0.6666666666666666,
+    "support": 98.0
+  },
+  "dwarkish": {
+    "precision": 0.4567901234567901,
+    "recall": 0.6271186440677966,
+    "f1-score": 0.5285714285714286,
+    "support": 59.0
+  },
+  "farhan_akhtar": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7619047619047619,
+    "support": 9.0
+  },
+  "farida_jalal": {
+    "precision": 0.7452830188679245,
+    "recall": 0.7314814814814815,
+    "f1-score": 0.7383177570093458,
+    "support": 108.0
+  },
+  "farooq_shaikh": {
+    "precision": 0.9,
+    "recall": 1.0,
+    "f1-score": 0.9473684210526315,
+    "support": 9.0
+  },
+  "girish_karnad": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8888888888888888,
+    "support": 9.0
+  },
+  "govinda": {
+    "precision": 0.875,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.8235294117647058,
+    "support": 9.0
+  },
+  "gulshan_grover": {
+    "precision": 0.3888888888888889,
+    "recall": 0.875,
+    "f1-score": 0.5384615384615384,
+    "support": 8.0
+  },
+  "hrithik_roshan": {
+    "precision": 0.8585858585858586,
+    "recall": 0.8173076923076923,
+    "f1-score": 0.8374384236453202,
+    "support": 104.0
+  },
+  "huma_qureshi": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "innocent": {
+    "precision": 0.5285714285714286,
+    "recall": 0.4457831325301205,
+    "f1-score": 0.48366013071895425,
+    "support": 83.0
+  },
+  "irrfan_khan": {
+    "precision": 0.6428571428571429,
+    "recall": 1.0,
+    "f1-score": 0.782608695652174,
+    "support": 9.0
+  },
+  "jagadeesh": {
+    "precision": 0.6578947368421053,
+    "recall": 0.625,
+    "f1-score": 0.6410256410256411,
+    "support": 80.0
+  },
+  "jagapathi_babu": {
+    "precision": 0.8117647058823529,
+    "recall": 0.7752808988764045,
+    "f1-score": 0.7931034482758621,
+    "support": 89.0
+  },
+  "jagathi": {
+    "precision": 0.3333333333333333,
+    "recall": 0.15384615384615385,
+    "f1-score": 0.21052631578947367,
+    "support": 52.0
+  },
+  "jamuna": {
+    "precision": 0.5360824742268041,
+    "recall": 0.6341463414634146,
+    "f1-score": 0.5810055865921788,
+    "support": 82.0
+  },
+  "jaspal_bhatti": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1-score": 0.7272727272727273,
+    "support": 8.0
+  },
+  "jaya_bhaduri": {
+    "precision": 0.5857142857142857,
+    "recall": 0.6029411764705882,
+    "f1-score": 0.5942028985507246,
+    "support": 68.0
+  },
+  "jayaprakash": {
+    "precision": 0.7169811320754716,
+    "recall": 0.4523809523809524,
+    "f1-score": 0.5547445255474452,
+    "support": 84.0
+  },
+  "jayram": {
+    "precision": 0.5074626865671642,
+    "recall": 0.5074626865671642,
+    "f1-score": 0.5074626865671642,
+    "support": 67.0
+  },
+  "jeetendra": {
+    "precision": 0.6428571428571429,
+    "recall": 1.0,
+    "f1-score": 0.782608695652174,
+    "support": 9.0
+  },
+  "jimmy_sheirgill": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "johnny_lever": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8421052631578947,
+    "support": 9.0
+  },
+  "jose_prakash": {
+    "precision": 0.6142857142857143,
+    "recall": 0.8269230769230769,
+    "f1-score": 0.7049180327868853,
+    "support": 52.0
+  },
+  "k_viswanath": {
+    "precision": 0.5245901639344263,
+    "recall": 0.64,
+    "f1-score": 0.5765765765765766,
+    "support": 50.0
+  },
+  "kader_khan": {
+    "precision": 0.8181818181818182,
+    "recall": 1.0,
+    "f1-score": 0.9,
+    "support": 9.0
+  },
+  "kajal_agarwal": {
+    "precision": 0.72,
+    "recall": 0.7714285714285715,
+    "f1-score": 0.7448275862068966,
+    "support": 70.0
+  },
+  "kajol": {
+    "precision": 0.8977272727272727,
+    "recall": 0.79,
+    "f1-score": 0.8404255319148937,
+    "support": 100.0
+  },
+  "kalki_koechlin": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 10.0
+  },
+  "kamal_haasan": {
+    "precision": 0.75,
+    "recall": 0.9,
+    "f1-score": 0.8181818181818182,
+    "support": 10.0
+  },
+  "kangana_ranaut": {
+    "precision": 0.8181818181818182,
+    "recall": 1.0,
+    "f1-score": 0.9,
+    "support": 9.0
+  },
+  "kareena_kapoor": {
+    "precision": 0.7407407407407407,
+    "recall": 0.7317073170731707,
+    "f1-score": 0.7361963190184049,
+    "support": 82.0
+  },
+  "karuna_benerjee": {
+    "precision": 0.6923076923076923,
+    "recall": 0.8372093023255814,
+    "f1-score": 0.7578947368421053,
+    "support": 43.0
+  },
+  "katrina_kaif": {
+    "precision": 0.7010309278350515,
+    "recall": 0.8292682926829268,
+    "f1-score": 0.7597765363128491,
+    "support": 82.0
+  },
+  "kavya_madhavan": {
+    "precision": 0.625,
+    "recall": 0.625,
+    "f1-score": 0.625,
+    "support": 48.0
+  },
+  "kay_kay_menon": {
+    "precision": 0.5384615384615384,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.6363636363636364,
+    "support": 9.0
+  },
+  "konkona_sen_sharma": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8421052631578947,
+    "support": 9.0
+  },
+  "kota_srinivasarao": {
+    "precision": 0.5789473684210527,
+    "recall": 0.6,
+    "f1-score": 0.5892857142857143,
+    "support": 55.0
+  },
+  "kulbhushan_kharbanda": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7619047619047619,
+    "support": 9.0
+  },
+  "lakshmidevi": {
+    "precision": 0.4444444444444444,
+    "recall": 0.18181818181818182,
+    "f1-score": 0.25806451612903225,
+    "support": 44.0
+  },
+  "lara_dutta": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 9.0
+  },
+  "leelavathi": {
+    "precision": 0.48,
+    "recall": 0.26666666666666666,
+    "f1-score": 0.34285714285714286,
+    "support": 45.0
+  },
+  "loknath": {
+    "precision": 0.36764705882352944,
+    "recall": 0.49019607843137253,
+    "f1-score": 0.42016806722689076,
+    "support": 51.0
+  },
+  "m_s_narayana": {
+    "precision": 0.47761194029850745,
+    "recall": 0.463768115942029,
+    "f1-score": 0.47058823529411764,
+    "support": 69.0
+  },
+  "madhabi_mukherjee": {
+    "precision": 0.9512195121951219,
+    "recall": 0.975,
+    "f1-score": 0.9629629629629629,
+    "support": 40.0
+  },
+  "madhavan": {
+    "precision": 0.7837837837837838,
+    "recall": 0.7945205479452054,
+    "f1-score": 0.7891156462585034,
+    "support": 73.0
+  },
+  "madhu": {
+    "precision": 0.4583333333333333,
+    "recall": 0.5689655172413793,
+    "f1-score": 0.5076923076923077,
+    "support": 58.0
+  },
+  "madhura": {
+    "precision": 0.2857142857142857,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.4,
+    "support": 3.0
+  },
+  "madhuri_dixit": {
+    "precision": 0.7647058823529411,
+    "recall": 0.7647058823529411,
+    "f1-score": 0.7647058823529411,
+    "support": 119.0
+  },
+  "mallikarjunrao": {
+    "precision": 0.4090909090909091,
+    "recall": 0.43902439024390244,
+    "f1-score": 0.4235294117647059,
+    "support": 41.0
+  },
+  "mammootty": {
+    "precision": 0.36363636363636365,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.5161290322580645,
+    "support": 9.0
+  },
+  "mammukoya": {
+    "precision": 0.5818181818181818,
+    "recall": 0.64,
+    "f1-score": 0.6095238095238096,
+    "support": 50.0
+  },
+  "mamootty": {
+    "precision": 0.4666666666666667,
+    "recall": 0.5283018867924528,
+    "f1-score": 0.49557522123893805,
+    "support": 53.0
+  },
+  "manoj_bajpayee": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8888888888888888,
+    "support": 9.0
+  },
+  "manoj_pahwa": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7619047619047619,
+    "support": 9.0
+  },
+  "meghana": {
+    "precision": 0.2857142857142857,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.4,
+    "support": 3.0
+  },
+  "mehmood": {
+    "precision": 0.75,
+    "recall": 0.42857142857142855,
+    "f1-score": 0.5454545454545454,
+    "support": 7.0
+  },
+  "mita_vashisht": {
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1-score": 0.6,
+    "support": 8.0
+  },
+  "mithun_chakraborty": {
+    "precision": 0.42105263157894735,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.5714285714285714,
+    "support": 9.0
+  },
+  "mohanlal": {
+    "precision": 0.7889908256880734,
+    "recall": 0.7678571428571429,
+    "f1-score": 0.7782805429864253,
+    "support": 112.0
+  },
+  "mohnish_bahl": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "f1-score": 0.8421052631578947,
+    "support": 10.0
+  },
+  "mukesh": {
+    "precision": 0.32653061224489793,
+    "recall": 0.36363636363636365,
+    "f1-score": 0.34408602150537637,
+    "support": 44.0
+  },
+  "mukesh_khanna": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "mukul_dev": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8421052631578947,
+    "support": 9.0
+  },
+  "nagarjuna": {
+    "precision": 0.44,
+    "recall": 0.24719101123595505,
+    "f1-score": 0.31654676258992803,
+    "support": 89.0
+  },
+  "nagarjuna_akkineni": {
+    "precision": 0.30434782608695654,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.4375,
+    "support": 9.0
+  },
+  "nana_patekar": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 9.0
+  },
+  "nandita_das": {
+    "precision": 0.7692307692307693,
+    "recall": 1.0,
+    "f1-score": 0.8695652173913043,
+    "support": 10.0
+  },
+  "nargis": {
+    "precision": 0.7777777777777778,
+    "recall": 0.875,
+    "f1-score": 0.8235294117647058,
+    "support": 8.0
+  },
+  "naseeruddin_shah": {
+    "precision": 0.75,
+    "recall": 0.9,
+    "f1-score": 0.8181818181818182,
+    "support": 10.0
+  },
+  "navin_nischol": {
+    "precision": 0.45454545454545453,
+    "recall": 0.625,
+    "f1-score": 0.5263157894736842,
+    "support": 8.0
+  },
+  "nawazuddin_siddiqui": {
+    "precision": 0.875,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.8235294117647058,
+    "support": 9.0
+  },
+  "nedumudi_venu": {
+    "precision": 0.5,
+    "recall": 0.625,
+    "f1-score": 0.5555555555555556,
+    "support": 40.0
+  },
+  "neeraj_kabi": {
+    "precision": 0.6363636363636364,
+    "recall": 0.7,
+    "f1-score": 0.6666666666666666,
+    "support": 10.0
+  },
+  "neha": {
+    "precision": 0.25,
+    "recall": 1.0,
+    "f1-score": 0.4,
+    "support": 3.0
+  },
+  "nirupa_roy": {
+    "precision": 0.6153846153846154,
+    "recall": 1.0,
+    "f1-score": 0.7619047619047619,
+    "support": 8.0
+  },
+  "ntr": {
+    "precision": 0.5844155844155844,
+    "recall": 0.6521739130434783,
+    "f1-score": 0.6164383561643836,
+    "support": 69.0
+  },
+  "om_puri": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1-score": 0.9333333333333333,
+    "support": 8.0
+  },
+  "pankaj_kapur": {
+    "precision": 0.9,
+    "recall": 1.0,
+    "f1-score": 0.9473684210526315,
+    "support": 9.0
+  },
+  "pankaj_tripathi": {
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.9411764705882353,
+    "support": 9.0
+  },
+  "paresh_raval": {
+    "precision": 0.7164179104477612,
+    "recall": 0.6956521739130435,
+    "f1-score": 0.7058823529411765,
+    "support": 69.0
+  },
+  "paresh_rawal": {
+    "precision": 0.7777777777777778,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.7777777777777778,
+    "support": 9.0
+  },
+  "pavithralokesh": {
+    "precision": 0.4,
+    "recall": 0.27906976744186046,
+    "f1-score": 0.3287671232876712,
+    "support": 43.0
+  },
+  "pawan_malhotra": {
+    "precision": 0.5333333333333333,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.6666666666666666,
+    "support": 9.0
+  },
+  "pooja_bhatt": {
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1-score": 0.8,
+    "support": 8.0
+  },
+  "prabhas": {
+    "precision": 0.5833333333333334,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.6666666666666666,
+    "support": 9.0
+  },
+  "prabhu_deva": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "prakash_raj": {
+    "precision": 0.7464788732394366,
+    "recall": 0.6309523809523809,
+    "f1-score": 0.6838709677419355,
+    "support": 84.0
+  },
+  "pran": {
+    "precision": 0.4375,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.56,
+    "support": 9.0
+  },
+  "prem_chopra": {
+    "precision": 0.4666666666666667,
+    "recall": 0.875,
+    "f1-score": 0.6086956521739131,
+    "support": 8.0
+  },
+  "prema": {
+    "precision": 0.4666666666666667,
+    "recall": 0.3181818181818182,
+    "f1-score": 0.3783783783783784,
+    "support": 66.0
+  },
+  "prema_nazir": {
+    "precision": 0.5818181818181818,
+    "recall": 0.4155844155844156,
+    "f1-score": 0.48484848484848486,
+    "support": 77.0
+  },
+  "priyanka_chopra": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1-score": 0.8888888888888888,
+    "support": 8.0
+  },
+  "raaj_kumar": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8421052631578947,
+    "support": 9.0
+  },
+  "radhika_apte": {
+    "precision": 0.6428571428571429,
+    "recall": 1.0,
+    "f1-score": 0.782608695652174,
+    "support": 9.0
+  },
+  "rahul_a": {
+    "precision": 0.42857142857142855,
+    "recall": 1.0,
+    "f1-score": 0.6,
+    "support": 3.0
+  },
+  "rahul_bose": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 10.0
+  },
+  "raj_babbar": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "raj_kapoor": {
+    "precision": 0.6428571428571429,
+    "recall": 1.0,
+    "f1-score": 0.782608695652174,
+    "support": 9.0
+  },
+  "rajat_kapoor": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.7619047619047619,
+    "support": 9.0
+  },
+  "rajath": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 3.0
+  },
+  "rajesh_khanna": {
+    "precision": 0.7787610619469026,
+    "recall": 0.6929133858267716,
+    "f1-score": 0.7333333333333333,
+    "support": 127.0
+  },
+  "rajinikanth": {
+    "precision": 0.7777777777777778,
+    "recall": 0.875,
+    "f1-score": 0.8235294117647058,
+    "support": 8.0
+  },
+  "rajit_kapoor": {
+    "precision": 0.7777777777777778,
+    "recall": 0.875,
+    "f1-score": 0.8235294117647058,
+    "support": 8.0
+  },
+  "rajkummar_rao": {
+    "precision": 0.9090909090909091,
+    "recall": 1.0,
+    "f1-score": 0.9523809523809523,
+    "support": 10.0
+  },
+  "rajpal_yadav": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8888888888888888,
+    "support": 9.0
+  },
+  "rakhee_gulzar": {
+    "precision": 0.7894736842105263,
+    "recall": 0.7317073170731707,
+    "f1-score": 0.759493670886076,
+    "support": 82.0
+  },
+  "ramana_reddy": {
+    "precision": 0.5423728813559322,
+    "recall": 0.5161290322580645,
+    "f1-score": 0.5289256198347108,
+    "support": 62.0
+  },
+  "ramaprabha": {
+    "precision": 0.43548387096774194,
+    "recall": 0.574468085106383,
+    "f1-score": 0.4954128440366973,
+    "support": 47.0
+  },
+  "ramesh_arvind": {
+    "precision": 0.5340909090909091,
+    "recall": 0.618421052631579,
+    "f1-score": 0.573170731707317,
+    "support": 76.0
+  },
+  "rameshbhatt": {
+    "precision": 0.16,
+    "recall": 0.08333333333333333,
+    "f1-score": 0.1095890410958904,
+    "support": 48.0
+  },
+  "ramya_krishna": {
+    "precision": 0.5675675675675675,
+    "recall": 0.23595505617977527,
+    "f1-score": 0.3333333333333333,
+    "support": 89.0
+  },
+  "ramya_krishnan": {
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1-score": 0.8,
+    "support": 8.0
+  },
+  "ranbir_kapoor": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 9.0
+  },
+  "randeep_hooda": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8421052631578947,
+    "support": 9.0
+  },
+  "rani_mukerji": {
+    "precision": 0.5384615384615384,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.6363636363636364,
+    "support": 9.0
+  },
+  "ranimukherji": {
+    "precision": 0.8181818181818182,
+    "recall": 0.627906976744186,
+    "f1-score": 0.7105263157894737,
+    "support": 86.0
+  },
+  "ranveer_singh": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "ranvir_shorey": {
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.9411764705882353,
+    "support": 9.0
+  },
+  "ratna_pathak_shah": {
+    "precision": 0.7777777777777778,
+    "recall": 0.875,
+    "f1-score": 0.8235294117647058,
+    "support": 8.0
+  },
+  "rekha": {
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1-score": 0.9230769230769231,
+    "support": 7.0
+  },
+  "relangi": {
+    "precision": 0.45901639344262296,
+    "recall": 0.4057971014492754,
+    "f1-score": 0.4307692307692308,
+    "support": 69.0
+  },
+  "richa_chadha": {
+    "precision": 0.8571428571428571,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.75,
+    "support": 9.0
+  },
+  "rimisen": {
+    "precision": 0.6923076923076923,
+    "recall": 0.675,
+    "f1-score": 0.6835443037974683,
+    "support": 40.0
+  },
+  "rishi_kapoor": {
+    "precision": 0.9125,
+    "recall": 0.9240506329113924,
+    "f1-score": 0.9182389937106918,
+    "support": 79.0
+  },
+  "riteish_deshmukh": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "f1-score": 0.7272727272727273,
+    "support": 10.0
+  },
+  "ritika": {
+    "precision": 0.038461538461538464,
+    "recall": 0.3333333333333333,
+    "f1-score": 0.06896551724137931,
+    "support": 3.0
+  },
+  "ritvik": {
+    "precision": 0.25,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.36363636363636365,
+    "support": 3.0
+  },
+  "sachin_khedekar": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "saeed_jaffrey": {
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "f1-score": 0.9411764705882353,
+    "support": 8.0
+  },
+  "saif_ali_khan": {
+    "precision": 0.9,
+    "recall": 1.0,
+    "f1-score": 0.9473684210526315,
+    "support": 9.0
+  },
+  "sailendra_mukherjee": {
+    "precision": 0.8,
+    "recall": 0.8372093023255814,
+    "f1-score": 0.8181818181818182,
+    "support": 43.0
+  },
+  "salman_khan": {
+    "precision": 0.8350515463917526,
+    "recall": 0.7363636363636363,
+    "f1-score": 0.782608695652174,
+    "support": 110.0
+  },
+  "sameer": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 3.0
+  },
+  "sanjay_dutt": {
+    "precision": 0.8181818181818182,
+    "recall": 1.0,
+    "f1-score": 0.9,
+    "support": 9.0
+  },
+  "sanjay_mishra": {
+    "precision": 0.7142857142857143,
+    "recall": 0.5555555555555556,
+    "f1-score": 0.625,
+    "support": 9.0
+  },
+  "savithri": {
+    "precision": 0.4,
+    "recall": 0.40625,
+    "f1-score": 0.40310077519379844,
+    "support": 64.0
+  },
+  "shabana_azmi": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8888888888888888,
+    "support": 9.0
+  },
+  "shah_rukh_khan": {
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1-score": 0.6,
+    "support": 8.0
+  },
+  "sharman_joshi": {
+    "precision": 0.9,
+    "recall": 1.0,
+    "f1-score": 0.9473684210526315,
+    "support": 9.0
+  },
+  "sharmila_tagore": {
+    "precision": 0.7848101265822784,
+    "recall": 0.6739130434782609,
+    "f1-score": 0.7251461988304093,
+    "support": 92.0
+  },
+  "sharukh_khan": {
+    "precision": 0.8,
+    "recall": 0.7102803738317757,
+    "f1-score": 0.7524752475247525,
+    "support": 107.0
+  },
+  "shashi_kapoor": {
+    "precision": 0.8181818181818182,
+    "recall": 1.0,
+    "f1-score": 0.9,
+    "support": 9.0
+  },
+  "shashikumar": {
+    "precision": 0.44,
+    "recall": 0.3283582089552239,
+    "f1-score": 0.37606837606837606,
+    "support": 67.0
+  },
+  "shilpa_shetty": {
+    "precision": 0.5416666666666666,
+    "recall": 0.6190476190476191,
+    "f1-score": 0.5777777777777777,
+    "support": 63.0
+  },
+  "shivaram": {
+    "precision": 0.25,
+    "recall": 0.125,
+    "f1-score": 0.16666666666666666,
+    "support": 48.0
+  },
+  "shobana": {
+    "precision": 0.45098039215686275,
+    "recall": 0.4107142857142857,
+    "f1-score": 0.42990654205607476,
+    "support": 56.0
+  },
+  "shreyas_talpade": {
+    "precision": 0.5625,
+    "recall": 1.0,
+    "f1-score": 0.72,
+    "support": 9.0
+  },
+  "shubh": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 3.0
+  },
+  "siddique": {
+    "precision": 0.6451612903225806,
+    "recall": 0.47058823529411764,
+    "f1-score": 0.54421768707483,
+    "support": 85.0
+  },
+  "simran": {
+    "precision": 0.6261682242990654,
+    "recall": 0.6146788990825688,
+    "f1-score": 0.6203703703703703,
+    "support": 109.0
+  },
+  "smita_patil": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1-score": 0.8888888888888888,
+    "support": 8.0
+  },
+  "soumithra_chatterjee": {
+    "precision": 0.47619047619047616,
+    "recall": 0.6976744186046512,
+    "f1-score": 0.5660377358490566,
+    "support": 43.0
+  },
+  "soumitra_chatterjee": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "soundarya": {
+    "precision": 0.7755102040816326,
+    "recall": 0.6129032258064516,
+    "f1-score": 0.6846846846846847,
+    "support": 124.0
+  },
+  "sridevi": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1-score": 0.9333333333333333,
+    "support": 8.0
+  },
+  "srihari": {
+    "precision": 0.65,
+    "recall": 0.5652173913043478,
+    "f1-score": 0.6046511627906976,
+    "support": 69.0
+  },
+  "sunil_shetty": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8,
+    "f1-score": 0.7619047619047619,
+    "support": 10.0
+  },
+  "sunny_deol": {
+    "precision": 0.6923076923076923,
+    "recall": 1.0,
+    "f1-score": 0.8181818181818182,
+    "support": 9.0
+  },
+  "suresh_gopi": {
+    "precision": 0.6,
+    "recall": 0.6885245901639344,
+    "f1-score": 0.6412213740458015,
+    "support": 61.0
+  },
+  "suryakantham": {
+    "precision": 0.5,
+    "recall": 0.5483870967741935,
+    "f1-score": 0.5230769230769231,
+    "support": 62.0
+  },
+  "svr": {
+    "precision": 0.5454545454545454,
+    "recall": 0.5142857142857142,
+    "f1-score": 0.5294117647058824,
+    "support": 70.0
+  },
+  "tabu": {
+    "precision": 0.9,
+    "recall": 0.9,
+    "f1-score": 0.9,
+    "support": 10.0
+  },
+  "tanikella_bharani": {
+    "precision": 0.5660377358490566,
+    "recall": 0.3448275862068966,
+    "f1-score": 0.42857142857142855,
+    "support": 87.0
+  },
+  "tenniskrishna": {
+    "precision": 0.2916666666666667,
+    "recall": 0.3181818181818182,
+    "f1-score": 0.30434782608695654,
+    "support": 44.0
+  },
+  "thilakan": {
+    "precision": 0.6081081081081081,
+    "recall": 0.703125,
+    "f1-score": 0.6521739130434783,
+    "support": 64.0
+  },
+  "tinnu_anand": {
+    "precision": 0.5454545454545454,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.6,
+    "support": 9.0
+  },
+  "trisha": {
+    "precision": 0.5555555555555556,
+    "recall": 0.45977011494252873,
+    "f1-score": 0.5031446540880503,
+    "support": 87.0
+  },
+  "umashri": {
+    "precision": 0.4,
+    "recall": 0.5490196078431373,
+    "f1-score": 0.4628099173553719,
+    "support": 51.0
+  },
+  "utpal_dutt": {
+    "precision": 0.23076923076923078,
+    "recall": 0.75,
+    "f1-score": 0.35294117647058826,
+    "support": 8.0
+  },
+  "vajramuni": {
+    "precision": 0.48,
+    "recall": 0.5106382978723404,
+    "f1-score": 0.4948453608247423,
+    "support": 47.0
+  },
+  "varun": {
+    "precision": 0.25,
+    "recall": 1.0,
+    "f1-score": 0.4,
+    "support": 3.0
+  },
+  "varun_dhawan": {
+    "precision": 0.6363636363636364,
+    "recall": 0.7777777777777778,
+    "f1-score": 0.7,
+    "support": 9.0
+  },
+  "venkatesh": {
+    "precision": 0.6857142857142857,
+    "recall": 0.5052631578947369,
+    "f1-score": 0.5818181818181818,
+    "support": 95.0
+  },
+  "vidya_balan": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.8,
+    "support": 9.0
+  },
+  "vinod_khanna": {
+    "precision": 0.6486486486486487,
+    "recall": 0.8,
+    "f1-score": 0.7164179104477612,
+    "support": 60.0
+  },
+  "vishnuvardhan": {
+    "precision": 0.5405405405405406,
+    "recall": 0.2597402597402597,
+    "f1-score": 0.3508771929824561,
+    "support": 77.0
+  },
+  "waheeda_rehman": {
+    "precision": 0.7272727272727273,
+    "recall": 0.8,
+    "f1-score": 0.7619047619047619,
+    "support": 10.0
+  },
+  "zarina_wahab": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1-score": 0.8571428571428571,
+    "support": 9.0
+  },
+  "zeenat_aman": {
+    "precision": 0.47058823529411764,
+    "recall": 1.0,
+    "f1-score": 0.64,
+    "support": 8.0
+  },
+  "accuracy": 0.6197788697788698,
+  "macro avg": {
+    "precision": 0.6400277799545624,
+    "recall": 0.7331377857984591,
+    "f1-score": 0.6656456056119403,
+    "support": 8140.0
+  },
+  "weighted avg": {
+    "precision": 0.6334645191445653,
+    "recall": 0.6197788697788698,
+    "f1-score": 0.6148949093854298,
+    "support": 8140.0
+  }
+}

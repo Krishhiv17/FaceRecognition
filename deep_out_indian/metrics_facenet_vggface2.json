@@ -1,0 +1,30 @@
+{
+  "backbone": "facenet_vggface2",
+  "flip_tta": true,
+  "results": {
+    "svm": {
+      "acc": 0.6170761670761671,
+      "prec": 0.6341430357585875,
+      "rec": 0.6170761670761671,
+      "f1": 0.610824193321329
+    },
+    "1nn": {
+      "acc": 0.6504914004914005,
+      "prec": 0.6577947562153509,
+      "rec": 0.6504914004914005,
+      "f1": 0.6512662243116631
+    }
+  },
+  "best_model": "facenet_vggface2+1NN",
+  "train_images": 32569,
+  "val_images": 8140,
+  "num_classes": 231,
+  "artifacts": {
+    "emb_train_npy": "deep_out_indian/emb_facenet_vggface2_train.npy",
+    "emb_val_npy": "deep_out_indian/emb_facenet_vggface2_val.npy",
+    "svm_pickle": "deep_out_indian/svm_facenet_vggface2.pkl",
+    "knn_pickle": "deep_out_indian/knn_facenet_vggface2.pkl",
+    "confusion_matrix_png": "deep_out_indian/confusion_matrix_facenet_vggface2.png",
+    "metrics_json": "deep_out_indian/metrics_facenet_vggface2.json"
+  }
+}

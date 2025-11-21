@@ -1,0 +1,75 @@
+{
+  "image": "Indian Actors Group Photo (4).jpg",
+  "faces": [
+    {
+      "box": [
+        467.5031433105469,
+        62.050987243652344,
+        510.36859130859375,
+        119.25019073486328
+      ],
+      "det_prob": 0.9999759197235107,
+      "pred_label": "rajesh_khanna",
+      "cosine": 0.6663586497306824,
+      "second_label": "madhavan",
+      "second_cosine": 0.6411231160163879,
+      "final_label": "rajesh_khanna"
+    },
+    {
+      "box": [
+        98.33200073242188,
+        41.272705078125,
+        140.3196563720703,
+        98.15058135986328
+      ],
+      "det_prob": 0.9998643398284912,
+      "pred_label": "sunil_shetty",
+      "cosine": 0.5652208924293518,
+      "second_label": "innocent",
+      "second_cosine": 0.548349142074585,
+      "final_label": "sunil_shetty"
+    },
+    {
+      "box": [
+        199.59864807128906,
+        91.55065155029297,
+        240.63162231445312,
+        146.43190002441406
+      ],
+      "det_prob": 0.9999960660934448,
+      "pred_label": "nawazuddin_siddiqui",
+      "cosine": 0.6410743594169617,
+      "second_label": "nawazuddin_siddiqui",
+      "second_cosine": 0.6304101347923279,
+      "final_label": "nawazuddin_siddiqui"
+    },
+    {
+      "box": [
+        379.9144287109375,
+        72.80668640136719,
+        420.3040466308594,
+        125.42533111572266
+      ],
+      "det_prob": 0.9990504384040833,
+      "pred_label": "paresh_rawal",
+      "cosine": 0.8717840313911438,
+      "second_label": "paresh_rawal",
+      "second_cosine": 0.8191030621528625,
+      "final_label": "paresh_rawal"
+    },
+    {
+      "box": [
+        306.0374450683594,
+        107.63139343261719,
+        343.8892822265625,
+        156.3129425048828
+      ],
+      "det_prob": 0.9999879598617554,
+      "pred_label": "jaya_bhaduri",
+      "cosine": 0.7658430337905884,
+      "second_label": "kavya_madhavan",
+      "second_cosine": 0.6673259735107422,
+      "final_label": "jaya_bhaduri"
+    }
+  ]
+}

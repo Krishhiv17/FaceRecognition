@@ -1,0 +1,504 @@
+image,face_idx,x1,y1,x2,y2,pred_label,cosine,second_label,second_cosine,final_label
+32811pitch-(8).jpg,0,298,216,389,340,varun_dhawan,0.6482829451560974,ntr,0.6141366362571716,varun_dhawan
+32811pitch-(8).jpg,1,519,49,610,168,anr,0.740305483341217,radhika_apte,0.7007095217704773,anr
+32811pitch-(8).jpg,2,652,45,738,166,ranveer_singh,0.766690194606781,ranveer_singh,0.7553990483283997,ranveer_singh
+32811pitch-(8).jpg,3,117,195,205,312,pankaj_tripathi,0.8157097101211548,pankaj_tripathi,0.8038576245307922,pankaj_tripathi
+32811pitch-(8).jpg,4,623,231,709,348,deepika_padukone,0.8137110471725464,deepika_padukone,0.7944058179855347,deepika_padukone
+32811pitch-(8).jpg,5,472,216,553,327,amitabh_bachchan,0.675637423992157,amitabh_bachchan,0.6308633089065552,amitabh_bachchan
+32811pitch-(8).jpg,6,61,26,131,125,siddique,0.625428318977356,rahul_a,0.6071523427963257,siddique
+32811pitch-(8).jpg,7,221,42,291,135,ayushmann_khurrana,0.7127421498298645,ayushmann_khurrana,0.6957609057426453,ayushmann_khurrana
+32811pitch-(8).jpg,8,320,63,391,150,katrina_kaif,0.6053080558776855,katrina_kaif,0.6031977534294128,katrina_kaif
+Bollywood Actors Group Photo (1).jpg,0,1064,257,1196,435,shashi_kapoor,0.6984435319900513,raj_kapoor,0.6913061738014221,shashi_kapoor
+Bollywood Actors Group Photo (1).jpg,1,701,530,817,682,rajesh_khanna,0.8889694213867188,rajesh_khanna,0.8273402452468872,rajesh_khanna
+Bollywood Actors Group Photo (1).jpg,2,27,517,139,672,mohnish_bahl,0.7842900156974792,madhavan,0.7735920548439026,mohnish_bahl
+Bollywood Actors Group Photo (1).jpg,3,680,794,791,940,raj_kapoor,0.7763152718544006,raj_kapoor,0.7631741762161255,raj_kapoor
+Bollywood Actors Group Photo (1).jpg,4,509,766,622,906,dev_anand,0.7361376881599426,dev_anand,0.7189305424690247,dev_anand
+Bollywood Actors Group Photo (1).jpg,5,879,776,981,904,prakash_raj,0.7162984013557434,pran,0.7024636268615723,prakash_raj
+Bollywood Actors Group Photo (1).jpg,6,522,486,618,614,anupam_kher,0.6904500722885132,anupam_kher,0.6537403464317322,anupam_kher
+Bollywood Actors Group Photo (1).jpg,7,767,246,861,375,vinod_khanna,0.8224081993103027,vinod_khanna,0.8222052454948425,vinod_khanna
+Bollywood Actors Group Photo (1).jpg,8,374,765,466,882,raaj_kumar,0.875878095626831,raaj_kumar,0.837378978729248,raaj_kumar
+Bollywood Actors Group Photo (1).jpg,9,892,505,978,626,anil_kapoor,0.8608176112174988,anil_kapoor,0.8342055678367615,anil_kapoor
+Bollywood Actors Group Photo (1).jpg,10,224,238,307,354,akshay_kumar,0.7240461707115173,akshay_kumar,0.7236914038658142,akshay_kumar
+Bollywood Actors Group Photo (1).jpg,11,1025,768,1106,885,ajay_devgn,0.8596015572547913,ajay_devgn,0.8164398670196533,ajay_devgn
+Bollywood Actors Group Photo (1).jpg,12,621,232,703,347,sharukh_khan,0.7161589860916138,raj_kapoor,0.6804752945899963,sharukh_khan
+Bollywood Actors Group Photo (1).jpg,13,1072,484,1159,593,nagarjuna,0.7599250674247742,dwarkish,0.6935651898384094,nagarjuna
+Bollywood Actors Group Photo (1).jpg,14,218,778,302,886,aamair_khan,0.7379498481750488,jeetendra,0.7312171459197998,aamair_khan
+Bollywood Actors Group Photo (1).jpg,15,905,255,988,363,rishi_kapoor,0.8700565695762634,rishi_kapoor,0.8164383769035339,rishi_kapoor
+Bollywood Actors Group Photo (1).jpg,16,41,259,122,363,shah_rukh_khan,0.888491690158844,shah_rukh_khan,0.8698499798774719,shah_rukh_khan
+Bollywood Actors Group Photo (1).jpg,17,360,501,439,603,prakash_raj,0.7341938614845276,sunny_deol,0.7219905257225037,prakash_raj
+Bollywood Actors Group Photo (1).jpg,18,439,52,509,149,chiranjeevi,0.7958691716194153,chiranjeevi,0.7895937561988831,chiranjeevi
+Bollywood Actors Group Photo (1).jpg,19,188,505,261,598,shashi_kapoor,0.8594279885292053,shashi_kapoor,0.856174886226654,shashi_kapoor
+Bollywood Actors Group Photo (1).jpg,20,433,239,503,333,aamair_khan,0.7591848373413086,aamair_khan,0.7519034743309021,aamair_khan
+Bollywood Actors Group Photo (1).jpg,21,700,60,767,153,dharmendra,0.8443106412887573,dharmendra,0.8383405804634094,dharmendra
+Bollywood Actors Group Photo (1).jpg,22,943,27,1005,105,dilip_kumar,0.8165058493614197,dilip_kumar,0.7142521739006042,dilip_kumar
+Bollywood Actors Group Photo (1).jpg,23,53,769,114,847,hrithik_roshan,0.8581556081771851,hrithik_roshan,0.821602463722229,hrithik_roshan
+Bollywood Actors Group Photo (1).jpg,24,135,38,180,97,amitabh_bachchan,0.7603719830513,amitabh_bachchan,0.7407165169715881,amitabh_bachchan
+Bollywood Actors Group Photo (1).jpg,25,408,112,425,135,balakrishna,0.8784639239311218,jayram,0.875808596611023,balakrishna
+Bollywood Actors Group Photo (2).jpg,0,114,69,197,187,salman_khan,0.8430252075195312,salman_khan,0.8407877683639526,salman_khan
+Bollywood Actors Group Photo (2).jpg,1,439,86,527,191,mammootty,0.6671304702758789,tenniskrishna,0.6647850275039673,mammootty
+Bollywood Actors Group Photo (2).jpg,2,342,163,406,245,savithri,0.5743791460990906,ramesh_arvind,0.5591714978218079,savithri
+Bollywood Actors Group Photo (2).jpg,3,52,167,94,215,thilakan,0.7399818301200867,svr,0.724422812461853,thilakan
+Bollywood Actors Group Photo (3).jpg,0,293,38,351,118,shah_rukh_khan,0.7771340608596802,shah_rukh_khan,0.7535789608955383,shah_rukh_khan
+Bollywood Actors Group Photo (3).jpg,1,213,35,269,112,deepika_padukone,0.6437911987304688,deepika_padukone,0.5774503946304321,deepika_padukone
+Bollywood Actors Group Photo (3).jpg,2,506,38,560,113,jamuna,0.6314051151275635,jamuna,0.5635388493537903,jamuna
+Bollywood Actors Group Photo (3).jpg,3,134,24,186,101,kajal_agarwal,0.6271522641181946,katrina_kaif,0.5921229720115662,kajal_agarwal
+Bollywood Actors Group Photo (3).jpg,4,456,44,506,114,shobana,0.766447126865387,rimisen,0.7554605603218079,shobana
+Bollywood Actors Group Photo (3).jpg,5,572,39,625,105,anil_kapoor,0.767167329788208,chiranjeevi,0.7453212141990662,anil_kapoor
+Bollywood Actors Group Photo (3).jpg,6,388,217,438,286,vidya_balan,0.6164634823799133,madhuri_dixit,0.6062107682228088,vidya_balan
+Bollywood Actors Group Photo (3).jpg,7,162,219,211,288,madhuri_dixit,0.6815549731254578,smita_patil,0.6705949306488037,madhuri_dixit
+Bollywood Actors Group Photo (3).jpg,8,624,36,674,102,tanikella_bharani,0.805097222328186,tanikella_bharani,0.742917001247406,tanikella_bharani
+Bollywood Actors Group Photo (3).jpg,9,227,219,276,287,riteish_deshmukh,0.6639460325241089,nedumudi_venu,0.652737557888031,riteish_deshmukh
+Bollywood Actors Group Photo (3).jpg,10,68,30,115,96,randeep_hooda,0.5398322939872742,randeep_hooda,0.5371633768081665,randeep_hooda
+Bollywood Actors Group Photo (3).jpg,11,398,43,445,108,arshad_warsi,0.7513424158096313,arshad_warsi,0.7241374254226685,arshad_warsi
+Bollywood Actors Group Photo (3).jpg,12,442,216,491,279,ranimukherji,0.6235021352767944,tabu,0.620410144329071,ranimukherji
+Bollywood Actors Group Photo (3).jpg,13,60,213,106,277,savithri,0.5994102358818054,madhavan,0.5553388595581055,savithri
+Bollywood Actors Group Photo (3).jpg,14,15,25,60,89,pavithralokesh,0.6590966582298279,pavithralokesh,0.633350670337677,pavithralokesh
+Bollywood Actors Group Photo (3).jpg,15,502,221,548,283,ranimukherji,0.689060389995575,ranimukherji,0.6459413766860962,ranimukherji
+Bollywood Actors Group Photo (3).jpg,16,280,222,325,284,jaya_bhaduri,0.6742545962333679,kangana_ranaut,0.6724186539649963,jaya_bhaduri
+Bollywood Actors Group Photo (3).jpg,17,335,222,378,281,soundarya,0.6475508809089661,karuna_benerjee,0.6342459917068481,soundarya
+Bollywood Actors Group Photo (3).jpg,18,550,222,592,276,prema,0.6566647887229919,prema,0.6145229339599609,prema
+Bollywood Actors Group Photo (3).jpg,19,114,228,154,283,rekha,0.8371477723121643,rekha,0.8165242075920105,rekha
+Bollywood Actors Group Photo (3).jpg,20,644,217,685,271,mammootty,0.6771767139434814,sailendra_mukherjee,0.6698280572891235,mammootty
+Bollywood Actors Group Photo (3).jpg,21,600,217,639,272,kareena_kapoor,0.6913296580314636,pavithralokesh,0.6793836951255798,kareena_kapoor
+Bollywood Actors Group Photo (4).jpg,0,714,179,782,267,ayusha,0.6367043852806091,ayusha,0.6125871539115906,ayusha
+Bollywood Actors Group Photo (4).jpg,1,195,146,257,231,akshay_kumar,0.8374961614608765,akshay_kumar,0.8037087917327881,akshay_kumar
+Bollywood Actors Group Photo (4).jpg,2,363,187,424,269,ranimukherji,0.6899535059928894,madhuri_dixit,0.6736733317375183,ranimukherji
+Bollywood Actors Group Photo (4).jpg,3,566,226,621,300,rimisen,0.6860307455062866,rimisen,0.6711964011192322,rimisen
+Bollywood Actors Group Photo (5).jpg,0,680,187,754,275,nana_patekar,0.6512612104415894,hrithik_roshan,0.6432152986526489,nana_patekar
+Bollywood Actors Group Photo (5).jpg,1,283,218,340,286,ranbir_kapoor,0.773781955242157,ranbir_kapoor,0.7605891823768616,ranbir_kapoor
+Bollywood Actors Group Photo (5).jpg,2,126,236,177,304,rajesh_khanna,0.6183406710624695,rajesh_khanna,0.5946404337882996,rajesh_khanna
+Bollywood Actors Group Photo (5).jpg,3,445,208,497,273,amitabh_bachchan,0.6647122502326965,rajesh_khanna,0.6624355316162109,amitabh_bachchan
+Bollywood Actors Group Photo (5).jpg,4,514,244,567,306,aarthi,0.6876351237297058,soundarya,0.6837782859802246,aarthi
+Bollywood Actors Group Photo (5).jpg,5,78,112,129,178,rajesh_khanna,0.6560600399971008,rajesh_khanna,0.6533259153366089,rajesh_khanna
+Bollywood Actors Group Photo (5).jpg,6,270,295,321,360,kalki_koechlin,0.8289035558700562,kalki_koechlin,0.7846875190734863,kalki_koechlin
+Bollywood Actors Group Photo (5).jpg,7,674,111,726,171,mohnish_bahl,0.5963836908340454,mohnish_bahl,0.5721830725669861,mohnish_bahl
+Bollywood Actors Group Photo (5).jpg,8,447,123,494,185,thilakan,0.6206983327865601,thilakan,0.6183714270591736,thilakan
+Bollywood Actors Group Photo (5).jpg,9,553,149,600,204,mithun_chakraborty,0.6952286958694458,rishi_kapoor,0.6618737578392029,mithun_chakraborty
+Bollywood Actors Group Photo (5).jpg,10,232,148,273,198,mukesh_khanna,0.636522650718689,mukesh_khanna,0.6028470396995544,mukesh_khanna
+Bollywood Actors Group Photo (5).jpg,11,514,103,554,153,anil_kapoor,0.7590727806091309,arshad_warsi,0.6858638525009155,anil_kapoor
+Bollywood Actors Group Photo (5).jpg,12,249,91,289,140,chunky_panday,0.6745785474777222,vinod_khanna,0.6433208584785461,chunky_panday
+Bollywood Actors Group Photo (5).jpg,13,321,79,358,129,deepika_padukone,0.6739269495010376,deepti_naval,0.6666802763938904,deepika_padukone
+Bollywood Actors Group Photo (6).jpg,0,932,202,1016,314,chiranjeevi,0.6202371120452881,prabhu_deva,0.5818372368812561,chiranjeevi
+Bollywood Actors Group Photo (6).jpg,1,758,252,823,338,paresh_raval,0.699752926826477,shreyas_talpade,0.6722836494445801,paresh_raval
+Bollywood Actors Group Photo (6).jpg,2,434,213,500,297,rishi_kapoor,0.5470022559165955,rajesh_khanna,0.5124526023864746,rishi_kapoor
+Bollywood Actors Group Photo (6).jpg,3,573,224,636,307,anil_kapoor,0.8358625173568726,anil_kapoor,0.8355839848518372,anil_kapoor
+Bollywood Actors Group Photo (6).jpg,4,59,202,117,277,amitabh_bachchan,0.751707136631012,amitabh_bachchan,0.7011632323265076,amitabh_bachchan
+Bollywood Actors Group Photo (6).jpg,5,323,238,377,311,madhuri_dixit,0.643007218837738,madhuri_dixit,0.6368197202682495,madhuri_dixit
+Bollywood Actors Group Photo (6).jpg,6,208,234,251,299,rajesh_khanna,0.71885746717453,rajesh_khanna,0.7053021788597107,rajesh_khanna
+Bollywood Actors Group Photo (7).jpg,0,224,38,294,136,akshay_kumar,0.7901155948638916,akshay_kumar,0.7896298766136169,akshay_kumar
+Bollywood Actors Group Photo (7).jpg,1,319,65,364,122,rakhee_gulzar,0.6913349628448486,bhanupriya,0.6752558350563049,rakhee_gulzar
+Bollywood Actors Group Photo (7).jpg,2,458,-11,502,44,kajal_agarwal,0.6454105377197266,kajal_agarwal,0.6403674483299255,kajal_agarwal
+Bollywood Actors Group Photo (7).jpg,3,16,18,57,73,rimisen,0.7980547547340393,rimisen,0.7844268679618835,rimisen
+Bollywood Actors Group Photo (8).jpg,0,133,199,229,337,ranbir_kapoor,0.7517424821853638,ranbir_kapoor,0.721893846988678,ranbir_kapoor
+Bollywood Actors Group Photo (8).jpg,1,344,44,422,170,tabu,0.7815905213356018,tabu,0.7740913033485413,tabu
+Bollywood Actors Group Photo (8).jpg,2,543,381,631,490,anil_kapoor,0.644511878490448,saif_ali_khan,0.6167401075363159,anil_kapoor
+Bollywood Actors Group Photo (8).jpg,3,-26,189,58,302,madhuri_dixit,0.7019500732421875,jaya_bhaduri,0.697387158870697,madhuri_dixit
+Bollywood Actors Group Photo (8).jpg,4,445,332,518,420,sharmila_tagore,0.5316386222839355,katrina_kaif,0.523640513420105,sharmila_tagore
+Bollywood Actors Group Photo (8).jpg,5,437,65,501,160,priyanka_chopra,0.6630401015281677,priyanka_chopra,0.6497151255607605,priyanka_chopra
+Bollywood Actors Group Photo (8).jpg,6,259,187,329,266,aamair_khan,0.7065984606742859,aamair_khan,0.6864205598831177,aamair_khan
+Bollywood Actors Group Photo (8).jpg,7,501,87,562,164,madhuri_dixit,0.6523398160934448,madhuri_dixit,0.6254054307937622,madhuri_dixit
+Bollywood Actors Group Photo (8).jpg,8,55,118,113,198,kangana_ranaut,0.6792895197868347,kangana_ranaut,0.6668490171432495,kangana_ranaut
+Bollywood Actors Group Photo (8).jpg,9,221,122,270,189,deepika_padukone,0.7125829458236694,deepika_padukone,0.6893637180328369,deepika_padukone
+Bollywood Actors Group Photo (8).jpg,10,112,58,159,118,anil_kapoor,0.6738143563270569,m_s_narayana,0.6646401286125183,anil_kapoor
+Bollywood Actors Group Photo (8).jpg,11,-5,106,39,163,rakhee_gulzar,0.6588590145111084,rakhee_gulzar,0.6528136730194092,rakhee_gulzar
+Bollywood Actors Group Photo (8).jpg,12,167,96,204,149,mallikarjunrao,0.6287432909011841,rajkummar_rao,0.6190973520278931,mallikarjunrao
+Bollywood Actors Group Photo (8).jpg,13,446,280,486,326,vishnuvardhan,0.6528462171554565,thilakan,0.6511287689208984,vishnuvardhan
+Bollywood Actors Group Photo (8).jpg,14,522,360,557,406,brahmanandam,0.700652539730072,rajit_kapoor,0.6624048948287964,brahmanandam
+Bollywood Actors Group Photo (9).jpg,0,469,432,534,519,suryakantham,0.6069766283035278,simran,0.6011036038398743,suryakantham
+Bollywood Actors Group Photo (9).jpg,1,662,35,726,118,riteish_deshmukh,0.6423294544219971,riteish_deshmukh,0.6407483816146851,riteish_deshmukh
+Bollywood Actors Group Photo (9).jpg,2,269,429,333,508,shobana,0.7105034589767456,kajal_agarwal,0.6640915870666504,shobana
+Bollywood Actors Group Photo (9).jpg,3,463,32,523,109,suryakantham,0.720094621181488,suryakantham,0.7080956697463989,suryakantham
+Bollywood Actors Group Photo (9).jpg,4,68,429,122,501,mammootty,0.6519379615783691,rishi_kapoor,0.6380211114883423,mammootty
+Bollywood Actors Group Photo (9).jpg,5,734,450,790,519,amjad_khan,0.704632043838501,rameshbhatt,0.6967179179191589,amjad_khan
+Bollywood Actors Group Photo (9).jpg,6,79,24,134,93,anil_kapoor,0.6742785573005676,anil_kapoor,0.6630630493164062,anil_kapoor
+Bollywood Actors Group Photo (9).jpg,7,609,495,659,562,jaya_bhaduri,0.6811552047729492,bhanupriya,0.6585943698883057,jaya_bhaduri
+Bollywood Actors Group Photo (9).jpg,8,616,427,667,491,shashikumar,0.667640745639801,tanikella_bharani,0.6534050107002258,shashikumar
+Bollywood Actors Group Photo (9).jpg,9,-13,431,31,495,babu_mohan,0.7490525841712952,babu_mohan,0.718296468257904,babu_mohan
+Bollywood Actors Group Photo (9).jpg,10,276,43,322,105,anil_kapoor,0.48941120505332947,anil_kapoor,0.4856107532978058,anil_kapoor
+Bollywood Actors Group Photo (9).jpg,11,30,-4,74,53,kajal_agarwal,0.7245036363601685,suryakantham,0.6654127836227417,kajal_agarwal
+Bollywood Actors Group Photo (9).jpg,12,182,-9,221,54,kareena_kapoor,0.6297003626823425,farida_jalal,0.6190807223320007,kareena_kapoor
+Bollywood Actors Group Photo (9).jpg,13,557,688,595,736,paresh_raval,0.7720490097999573,loknath,0.7590027451515198,paresh_raval
+Bollywood Actors Group Photo.jpeg,0,219,96,251,133,jagapathi_babu,0.73471599817276,anil_kapoor,0.7286854386329651,jagapathi_babu
+Bollywood Actors Group Photo.jpeg,1,27,32,54,67,mamootty,0.6167134642601013,mamootty,0.6167134642601013,mamootty
+Bollywood Actors Group Photo.jpeg,2,47,87,73,121,hrithik_roshan,0.6202237010002136,hrithik_roshan,0.6127954125404358,hrithik_roshan
+Bollywood Actors Group Photo.jpeg,3,93,52,116,82,suresh_gopi,0.6325438022613525,jagadeesh,0.6324647068977356,suresh_gopi
+Bollywood Actors Group Photo.jpeg,4,157,102,180,131,farida_jalal,0.6149742603302002,suryakantham,0.5988894104957581,farida_jalal
+Bollywood Actors Group Photo.jpeg,5,105,90,127,118,aarthi,0.6821606159210205,bharathi,0.6581158638000488,aarthi
+Bollywood Actors Group Photo.jpeg,6,180,56,200,84,annapoorna,0.6559633016586304,brahmanandam,0.6044713854789734,annapoorna
+Bollywood Actors Group Photo.jpeg,7,214,63,233,89,jaya_bhaduri,0.5943933129310608,sharmila_tagore,0.5699307918548584,jaya_bhaduri
+Bollywood Actors Group Photo.jpeg,8,134,60,153,85,sharukh_khan,0.6360539197921753,suryakantham,0.6235096454620361,sharukh_khan
+Bollywood Actors Group Photo.jpeg,9,115,16,135,40,cochinhaneefa,0.7318506836891174,siddique,0.7172328233718872,cochinhaneefa
+Bollywood Actors Group Photo.jpg,0,103,23,145,79,abhay_deol,0.7270569801330566,venkatesh,0.7090259790420532,abhay_deol
+Bollywood Actors Group Photo.jpg,1,206,19,242,69,ranbir_kapoor,0.8720775246620178,ranbir_kapoor,0.8418380618095398,ranbir_kapoor
+Bollywood Actors Group Photo.jpg,2,150,198,185,247,ritika,0.7562251091003418,jayaprakash,0.7430678009986877,ritika
+Bollywood Actors Group Photo.jpg,3,285,34,320,79,anil_kapoor,0.8084153532981873,anil_kapoor,0.7966796159744263,anil_kapoor
+Bollywood Actors Group Photo135.jpeg,0,157,181,236,288,madhavan,0.6337762475013733,dr_rajkumar,0.592106282711029,madhavan
+Bollywood Actors Group Photo135.jpeg,1,700,179,780,278,abhay_deol,0.7710814476013184,abhay_deol,0.6753842234611511,abhay_deol
+Bollywood Actors Group Photo135.jpeg,2,13,203,89,307,abhay_deol,0.7023600339889526,abhay_deol,0.6710382699966431,abhay_deol
+Bollywood Actors Group Photo135.jpeg,3,655,226,728,328,prakash_raj,0.6041471362113953,rajesh_khanna,0.5747596621513367,prakash_raj
+Bollywood Actors Group Photo135.jpeg,4,258,274,330,368,ranimukherji,0.753845751285553,amitabh_bachchan,0.6985304951667786,ranimukherji
+Bollywood Actors Group Photo135.jpeg,5,392,239,463,333,rakhee_gulzar,0.6088640093803406,waheeda_rehman,0.5892882943153381,rakhee_gulzar
+Bollywood Actors Group Photo135.jpeg,6,549,319,620,406,varun,0.6874388456344604,shreyas_talpade,0.6825340986251831,varun
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,0,1050,446,1165,600,mohanlal,0.6699361801147461,rajesh_khanna,0.6593819260597229,mohanlal
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,1,0,439,100,569,umashri,0.6280593872070312,zeenat_aman,0.6165390610694885,umashri
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,2,1211,250,1316,371,venkatesh,0.7117012739181519,jagadeesh,0.6904812455177307,venkatesh
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,3,312,489,409,619,simran,0.6479105949401855,simran,0.6383833289146423,simran
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,4,183,219,280,347,neha,0.6585862040519714,umashri,0.6570602059364319,neha
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,5,11,220,109,346,jamuna,0.650078296661377,neha,0.5393160581588745,jamuna
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,6,151,453,244,579,leelavathi,0.6793484091758728,suryakantham,0.6445209383964539,leelavathi
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,7,1090,28,1180,155,jagadeesh,0.6483731269836426,jagadeesh,0.6339077353477478,jagadeesh
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,8,244,84,340,201,paresh_raval,0.6784875988960266,aamair_khan,0.6754513382911682,paresh_raval
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,9,584,360,676,480,hrithik_roshan,0.6571913361549377,hrithik_roshan,0.6429663300514221,hrithik_roshan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,10,805,434,895,554,ramya_krishna,0.6115717887878418,konkona_sen_sharma,0.5996348857879639,ramya_krishna
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,11,750,109,837,229,sharukh_khan,0.6025403738021851,ashwath,0.5912657976150513,sharukh_khan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,12,859,249,947,363,jagadeesh,0.6511373519897461,leelavathi,0.6433731913566589,jagadeesh
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,13,28,29,122,136,madhavan,0.709080159664154,madhavan,0.7014952301979065,madhavan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,14,477,208,562,324,jagapathi_babu,0.6507208943367004,jagapathi_babu,0.6167452335357666,jagapathi_babu
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,15,448,384,534,496,tanikella_bharani,0.630811870098114,dwarkish,0.628318190574646,tanikella_bharani
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,16,511,628,599,737,jayaprakash,0.676296055316925,relangi,0.6449002623558044,jayaprakash
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,17,935,420,1020,530,trisha,0.6596519947052002,kajal_agarwal,0.644624650478363,trisha
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,18,333,198,416,309,umashri,0.6098228693008423,umashri,0.5757937431335449,umashri
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,19,737,265,821,372,ranimukherji,0.6568846106529236,neha,0.6059876084327698,ranimukherji
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,20,1033,225,1116,331,madhavan,0.6645482778549194,madhavan,0.6517077088356018,madhavan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,21,589,19,669,127,shubh,0.6163346171379089,rajkummar_rao,0.6084229946136475,shubh
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,22,925,60,1006,164,prabhu_deva,0.5878102779388428,ayushmann_khurrana,0.5706319808959961,prabhu_deva
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,23,445,69,526,168,madhavan,0.6716704964637756,brahmanandam,0.6662148833274841,madhavan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,24,374,33,444,128,kavya_madhavan,0.5863540172576904,rajesh_khanna,0.5841265320777893,kavya_madhavan
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,25,695,31,766,123,govinda,0.5696423053741455,randeep_hooda,0.5638115406036377,govinda
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,26,1060,31,1087,63,ambresh,0.5940893888473511,anil_kapoor,0.5932484865188599,ambresh
+Hrithik Roshan Mrunal Thakur NGO Meeting July 9 2019.jpg,27,101,720,119,743,k_viswanath,0.8027722239494324,mallikarjunrao,0.7850189208984375,k_viswanath
+Indian Actors Group Photo (1).jpeg,0,165,76,202,121,deepika_padukone,0.6628170609474182,deepika_padukone,0.6525399684906006,deepika_padukone
+Indian Actors Group Photo (1).jpeg,1,220,68,253,109,rakhee_gulzar,0.7528573274612427,rakhee_gulzar,0.7169629335403442,rakhee_gulzar
+Indian Actors Group Photo (1).jpeg,2,276,74,308,116,ayushmann_khurrana,0.6670240163803101,ambresh,0.6539730429649353,ayushmann_khurrana
+Indian Actors Group Photo (1).jpeg,3,8,60,40,99,priyanka_chopra,0.6958391070365906,priyanka_chopra,0.6770685911178589,priyanka_chopra
+Indian Actors Group Photo (1).jpeg,4,248,25,279,65,siddique,0.6891198754310608,siddique,0.6474921107292175,siddique
+Indian Actors Group Photo (1).jpeg,5,103,58,132,98,sunil_shetty,0.7102605700492859,svr,0.6993147730827332,sunil_shetty
+Indian Actors Group Photo (1).jpeg,6,135,45,164,84,shabana_azmi,0.6286801695823669,rakhee_gulzar,0.5496448278427124,shabana_azmi
+Indian Actors Group Photo (1).jpeg,7,60,48,88,84,sharmila_tagore,0.6636841297149658,sharmila_tagore,0.6614963412284851,sharmila_tagore
+Indian Actors Group Photo (1).jpg,0,652,231,772,391,sunny_deol,0.8418149352073669,sunny_deol,0.8053278923034668,sunny_deol
+Indian Actors Group Photo (1).jpg,1,600,476,714,633,ranbir_kapoor,0.8318742513656616,ranbir_kapoor,0.8149191737174988,ranbir_kapoor
+Indian Actors Group Photo (1).jpg,2,799,466,909,611,svr,0.6829781532287598,riteish_deshmukh,0.6644933819770813,svr
+Indian Actors Group Photo (1).jpg,3,366,467,472,609,shilpa_shetty,0.7180867791175842,shilpa_shetty,0.7085840106010437,shilpa_shetty
+Indian Actors Group Photo (1).jpg,4,332,442,437,570,shilpa_shetty,0.7606338858604431,shilpa_shetty,0.713296115398407,shilpa_shetty
+Indian Actors Group Photo (1).jpg,5,274,51,371,185,amitabh_bachchan,0.574722409248352,gulshan_grover,0.5613918900489807,amitabh_bachchan
+Indian Actors Group Photo (1).jpg,6,511,215,601,335,ashwath,0.6267886161804199,anupam_kher,0.5971221923828125,ashwath
+Indian Actors Group Photo (1).jpg,7,795,61,889,176,kajol,0.6653703451156616,simran,0.6645649075508118,kajol
+Indian Actors Group Photo (1).jpg,8,946,220,1036,339,anupam_kher,0.659980833530426,m_s_narayana,0.6497586965560913,anupam_kher
+Indian Actors Group Photo (1).jpg,9,946,48,1040,161,ramya_krishnan,0.7557254433631897,ramya_krishnan,0.7315601110458374,ramya_krishnan
+Indian Actors Group Photo (1).jpg,10,454,47,536,165,lara_dutta,0.7667418122291565,lara_dutta,0.7215920686721802,lara_dutta
+Indian Actors Group Photo (1).jpg,11,264,264,352,374,manoj_bajpayee,0.7070223689079285,akshaye_khanna,0.670495867729187,manoj_bajpayee
+Indian Actors Group Photo (1).jpg,12,375,229,460,340,ramesh_arvind,0.6817682981491089,srihari,0.6652725338935852,ramesh_arvind
+Indian Actors Group Photo (1).jpg,13,822,228,904,338,kajal_agarwal,0.6571735739707947,tabu,0.6569386124610901,kajal_agarwal
+Indian Actors Group Photo (1).jpg,14,649,45,717,151,simran,0.6374080777168274,umashri,0.629671037197113,simran
+Indian Actors Group Photo (2).jpeg,0,199,7,236,55,arshad_warsi,0.7073652744293213,rajinikanth,0.6741647124290466,arshad_warsi
+Indian Actors Group Photo (2).jpeg,1,71,14,100,49,ramana_reddy,0.6007491946220398,salman_khan,0.5977359414100647,ramana_reddy
+Indian Actors Group Photo (2).jpeg,2,65,132,91,166,jayaprakash,0.7174503803253174,shashikumar,0.6915683746337891,jayaprakash
+Indian Actors Group Photo (2).jpeg,3,126,15,152,49,ranbir_kapoor,0.6685397624969482,madhavan,0.6652710437774658,ranbir_kapoor
+Indian Actors Group Photo (2).jpeg,4,131,93,154,122,farhan_akhtar,0.5565646886825562,akshay_kumar,0.5222076773643494,farhan_akhtar
+Indian Actors Group Photo (2).jpeg,5,268,2,282,22,anr,0.6103665828704834,relangi,0.5312867760658264,anr
+Indian Actors Group Photo (2).jpeg,6,30,76,43,93,ramesh_arvind,0.7141974568367004,dileep,0.6804430484771729,ramesh_arvind
+Indian Actors Group Photo (2).jpeg,7,260,93,272,109,nagarjuna,0.70831298828125,thilakan,0.6998271346092224,nagarjuna
+Indian Actors Group Photo (2).jpeg,8,201,96,212,110,cochinhaneefa,0.7118569016456604,jayaprakash,0.7109929323196411,cochinhaneefa
+Indian Actors Group Photo (2).jpeg,9,141,137,152,151,amitabh_bachchan,0.6507758498191833,cochinhaneefa,0.628882110118866,amitabh_bachchan
+Indian Actors Group Photo (2).jpg,0,170,351,200,388,mukesh,0.7053022384643555,sachin_khedekar,0.6953599452972412,mukesh
+Indian Actors Group Photo (2).jpg,1,735,251,764,288,innocent,0.7031894326210022,brahmanandam,0.6894845962524414,innocent
+Indian Actors Group Photo (2).jpg,2,578,361,605,397,siddique,0.7150523662567139,sachin_khedekar,0.7040753364562988,siddique
+Indian Actors Group Photo (2).jpg,3,771,307,799,342,farida_jalal,0.7810074687004089,suryakantham,0.7195993065834045,farida_jalal
+Indian Actors Group Photo (2).jpg,4,700,355,726,389,aarthi,0.7132378816604614,kangana_ranaut,0.6816743016242981,aarthi
+Indian Actors Group Photo (2).jpg,5,476,352,501,386,jamuna,0.7617639303207397,kavya_madhavan,0.7402331233024597,jamuna
+Indian Actors Group Photo (2).jpg,6,346,340,373,372,ambresh,0.7343897819519043,jagathi,0.7221037745475769,ambresh
+Indian Actors Group Photo (2).jpg,7,132,170,157,204,anupam_kher,0.7275263667106628,venkatesh,0.7265332937240601,anupam_kher
+Indian Actors Group Photo (2).jpg,8,435,254,459,288,jayaprakash,0.7231481671333313,mohanlal,0.7187623977661133,jayaprakash
+Indian Actors Group Photo (2).jpg,9,244,356,270,388,srihari,0.7826901078224182,ramesh_arvind,0.7674778699874878,srihari
+Indian Actors Group Photo (2).jpg,10,275,252,300,283,jayram,0.786986768245697,nagarjuna,0.7675237059593201,jayram
+Indian Actors Group Photo (2).jpg,11,92,184,116,216,salman_khan,0.7331119179725647,rameshbhatt,0.7292078137397766,salman_khan
+Indian Actors Group Photo (2).jpg,12,581,250,606,281,avinash,0.758260190486908,jayaprakash,0.736312210559845,avinash
+Indian Actors Group Photo (2).jpg,13,533,102,556,133,venkatesh,0.7519182562828064,chiranjeevi,0.7325608730316162,venkatesh
+Indian Actors Group Photo (2).jpg,14,752,170,776,200,ntr,0.5857356786727905,sunny_deol,0.5849353671073914,ntr
+Indian Actors Group Photo (2).jpg,15,212,114,236,143,amol_palekar,0.7234468460083008,jagathi,0.7156398892402649,amol_palekar
+Indian Actors Group Photo (2).jpg,16,663,267,687,296,ramya_krishna,0.6835378408432007,rekha,0.6772576570510864,ramya_krishna
+Indian Actors Group Photo (2).jpg,17,119,267,143,295,jaya_bhaduri,0.6800020337104797,jamuna,0.615917980670929,jaya_bhaduri
+Indian Actors Group Photo (2).jpg,18,348,258,372,287,ramesh_arvind,0.7672609686851501,amol_palekar,0.7549998164176941,ramesh_arvind
+Indian Actors Group Photo (2).jpg,19,205,259,227,290,soundarya,0.7372140288352966,soundarya,0.7271768450737,soundarya
+Indian Actors Group Photo (2).jpg,20,628,201,651,230,savithri,0.7480054497718811,simran,0.7033770680427551,savithri
+Indian Actors Group Photo (2).jpg,21,503,256,525,286,ramya_krishna,0.5872828960418701,huma_qureshi,0.5640597343444824,ramya_krishna
+Indian Actors Group Photo (2).jpg,22,417,96,440,125,mohanlal,0.675085186958313,venkatesh,0.6320846676826477,mohanlal
+Indian Actors Group Photo (2).jpg,23,278,103,301,131,svr,0.7062388062477112,ramesh_arvind,0.6976165175437927,svr
+Indian Actors Group Photo (2).jpg,24,702,201,725,229,kangana_ranaut,0.6523184776306152,kangana_ranaut,0.6334613561630249,kangana_ranaut
+Indian Actors Group Photo (2).jpg,25,472,118,494,146,prema,0.6875811219215393,aarthi,0.6649413704872131,prema
+Indian Actors Group Photo (2).jpg,26,368,186,389,215,rekha,0.7146116495132446,bharathi,0.6478132605552673,rekha
+Indian Actors Group Photo (2).jpg,27,453,213,475,241,soundarya,0.7365567684173584,ramaprabha,0.7129305005073547,soundarya
+Indian Actors Group Photo (2).jpg,28,184,184,205,212,kajol,0.6257303953170776,dwarkish,0.6010390520095825,kajol
+Indian Actors Group Photo (2).jpg,29,287,189,309,214,shilpa_shetty,0.672980546951294,shilpa_shetty,0.6574356555938721,shilpa_shetty
+Indian Actors Group Photo (2).jpg,30,714,113,734,141,sharmila_tagore,0.6736398935317993,rakhee_gulzar,0.6224756836891174,sharmila_tagore
+Indian Actors Group Photo (2).jpg,31,563,196,584,223,huma_qureshi,0.671351432800293,jaya_bhaduri,0.6596644520759583,huma_qureshi
+Indian Actors Group Photo (2).jpg,32,603,122,625,149,annapoorna,0.7302034497261047,annapoorna,0.6946187615394592,annapoorna
+Indian Actors Group Photo (2).jpg,33,234,193,255,220,bhanupriya,0.7306130528450012,ramya_krishna,0.6521404981613159,bhanupriya
+Indian Actors Group Photo (2).jpg,34,337,101,359,126,nagarjuna,0.8187997937202454,jayram,0.7654604911804199,nagarjuna
+Indian Actors Group Photo (2).jpg,35,656,123,676,150,soundarya,0.665386974811554,soundarya,0.6523000001907349,soundarya
+Indian Actors Group Photo (2).jpg,36,507,192,527,219,rekha,0.5266633033752441,tabu,0.5249127745628357,rekha
+Indian Actors Group Photo (3).jpeg,0,54,81,66,97,babu_mohan,0.7076317667961121,nagarjuna,0.6913943290710449,babu_mohan
+Indian Actors Group Photo (3).jpeg,1,223,52,234,67,ramya_krishna,0.7724097371101379,ramya_krishna,0.7567573189735413,ramya_krishna
+Indian Actors Group Photo (3).jpeg,2,42,49,53,63,loknath,0.7925844788551331,loknath,0.7669258117675781,loknath
+Indian Actors Group Photo (3).jpeg,3,183,90,194,103,innocent,0.6666622161865234,loknath,0.6604525446891785,innocent
+Indian Actors Group Photo (3).jpeg,4,260,62,271,75,suryakantham,0.693421483039856,innocent,0.6830889582633972,suryakantham
+Indian Actors Group Photo (3).jpeg,5,192,57,202,70,bhanupriya,0.781600832939148,ashwath,0.7633940577507019,bhanupriya
+Indian Actors Group Photo (3).jpeg,6,198,37,208,47,ashwath,0.8173083066940308,rameshbhatt,0.7970623970031738,ashwath
+Indian Actors Group Photo (3).jpeg,7,134,59,143,69,jayram,0.7691318988800049,dr_rajkumar,0.7690365314483643,jayram
+Indian Actors Group Photo (3).jpeg,8,77,58,85,69,balakrishna,0.7737110257148743,relangi,0.7628718614578247,balakrishna
+Indian Actors Group Photo (3).jpg,0,355,509,599,886,ramana_reddy,0.694986879825592,ashwath,0.6926779747009277,ramana_reddy
+Indian Actors Group Photo (3).jpg,1,617,154,826,344,anil_kapoor,0.6359640955924988,ntr,0.610152006149292,anil_kapoor
+Indian Actors Group Photo (3).jpg,2,476,271,643,461,anr,0.6636828184127808,prabhu_deva,0.6603416800498962,anr
+Indian Actors Group Photo (3).jpg,3,67,128,171,232,rajesh_khanna,0.6779410243034363,kota_srinivasarao,0.6545189619064331,rajesh_khanna
+Indian Actors Group Photo (3).jpg,4,491,-2,579,117,tabu,0.7580292224884033,tabu,0.7189903259277344,tabu
+Indian Actors Group Photo (3).jpg,5,435,142,524,248,kareena_kapoor,0.7159693837165833,katrina_kaif,0.711783230304718,kareena_kapoor
+Indian Actors Group Photo (3).jpg,6,123,306,206,413,ramana_reddy,0.5985388159751892,darsheel_safary,0.5941210389137268,ramana_reddy
+Indian Actors Group Photo (3).jpg,7,251,109,336,211,venkatesh,0.6948850154876709,nawazuddin_siddiqui,0.6653292179107666,venkatesh
+Indian Actors Group Photo (3).jpg,8,390,345,474,446,aruna_irani,0.7047930955886841,jaya_bhaduri,0.6957206130027771,aruna_irani
+Indian Actors Group Photo (3).jpg,9,305,21,386,124,sailendra_mukherjee,0.6938872933387756,sailendra_mukherjee,0.6583912968635559,sailendra_mukherjee
+Indian Actors Group Photo (3).jpg,10,178,130,250,239,priyanka_chopra,0.7294838428497314,priyanka_chopra,0.7203087210655212,priyanka_chopra
+Indian Actors Group Photo (3).jpg,11,271,292,355,385,madhuri_dixit,0.7542109489440918,prema,0.7300458550453186,madhuri_dixit
+Indian Actors Group Photo (3).jpg,12,378,43,458,139,prema,0.6430683732032776,prema,0.6405267119407654,prema
+Indian Actors Group Photo (3).jpg,13,149,6,220,100,huma_qureshi,0.8263863921165466,huma_qureshi,0.7702600955963135,huma_qureshi
+Indian Actors Group Photo (4).jpeg,0,244,66,281,106,madhu,0.7354835867881775,paresh_raval,0.7133821845054626,madhu
+Indian Actors Group Photo (4).jpeg,1,60,111,84,138,bharathi,0.6441426277160645,dr_rajkumar,0.6336361169815063,bharathi
+Indian Actors Group Photo (4).jpeg,2,57,52,79,79,ranimukherji,0.7344968914985657,ranimukherji,0.7338383197784424,ranimukherji
+Indian Actors Group Photo (4).jpeg,3,120,42,141,69,hrithik_roshan,0.6385184526443481,ramesh_arvind,0.6042258739471436,hrithik_roshan
+Indian Actors Group Photo (4).jpeg,4,12,67,33,93,leelavathi,0.6629145741462708,shobana,0.6239255666732788,leelavathi
+Indian Actors Group Photo (4).jpeg,5,93,46,115,71,umashri,0.7482391595840454,ali,0.7318427562713623,umashri
+Indian Actors Group Photo (4).jpeg,6,190,13,211,38,ambresh,0.7144500613212585,relangi,0.7019482254981995,ambresh
+Indian Actors Group Photo (4).jpeg,7,171,60,192,84,kajal_agarwal,0.6139879822731018,ranimukherji,0.5872704386711121,kajal_agarwal
+Indian Actors Group Photo (4).jpeg,8,102,11,121,36,arshad_warsi,0.6970548033714294,naseeruddin_shah,0.6715195178985596,arshad_warsi
+Indian Actors Group Photo (4).jpeg,9,206,61,224,85,bhanupriya,0.7051827907562256,prema,0.6611352562904358,bhanupriya
+Indian Actors Group Photo (4).jpeg,10,30,18,48,42,jaya_bhaduri,0.6175421476364136,lakshmidevi,0.608795702457428,jaya_bhaduri
+Indian Actors Group Photo (4).jpeg,11,234,8,252,31,leelavathi,0.6846793293952942,leelavathi,0.6835644841194153,leelavathi
+Indian Actors Group Photo (4).jpeg,12,164,22,181,44,trisha,0.747073233127594,shobana,0.7171294689178467,trisha
+Indian Actors Group Photo (4).jpg,0,467,62,510,119,rajesh_khanna,0.6663586497306824,madhavan,0.6411231160163879,rajesh_khanna
+Indian Actors Group Photo (4).jpg,1,98,41,140,98,sunil_shetty,0.5652208924293518,innocent,0.548349142074585,sunil_shetty
+Indian Actors Group Photo (4).jpg,2,199,91,240,146,nawazuddin_siddiqui,0.6410743594169617,nawazuddin_siddiqui,0.6304101347923279,nawazuddin_siddiqui
+Indian Actors Group Photo (4).jpg,3,379,72,420,125,paresh_rawal,0.8717840313911438,paresh_rawal,0.8191030621528625,paresh_rawal
+Indian Actors Group Photo (4).jpg,4,306,107,343,156,jaya_bhaduri,0.7658430337905884,kavya_madhavan,0.6673259735107422,jaya_bhaduri
+Indian Actors Group Photo (5).jpeg,0,53,12,74,41,akshay_kumar,0.6873440146446228,akshay_kumar,0.6604520678520203,akshay_kumar
+Indian Actors Group Photo (5).jpeg,1,208,21,226,46,svr,0.6207157373428345,babu_mohan,0.5977291464805603,svr
+Indian Actors Group Photo (5).jpeg,2,103,34,121,58,annapoorna,0.6116894483566284,ramaprabha,0.5950230360031128,annapoorna
+Indian Actors Group Photo (5).jpeg,3,166,28,182,49,pavithralokesh,0.673968493938446,suresh_gopi,0.6632522344589233,pavithralokesh
+Indian Actors Group Photo (5).jpg,0,-3,205,39,266,dwarkish,0.7398712038993835,shashikumar,0.7379468679428101,dwarkish
+Indian Actors Group Photo (5).jpg,1,108,188,147,245,sharmila_tagore,0.5054492354393005,rakhee_gulzar,0.48838016390800476,sharmila_tagore
+Indian Actors Group Photo (5).jpg,2,362,304,399,353,shobana,0.6393545866012573,soundarya,0.6305994391441345,shobana
+Indian Actors Group Photo (5).jpg,3,84,111,119,160,ntr,0.6079911589622498,lakshmidevi,0.5821577906608582,ntr
+Indian Actors Group Photo (5).jpg,4,464,308,499,353,simran,0.6193774938583374,simran,0.6150503158569336,simran
+Indian Actors Group Photo (5).jpg,5,459,120,492,165,katrina_kaif,0.6479040384292603,katrina_kaif,0.6225013136863708,katrina_kaif
+Indian Actors Group Photo (5).jpg,6,547,154,579,199,rimisen,0.6418883204460144,karuna_benerjee,0.6025217771530151,rimisen
+Indian Actors Group Photo (5).jpg,7,275,104,306,144,hrithik_roshan,0.6800969839096069,paresh_raval,0.6756235361099243,hrithik_roshan
+Indian Actors Group Photo (5).jpg,8,184,109,214,150,ajay_devgn,0.7233263254165649,avinash,0.7077149152755737,ajay_devgn
+Indian Actors Group Photo (5).jpg,9,362,143,394,182,shobana,0.7544545531272888,jamuna,0.7370544672012329,shobana
+Indian Actors Group Photo (5).jpg,10,319,74,348,112,trisha,0.6787307858467102,ramya_krishna,0.6723207235336304,trisha
+Indian Actors Group Photo (5).jpg,11,215,79,243,114,suryakantham,0.6929062008857727,rakhee_gulzar,0.6408696174621582,suryakantham
+Indian Actors Group Photo (5).jpg,12,464,367,485,394,vinod_khanna,0.7858961820602417,innocent,0.7169776558876038,vinod_khanna
+Indian Actors Group Photo (6).jpeg,0,96,367,258,572,amitabh_bachchan,0.8937899470329285,amitabh_bachchan,0.8839392066001892,amitabh_bachchan
+Indian Actors Group Photo (6).jpeg,1,402,273,541,433,manoj_pahwa,0.5780443549156189,ntr,0.5495607256889343,manoj_pahwa
+Indian Actors Group Photo (6).jpeg,2,1094,234,1232,394,cochinhaneefa,0.6836472749710083,mithun_chakraborty,0.667001485824585,cochinhaneefa
+Indian Actors Group Photo (6).jpeg,3,913,278,1032,416,boman_irani,0.6446524858474731,dilip_kumar,0.6327340006828308,boman_irani
+Indian Actors Group Photo (6).jpeg,4,726,376,839,512,anil_kapoor,0.4909855127334595,anil_kapoor,0.4901881814002991,anil_kapoor
+Indian Actors Group Photo (6).jpeg,5,542,192,636,317,chiranjeevi,0.6755203008651733,manoj_bajpayee,0.6711159348487854,chiranjeevi
+Indian Actors Group Photo (6).jpeg,6,168,207,263,330,pran,0.6687501072883606,pran,0.66439288854599,pran
+Indian Actors Group Photo (6).jpeg,7,1199,51,1291,163,aamair_khan,0.6394706964492798,aamair_khan,0.6330814361572266,aamair_khan
+Indian Actors Group Photo (6).jpeg,8,796,202,885,307,irrfan_khan,0.6802840828895569,shah_rukh_khan,0.677394688129425,irrfan_khan
+Indian Actors Group Photo (6).jpeg,9,287,287,371,393,ramya_krishna,0.5708281397819519,deepika_padukone,0.5147332549095154,ramya_krishna
+Indian Actors Group Photo (6).jpeg,10,1035,157,1123,258,siddique,0.6793324947357178,manoj_bajpayee,0.6206300854682922,siddique
+Indian Actors Group Photo (6).jpeg,11,45,289,122,382,sailendra_mukherjee,0.6218991279602051,anil_kapoor,0.6178678274154663,sailendra_mukherjee
+Indian Actors Group Photo (6).jpeg,12,498,138,560,225,thilakan,0.6998098492622375,tenniskrishna,0.6536037921905518,thilakan
+Indian Actors Group Photo (6).jpeg,13,669,107,734,189,annu_kapoor,0.6394181251525879,manoj_bajpayee,0.5994753241539001,annu_kapoor
+Indian Actors Group Photo (6).jpeg,14,905,88,970,164,cochinhaneefa,0.7530202269554138,jayaprakash,0.7196465134620667,cochinhaneefa
+Indian Actors Group Photo (6).jpeg,15,74,216,140,291,tanikella_bharani,0.6008415818214417,rahul_bose,0.599183201789856,tanikella_bharani
+Indian Actors Group Photo (6).jpeg,16,296,161,357,234,mammootty,0.5575219988822937,mammukoya,0.5539854764938354,mammootty
+Indian Actors Group Photo (6).jpeg,17,794,41,853,115,prakash_raj,0.704142689704895,madhavan,0.6880396008491516,prakash_raj
+Indian Actors Group Photo (6).jpeg,18,322,214,381,285,katrina_kaif,0.7309194803237915,prema,0.714242696762085,katrina_kaif
+Indian Actors Group Photo (6).jpeg,19,379,128,427,187,loknath,0.5868330597877502,svr,0.5816552042961121,loknath
+Indian Actors Group Photo (6).jpeg,20,617,139,657,196,ramaprabha,0.7562232613563538,bhanupriya,0.7474350333213806,ramaprabha
+Indian Actors Group Photo (6).jpeg,21,885,39,914,75,ramya_krishna,0.6559544205665588,shilpa_shetty,0.655027449131012,ramya_krishna
+Indian Actors Group Photo (6).jpg,0,549,85,592,146,sharukh_khan,0.6471376419067383,bhanupriya,0.639976441860199,sharukh_khan
+Indian Actors Group Photo (6).jpg,1,464,67,505,119,kareena_kapoor,0.8209139704704285,kareena_kapoor,0.7884117960929871,kareena_kapoor
+Indian Actors Group Photo (6).jpg,2,365,50,404,102,amitabh_bachchan,0.7094361186027527,amitabh_bachchan,0.6855332851409912,amitabh_bachchan
+Indian Actors Group Photo (6).jpg,3,155,58,194,108,avinash,0.7001240849494934,avinash,0.6705932021141052,avinash
+Indian Actors Group Photo (6).jpg,4,258,63,294,112,dwarkish,0.7470738291740417,babu_mohan,0.7036057710647583,dwarkish
+Indian Actors Group Photo (6).jpg,5,42,103,74,147,umashri,0.6826657652854919,deepti_naval,0.6812174320220947,umashri
+Indian Actors Group Photo (6).jpg,6,197,73,221,111,madhu,0.7544705271720886,babu_mohan,0.7003744840621948,madhu
+Indian Actors Group Photo (6).jpg,7,115,86,136,113,venkatesh,0.6523774862289429,nedumudi_venu,0.6338355541229248,venkatesh
+Indian Actors Group Photo (6).jpg,8,21,77,39,99,ashwath,0.6512898206710815,lakshmidevi,0.6472796201705933,ashwath
+Indian Actors Group Photo (7).jpeg,0,61,413,313,752,ranveer_singh,0.7692630887031555,ranveer_singh,0.7543661594390869,ranveer_singh
+Indian Actors Group Photo (7).jpeg,1,301,461,457,693,varun_dhawan,0.7794617414474487,varun_dhawan,0.7307922840118408,varun_dhawan
+Indian Actors Group Photo (7).jpeg,2,975,479,1130,707,ayushmann_khurrana,0.8413470387458801,ayushmann_khurrana,0.8320090174674988,ayushmann_khurrana
+Indian Actors Group Photo (7).jpeg,3,154,215,310,419,saif_ali_khan,0.5957196354866028,saif_ali_khan,0.5836601257324219,saif_ali_khan
+Indian Actors Group Photo (7).jpeg,4,521,247,649,418,pankaj_kapur,0.7194433212280273,k_viswanath,0.6871752738952637,pankaj_kapur
+Indian Actors Group Photo (7).jpeg,5,308,111,420,256,tenniskrishna,0.6878838539123535,tenniskrishna,0.6620733141899109,tenniskrishna
+Indian Actors Group Photo (7).jpeg,6,784,497,899,633,ramya_krishnan,0.7594255805015564,ramya_krishnan,0.747586727142334,ramya_krishnan
+Indian Actors Group Photo (7).jpeg,7,692,120,800,262,anil_kapoor,0.5811958312988281,thilakan,0.577744722366333,anil_kapoor
+Indian Actors Group Photo (7).jpeg,8,98,63,208,198,govinda,0.6146615743637085,anupam_kher,0.6116542816162109,govinda
+Indian Actors Group Photo (7).jpeg,9,463,74,560,216,ranbir_kapoor,0.8359948396682739,ranbir_kapoor,0.8225149512290955,ranbir_kapoor
+Indian Actors Group Photo (7).jpeg,10,811,188,910,317,rajkummar_rao,0.8328051567077637,rajkummar_rao,0.8327483534812927,rajkummar_rao
+Indian Actors Group Photo (7).jpeg,11,867,330,966,459,soundarya,0.7066197395324707,soundarya,0.6667978763580322,soundarya
+Indian Actors Group Photo (7).jpeg,12,714,333,808,457,pavithralokesh,0.6471970081329346,jaya_bhaduri,0.6072100400924683,pavithralokesh
+Indian Actors Group Photo (7).jpeg,13,998,289,1091,404,soundarya,0.6898735761642456,simran,0.6549840569496155,soundarya
+Indian Actors Group Photo (7).jpeg,14,615,45,697,156,jagadeesh,0.6313302516937256,jagadeesh,0.608471155166626,jagadeesh
+Indian Actors Group Photo (7).jpg,0,58,105,101,162,randeep_hooda,0.5476363897323608,rajesh_khanna,0.5473741292953491,randeep_hooda
+Indian Actors Group Photo (7).jpg,1,140,132,185,185,varun_dhawan,0.7589513659477234,varun_dhawan,0.7373821139335632,varun_dhawan
+Indian Actors Group Photo (7).jpg,2,90,36,131,89,ayushmann_khurrana,0.6237118244171143,amitabh_bachchan,0.6008901596069336,ayushmann_khurrana
+Indian Actors Group Photo (8).jpeg,0,199,7,236,55,arshad_warsi,0.7073652744293213,rajinikanth,0.6741647124290466,arshad_warsi
+Indian Actors Group Photo (8).jpeg,1,71,14,100,49,ramana_reddy,0.6007491946220398,salman_khan,0.5977359414100647,ramana_reddy
+Indian Actors Group Photo (8).jpeg,2,65,132,91,166,jayaprakash,0.7174503803253174,shashikumar,0.6915683746337891,jayaprakash
+Indian Actors Group Photo (8).jpeg,3,126,15,152,49,ranbir_kapoor,0.6685397624969482,madhavan,0.6652710437774658,ranbir_kapoor
+Indian Actors Group Photo (8).jpeg,4,131,93,154,122,farhan_akhtar,0.5565646886825562,akshay_kumar,0.5222076773643494,farhan_akhtar
+Indian Actors Group Photo (8).jpeg,5,268,2,282,22,anr,0.6103665828704834,relangi,0.5312867760658264,anr
+Indian Actors Group Photo (8).jpeg,6,30,76,43,93,ramesh_arvind,0.7141974568367004,dileep,0.6804430484771729,ramesh_arvind
+Indian Actors Group Photo (8).jpeg,7,260,93,272,109,nagarjuna,0.70831298828125,thilakan,0.6998271346092224,nagarjuna
+Indian Actors Group Photo (8).jpeg,8,201,96,212,110,cochinhaneefa,0.7118569016456604,jayaprakash,0.7109929323196411,cochinhaneefa
+Indian Actors Group Photo (8).jpeg,9,141,137,152,151,amitabh_bachchan,0.6507758498191833,cochinhaneefa,0.628882110118866,amitabh_bachchan
+Indian Actors Group Photo (8).jpg,0,484,187,546,276,amitabh_bachchan,0.8595798015594482,amitabh_bachchan,0.8552517294883728,amitabh_bachchan
+Indian Actors Group Photo (8).jpg,1,319,178,381,262,shah_rukh_khan,0.8085175156593323,shah_rukh_khan,0.7461037039756775,shah_rukh_khan
+Indian Actors Group Photo (8).jpg,2,622,160,681,239,priyanka_chopra,0.8466687798500061,priyanka_chopra,0.842214047908783,priyanka_chopra
+Indian Actors Group Photo (8).jpg,3,181,179,234,255,salman_khan,0.791279137134552,salman_khan,0.7804840207099915,salman_khan
+Indian Actors Group Photo (8).jpg,4,415,61,472,129,saif_ali_khan,0.8641754984855652,saif_ali_khan,0.8623055815696716,saif_ali_khan
+Indian Actors Group Photo (8).jpg,5,569,63,621,129,prabhas,0.5544831156730652,prabhas,0.5385448932647705,prabhas
+Indian Actors Group Photo (8).jpg,6,64,137,114,199,vidya_balan,0.7699888944625854,vidya_balan,0.7680915594100952,vidya_balan
+Indian Actors Group Photo (8).jpg,7,173,58,219,121,siddique,0.6653023958206177,madhavan,0.6477428078651428,siddique
+Indian Actors Group Photo (8).jpg,8,299,55,342,111,simran,0.7341963648796082,shobana,0.6768818497657776,simran
+Indian Actors Group Photo (9).jpg,0,32,36,85,104,anupam_kher,0.6519069671630859,venkatesh,0.6416172385215759,anupam_kher
+Indian Actors Group Photo (9).jpg,1,389,44,436,103,dwarkish,0.688266396522522,amrish_puri,0.6772580742835999,dwarkish
+Indian Actors Group Photo (9).jpg,2,524,67,568,128,hrithik_roshan,0.6298703551292419,paresh_raval,0.628349244594574,hrithik_roshan
+Indian Actors Group Photo (9).jpg,3,307,59,351,115,kareena_kapoor,0.8067121505737305,kareena_kapoor,0.799460768699646,kareena_kapoor
+Indian Actors Group Photo (9).jpg,4,172,35,213,91,madhavan,0.6312451362609863,madhavan,0.5829949975013733,madhavan
+Indian Actors Group Photo July 21 20231344.jpeg,0,595,260,755,483,amitabh_bachchan,0.6499826908111572,amitabh_bachchan,0.6450151801109314,amitabh_bachchan
+Indian Actors Group Photo July 21 20231344.jpeg,1,1463,201,1625,416,ranveer_singh,0.7800323963165283,ranveer_singh,0.7593589425086975,ranveer_singh
+Indian Actors Group Photo July 21 20231344.jpeg,2,970,298,1130,498,anr,0.769365131855011,sharmila_tagore,0.632244884967804,anr
+Indian Actors Group Photo July 21 20231344.jpeg,3,109,381,210,513,huma_qureshi,0.616627037525177,katrina_kaif,0.5513496398925781,huma_qureshi
+Indian Actors Group Photo July 21 20231344.jpeg,4,1786,425,1873,533,tanikella_bharani,0.6497181057929993,ntr,0.6417102813720703,tanikella_bharani
+Indian Actors Group Photo July 21 20231344.jpeg,5,1392,427,1468,519,anr,0.6291053295135498,ntr,0.6197869777679443,anr
+Indian Actors Group Photo July 21 20231344.jpeg,6,-7,1087,53,1159,shivaram,0.7603577375411987,cochinhaneefa,0.7553253173828125,shivaram
+Indian Actors Group Photo July 21 20231344.jpeg,7,1258,497,1313,565,bhanupriya,0.8066282868385315,trisha,0.776311993598938,bhanupriya
+Indian Actors Group Photo July 21 20231344.jpeg,8,63,1338,78,1359,brahmanandam,0.8979263305664062,ramya_krishna,0.8882413506507874,brahmanandam
+Indian Actors Group Photo July 21 20231344.jpeg,9,172,1334,186,1353,brahmanandam,0.9121444821357727,thilakan,0.9106460213661194,brahmanandam
+Indian Actors Group Photo July 21 20231344.jpeg,10,1438,594,1452,609,thilakan,0.7651010155677795,mammukoya,0.7446156144142151,thilakan
+Indian Actors Group Photo.jpeg,0,178,114,192,133,innocent,0.7078027725219727,ambresh,0.674756646156311,innocent
+Indian Actors Group Photo.jpeg,1,23,116,37,133,ramya_krishna,0.726495087146759,annapoorna,0.6798255443572998,ramya_krishna
+Indian Actors Group Photo.jpeg,2,62,121,76,139,savithri,0.7770771980285645,jamuna,0.7487711906433105,savithri
+Indian Actors Group Photo.jpeg,3,207,19,220,37,shashikumar,0.6909289956092834,avinash,0.6685007214546204,shashikumar
+Indian Actors Group Photo.jpeg,4,133,113,146,131,k_viswanath,0.7719749808311462,svr,0.7258607745170593,k_viswanath
+Indian Actors Group Photo.jpeg,5,99,118,112,135,madhuri_dixit,0.7390235066413879,bhanupriya,0.7270050644874573,madhuri_dixit
+Indian Actors Group Photo.jpeg,6,44,76,56,92,suresh_gopi,0.7574759721755981,prema_nazir,0.7468714714050293,suresh_gopi
+Indian Actors Group Photo.jpeg,7,196,38,208,53,nagarjuna,0.6690629720687866,mamootty,0.6661518216133118,nagarjuna
+Indian Actors Group Photo.jpeg,8,148,86,160,101,suresh_gopi,0.7027102112770081,ramesh_arvind,0.6748036742210388,suresh_gopi
+Indian Actors Group Photo.jpeg,9,121,46,133,60,thilakan,0.6058313846588135,thilakan,0.5945029854774475,thilakan
+Indian Actors Group Photo.jpeg,10,110,88,122,103,tanikella_bharani,0.7520889639854431,tanikella_bharani,0.7480026483535767,tanikella_bharani
+Indian Actors Group Photo.jpeg,11,20,37,31,51,lakshmidevi,0.7028511762619019,prema,0.6843608021736145,lakshmidevi
+Indian Actors Group Photo.jpeg,12,75,88,86,102,lakshmidevi,0.7832386493682861,ambresh,0.7652356624603271,lakshmidevi
+Indian Actors Group Photo.jpeg,13,75,43,86,58,mohanlal,0.7670783400535583,suresh_gopi,0.7173357009887695,mohanlal
+Indian Actors Group Photo.jpeg,14,60,47,71,60,prema_nazir,0.6947801113128662,venkatesh,0.6947581171989441,prema_nazir
+Indian Actors Group Photo.jpeg,15,76,19,86,32,shashikumar,0.7826432585716248,nagarjuna,0.754623532295227,shashikumar
+Indian Actors Group Photo.jpeg,16,46,41,56,53,shashikumar,0.8763129115104675,jamuna,0.8597981333732605,shashikumar
+Indian Actors Group Photo.jpeg,17,146,46,155,59,savithri,0.7752037048339844,mukesh,0.7363100051879883,savithri
+Indian Actors Group Photo.jpeg,18,91,46,101,58,tanikella_bharani,0.7185955047607422,tanikella_bharani,0.7093002200126648,tanikella_bharani
+Indian Actors Group Photo.jpeg,19,161,17,170,29,annapoorna,0.6633090972900391,vinod_khanna,0.6445021033287048,annapoorna
+Indian Actors Group Photo.jpeg,20,135,26,144,37,dr_rajkumar,0.7632207870483398,bharathi,0.7448485493659973,dr_rajkumar
+Indian Actors Group Photo.jpg,0,171,42,212,96,ayushmann_khurrana,0.6895277500152588,ayushmann_khurrana,0.680351197719574,ayushmann_khurrana
+Indian Actors Group Photo.jpg,1,437,55,476,105,anil_kapoor,0.8381845355033875,prabhas,0.7921033501625061,anil_kapoor
+Indian Actors Group Photo.jpg,2,255,77,289,126,madhuri_dixit,0.5762678384780884,trisha,0.5725239515304565,madhuri_dixit
+Indian Actors Group Photo.jpg,3,349,79,385,126,pavithralokesh,0.6383636593818665,shilpa_shetty,0.6327664256095886,pavithralokesh
+Indian Actors Group Photo.png,0,139,90,205,183,arshad_warsi,0.7445976734161377,prakash_raj,0.7322404980659485,arshad_warsi
+Indian Actors Group Photo.png,1,751,80,821,169,chinoy,0.5960818529129028,ranveer_singh,0.5919144749641418,chinoy
+Indian Actors Group Photo.png,2,537,161,597,243,rimisen,0.6134433746337891,katrina_kaif,0.6099291443824768,rimisen
+Indian Actors Group Photo.png,3,356,137,416,215,katrina_kaif,0.6594546437263489,katrina_kaif,0.6554818153381348,katrina_kaif
+Indian Celebrities Group Pictures (1).jpeg,0,-11,11,20,47,nagarjuna,0.6554368734359741,soumithra_chatterjee,0.5916801691055298,nagarjuna
+Indian Celebrities Group Pictures (1).jpeg,1,27,35,45,60,katrina_kaif,0.684754490852356,katrina_kaif,0.6767357587814331,katrina_kaif
+Indian Celebrities Group Pictures (1).jpeg,2,66,43,83,67,tenniskrishna,0.6648780107498169,trisha,0.6503686904907227,tenniskrishna
+Indian Celebrities Group Pictures (1).jpeg,3,208,42,223,60,sailendra_mukherjee,0.7417365312576294,anr,0.7334505915641785,sailendra_mukherjee
+Indian Celebrities Group Pictures (1).jpeg,4,133,45,147,64,rakhee_gulzar,0.603140652179718,leelavathi,0.5938007235527039,rakhee_gulzar
+Indian Celebrities Group Pictures (1).jpeg,5,109,58,123,76,innocent,0.7311186194419861,venkatesh,0.729902982711792,innocent
+Indian Celebrities Group Pictures (1).jpeg,6,84,62,97,80,ramya_krishna,0.7059223055839539,suryakantham,0.6882783770561218,ramya_krishna
+Indian Celebrities Group Pictures (1).jpeg,7,165,34,178,51,hrithik_roshan,0.6552528738975525,pavithralokesh,0.6234442591667175,hrithik_roshan
+Indian Celebrities Group Pictures (1).jpeg,8,185,54,198,71,annapoorna,0.7843316197395325,katrina_kaif,0.7121796607971191,annapoorna
+Indian Celebrities Group Pictures (2).jpeg,0,86,37,97,52,relangi,0.6765511631965637,ntr,0.6634230017662048,relangi
+Indian Celebrities Group Pictures (2).jpeg,1,20,17,31,30,innocent,0.7218807935714722,svr,0.70126873254776,innocent
+Indian Celebrities Group Pictures (2).jpeg,2,242,23,253,36,shivaram,0.7001366019248962,lakshmidevi,0.6660459041595459,shivaram
+Indian Celebrities Group Pictures (2).jpeg,3,51,14,60,26,ramesh_arvind,0.7419530749320984,vinod_khanna,0.7324308156967163,ramesh_arvind
+Indian Celebrities Group Pictures (2).jpeg,4,16,53,25,65,siddique,0.8474342823028564,lakshmidevi,0.8448196649551392,siddique
+Indian Celebrities Group Pictures (2).jpeg,5,51,46,59,57,ramya_krishna,0.8698697686195374,shobana,0.8557173609733582,ramya_krishna
+Indian Celebrities Group Pictures (3).jpeg,0,113,40,125,55,aditi,0.7801872491836548,srihari,0.6818091869354248,aditi
+Indian Celebrities Group Pictures (3).jpeg,1,49,69,61,85,aditi,0.7689494490623474,rajesh_khanna,0.5978721380233765,aditi
+Indian Celebrities Group Pictures (3).jpeg,2,15,33,26,47,madhu,0.7961866855621338,jose_prakash,0.7704095244407654,madhu
+Indian Celebrities Group Pictures (3).jpeg,3,173,43,184,56,lakshmidevi,0.7795854210853577,kavya_madhavan,0.7787606120109558,lakshmidevi
+Indian Celebrities Group Pictures (3).jpeg,4,209,46,219,60,prema_nazir,0.8477253317832947,annapoorna,0.8282867074012756,prema_nazir
+Indian Celebrities Group Pictures (3).jpeg,5,147,50,157,63,mamootty,0.7049659490585327,hrithik_roshan,0.6883291602134705,mamootty
+Indian Celebrities Group Pictures (3).jpeg,6,54,40,64,54,shashikumar,0.8217130899429321,ramya_krishna,0.8083413243293762,shashikumar
+Indian Celebrities Group Pictures (3).jpeg,7,85,37,94,49,nedumudi_venu,0.8528690338134766,kavya_madhavan,0.8403260111808777,nedumudi_venu
+Indian Celebrities Group Pictures (4).jpeg,0,107,166,172,256,ashwath,0.710704505443573,venkatesh,0.6926718950271606,ashwath
+Indian Celebrities Group Pictures (4).jpeg,1,141,93,188,148,nagarjuna,0.6133419275283813,rajesh_khanna,0.6084590554237366,nagarjuna
+Indian Celebrities Group Pictures (4).jpeg,2,184,62,233,110,ranvir_shorey,0.6893621683120728,ntr,0.6725842356681824,ranvir_shorey
+Indian Celebrities Group Pictures (4).jpeg,3,144,12,170,47,kareena_kapoor,0.6828087568283081,kareena_kapoor,0.6804317831993103,kareena_kapoor
+Indian Celebrities Group Pictures (4).jpeg,4,21,51,49,81,anr,0.6810095310211182,kulbhushan_kharbanda,0.6806623339653015,anr
+Indian Celebrities Group Pictures (4).jpeg,5,36,104,61,135,aamair_khan,0.6474807858467102,jeetendra,0.6074953079223633,aamair_khan
+Indian Celebrities Group Pictures (4).jpeg,6,129,56,154,86,katrina_kaif,0.7313986420631409,kareena_kapoor,0.6942047476768494,katrina_kaif
+Indian Celebrities Group Pictures (4).jpeg,7,89,20,113,50,venkatesh,0.5827839970588684,nana_patekar,0.5787052512168884,venkatesh
+Indian Celebrities Group Pictures (4).jpeg,8,115,116,139,144,jaya_bhaduri,0.7639000415802002,jaya_bhaduri,0.7530234456062317,jaya_bhaduri
+Indian Celebrities Group Pictures (4).jpeg,9,111,26,134,54,katrina_kaif,0.692764937877655,prema,0.6783396005630493,katrina_kaif
+Indian Celebrities Group Pictures (4).jpeg,10,80,100,105,127,kareena_kapoor,0.7618894577026367,simran,0.7353295683860779,kareena_kapoor
+Indian Celebrities Group Pictures (4).jpeg,11,75,46,99,73,siddique,0.6953454613685608,salman_khan,0.6742665767669678,siddique
+Indian Celebrities Group Pictures (4).jpeg,12,54,53,73,82,soundarya,0.685486912727356,rimisen,0.671743631362915,soundarya
+Indian Celebrities Group Pictures (4).jpeg,13,44,16,65,42,huma_qureshi,0.7038528919219971,huma_qureshi,0.6815620064735413,huma_qureshi
+Indian Celebrities Group Pictures (5).jpeg,0,-21,47,18,90,vajramuni,0.700758159160614,k_viswanath,0.679183304309845,vajramuni
+Indian Celebrities Group Pictures (5).jpeg,1,14,124,47,168,shobana,0.7208240032196045,bhanupriya,0.6697396636009216,shobana
+Indian Celebrities Group Pictures (5).jpeg,2,84,108,114,149,riteish_deshmukh,0.8279040455818176,riteish_deshmukh,0.7865248322486877,riteish_deshmukh
+Indian Celebrities Group Pictures (5).jpeg,3,-12,88,21,124,madhuri_dixit,0.6059061884880066,kajal_agarwal,0.5814911723136902,madhuri_dixit
+Indian Celebrities Group Pictures (5).jpeg,4,138,54,166,94,salman_khan,0.762873649597168,salman_khan,0.7394759654998779,salman_khan
+Indian Celebrities Group Pictures (5).jpeg,5,283,74,312,108,leelavathi,0.5408380031585693,katrina_kaif,0.46205195784568787,leelavathi
+Indian Celebrities Group Pictures (5).jpeg,6,42,82,67,114,jaya_bhaduri,0.7489745616912842,ranimukherji,0.688821017742157,jaya_bhaduri
+Indian Celebrities Group Pictures (5).jpeg,7,184,51,207,82,madhuri_dixit,0.6303641200065613,bharathi,0.6150513291358948,madhuri_dixit
+Indian Celebrities Group Pictures (5).jpeg,8,268,35,291,65,pawan_malhotra,0.6763172149658203,avinash,0.6638140678405762,pawan_malhotra
+Indian Celebrities Group Pictures (5).jpeg,9,84,56,107,86,savithri,0.6626439690589905,rimisen,0.6614488959312439,savithri
+Indian Celebrities Group Pictures (5).jpeg,10,295,13,318,40,siddique,0.6316074132919312,srihari,0.5556948184967041,siddique
+Indian Celebrities Group Pictures (5).jpeg,11,240,66,262,94,soundarya,0.6131383776664734,kangana_ranaut,0.5953763723373413,soundarya
+Indian Celebrities Group Pictures (5).jpeg,12,203,20,224,48,ramana_reddy,0.7134748101234436,nagarjuna,0.6567971110343933,ramana_reddy
+Indian Celebrities Group Pictures (5).jpeg,13,30,37,51,64,sailendra_mukherjee,0.577394962310791,sailendra_mukherjee,0.5743398666381836,sailendra_mukherjee
+Indian Celebrities Group Pictures (5).jpeg,14,114,44,135,70,amrish_puri,0.6539731621742249,girish_karnad,0.6380950808525085,amrish_puri
+Indian Celebrities Group Pictures (5).jpeg,15,59,46,78,70,aarthi,0.5378057360649109,kajol,0.5021812915802002,aarthi
+Indian Celebrities Group Pictures (5).jpeg,16,60,29,76,49,rajat_kapoor,0.5745342969894409,innocent,0.5707119703292847,rajat_kapoor
+Indian Celebrities Group Pictures (5).jpeg,17,244,29,259,50,pavithralokesh,0.6844596862792969,suryakantham,0.6821616888046265,pavithralokesh
+Indian Celebrities Group Pictures (5).jpeg,18,169,31,184,50,bharathi,0.7370503544807434,bharathi,0.7370503544807434,bharathi
+Indian Celebrities Group Pictures (5).jpeg,19,94,29,109,45,innocent,0.6310097575187683,innocent,0.6069404482841492,innocent
+Indian Celebrities Group Pictures (5).jpeg,20,79,40,93,58,aarthi,0.6080674529075623,suresh_gopi,0.6035798192024231,aarthi
+Indian Celebrities Group Pictures (5).jpeg,21,187,22,200,39,mukesh,0.6526744961738586,balakrishna,0.6343085169792175,mukesh
+Indian Celebrities Group Pictures (5).jpeg,22,143,32,156,48,prema_nazir,0.758955717086792,shashikumar,0.7310048341751099,prema_nazir
+Indian Celebrities Group Pictures (5).jpeg,23,114,21,124,33,innocent,0.7418912649154663,shobana,0.6646246314048767,innocent
+Indian Celebrities Group Pictures (6).jpeg,0,203,49,211,60,ramya_krishna,0.7696567177772522,dwarkish,0.7652907967567444,ramya_krishna
+Indian Celebrities Group Pictures (6).jpeg,1,178,23,186,33,siddique,0.7332947254180908,siddique,0.7153627276420593,siddique
+Indian Celebrities Group Pictures (7).jpeg,0,66,95,77,110,k_viswanath,0.535650908946991,mammootty,0.5235906839370728,k_viswanath
+Indian Celebrities Group Pictures (7).jpeg,1,178,92,190,106,nedumudi_venu,0.7183099985122681,ramaprabha,0.7069351077079773,nedumudi_venu
+Indian Celebrities Group Pictures (7).jpeg,2,100,61,110,72,rameshbhatt,0.7078462243080139,aamair_khan,0.6971235871315002,rameshbhatt
+Indian Celebrities Group Pictures (8).jpeg,0,-1,49,17,70,ambresh,0.7118068933486938,annapoorna,0.6988013386726379,ambresh
+Indian Celebrities Group Pictures (8).jpeg,1,251,41,268,63,paresh_raval,0.6285644769668579,akshay_kumar,0.5589666962623596,paresh_raval
+Indian Celebrities Group Pictures (8).jpeg,2,29,50,44,69,suresh_gopi,0.7164099812507629,siddique,0.7105255722999573,suresh_gopi
+Indian Celebrities Group Pictures (8).jpeg,3,149,49,164,67,thilakan,0.6440733075141907,svr,0.6426286697387695,thilakan
+Indian Celebrities Group Pictures (8).jpeg,4,50,47,63,64,aditi,0.6649113893508911,nagarjuna,0.6133038997650146,aditi
+Indian Celebrities Group Pictures (8).jpeg,5,78,42,91,59,avinash,0.6916210055351257,ramana_reddy,0.6727577447891235,avinash
+Indian Celebrities Group Pictures (8).jpeg,6,238,65,251,80,suresh_gopi,0.7369367480278015,siddique,0.7332534193992615,suresh_gopi
+Indian Celebrities Group Pictures (8).jpeg,7,174,37,187,53,jagathi,0.6900463700294495,tanikella_bharani,0.6823068261146545,jagathi
+Indian Celebrities Group Pictures (8).jpeg,8,234,49,247,65,jamuna,0.665797770023346,kajal_agarwal,0.6330092549324036,jamuna
+Indian Celebrities Group Pictures (8).jpeg,9,133,42,146,56,nagarjuna,0.7724578380584717,nagarjuna,0.7593175768852234,nagarjuna
+Indian Celebrities Group Pictures (8).jpeg,10,210,36,222,52,suresh_gopi,0.7445033192634583,relangi,0.7314885854721069,suresh_gopi
+Indian Celebrities Group Pictures (8).jpeg,11,215,56,226,71,ramya_krishna,0.7682942152023315,nagarjuna,0.73124098777771,ramya_krishna
+Indian Celebrities Group Pictures (8).jpeg,12,190,58,200,72,nagarjuna,0.817359209060669,leelavathi,0.80494225025177,nagarjuna
+Indian Celebrities Group Pictures (8).jpeg,13,117,40,127,53,nagarjuna,0.7386351823806763,pavithralokesh,0.714737594127655,nagarjuna
+Indian Celebrities Group Pictures.jpeg,0,27,121,47,147,anil_kapoor,0.6381223201751709,mamootty,0.6262434720993042,anil_kapoor
+Indian Celebrities Group Pictures.jpeg,1,113,108,133,133,madhavan,0.6074581146240234,nedumudi_venu,0.5955507755279541,madhavan
+Indian Celebrities Group Pictures.jpeg,2,108,60,126,84,thilakan,0.7157256007194519,atul_kulkarni,0.7068018913269043,thilakan
+Indian Celebrities Group Pictures.jpeg,3,64,85,82,107,nagarjuna,0.7123264074325562,kareena_kapoor,0.6760797500610352,nagarjuna
+Indian Celebrities Group Pictures.jpeg,4,164,85,182,107,kareena_kapoor,0.6575732231140137,simran,0.6517542600631714,kareena_kapoor
+Indian Celebrities Group Pictures.jpeg,5,160,42,176,64,ajay_devgn,0.5509311556816101,rajit_kapoor,0.5381760001182556,ajay_devgn
+Indian Celebrities Group Pictures.jpeg,6,72,40,87,60,arshad_warsi,0.6851745247840881,rajat_kapoor,0.6726394891738892,arshad_warsi
+Indian Celebrities Group Pictures.jpeg,7,131,16,147,35,shashikumar,0.6850290298461914,suresh_gopi,0.6843612790107727,shashikumar
+images (2).jpeg,0,212,14,231,36,innocent,0.6729196906089783,innocent,0.6519659757614136,innocent
+images (2).jpeg,1,176,25,192,42,vinod_khanna,0.6395270228385925,ambresh,0.6091605424880981,vinod_khanna
+images (2).jpeg,2,38,24,50,38,leelavathi,0.6570262312889099,ali,0.6089523434638977,leelavathi
+images (2).jpeg,3,157,26,168,39,ramya_krishna,0.6547521948814392,nedumudi_venu,0.648231565952301,ramya_krishna
+images (2).jpeg,4,142,23,151,36,ambresh,0.721567690372467,ambresh,0.7051406502723694,ambresh
+images (2).jpeg,5,89,37,98,48,shobana,0.9001439213752747,ramaprabha,0.8395366072654724,shobana

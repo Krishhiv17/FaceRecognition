@@ -1,0 +1,103 @@
+{
+  "image": "Bollywood Actors Group Photo135.jpeg",
+  "faces": [
+    {
+      "box": [
+        157.71917724609375,
+        181.7211151123047,
+        236.04385375976562,
+        288.7210388183594
+      ],
+      "det_prob": 0.9998935461044312,
+      "pred_label": "madhavan",
+      "cosine": 0.6337762475013733,
+      "second_label": "dr_rajkumar",
+      "second_cosine": 0.592106282711029,
+      "final_label": "madhavan"
+    },
+    {
+      "box": [
+        700.0265502929688,
+        179.78562927246094,
+        780.43701171875,
+        278.378173828125
+      ],
+      "det_prob": 0.9999061822891235,
+      "pred_label": "abhay_deol",
+      "cosine": 0.7710814476013184,
+      "second_label": "abhay_deol",
+      "second_cosine": 0.6753842234611511,
+      "final_label": "abhay_deol"
+    },
+    {
+      "box": [
+        13.47334098815918,
+        203.92083740234375,
+        89.29589080810547,
+        307.5599365234375
+      ],
+      "det_prob": 0.9999997615814209,
+      "pred_label": "abhay_deol",
+      "cosine": 0.7023600339889526,
+      "second_label": "abhay_deol",
+      "second_cosine": 0.6710382699966431,
+      "final_label": "abhay_deol"
+    },
+    {
+      "box": [
+        655.0892333984375,
+        226.85113525390625,
+        728.4589233398438,
+        328.4755859375
+      ],
+      "det_prob": 0.9977155923843384,
+      "pred_label": "prakash_raj",
+      "cosine": 0.6041471362113953,
+      "second_label": "rajesh_khanna",
+      "second_cosine": 0.5747596621513367,
+      "final_label": "prakash_raj"
+    },
+    {
+      "box": [
+        258.9537353515625,
+        274.12786865234375,
+        330.0875549316406,
+        368.39788818359375
+      ],
+      "det_prob": 0.845368504524231,
+      "pred_label": "ranimukherji",
+      "cosine": 0.753845751285553,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.6985304951667786,
+      "final_label": "ranimukherji"
+    },
+    {
+      "box": [
+        392.7679748535156,
+        239.7129669189453,
+        463.4405212402344,
+        333.2997741699219
+      ],
+      "det_prob": 0.9997559189796448,
+      "pred_label": "rakhee_gulzar",
+      "cosine": 0.6088640093803406,
+      "second_label": "waheeda_rehman",
+      "second_cosine": 0.5892882943153381,
+      "final_label": "rakhee_gulzar"
+    },
+    {
+      "box": [
+        549.4140625,
+        319.4416809082031,
+        620.4674682617188,
+        406.75933837890625
+      ],
+      "det_prob": 0.9999998807907104,
+      "pred_label": "varun",
+      "cosine": 0.6874388456344604,
+      "second_label": "shreyas_talpade",
+      "second_cosine": 0.6825340986251831,
+      "final_label": "varun"
+    }
+  ]
+}

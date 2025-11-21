@@ -1,0 +1,89 @@
+{
+  "image": "images (2).jpeg",
+  "faces": [
+    {
+      "box": [
+        212.3760986328125,
+        14.463417053222656,
+        231.9164581298828,
+        36.67284393310547
+      ],
+      "det_prob": 0.9973037242889404,
+      "pred_label": "innocent",
+      "cosine": 0.6729196906089783,
+      "second_label": "innocent",
+      "second_cosine": 0.6519659757614136,
+      "final_label": "innocent"
+    },
+    {
+      "box": [
+        176.89813232421875,
+        25.0188045501709,
+        192.11317443847656,
+        42.04035186767578
+      ],
+      "det_prob": 0.9561727643013,
+      "pred_label": "vinod_khanna",
+      "cosine": 0.6395270228385925,
+      "second_label": "ambresh",
+      "second_cosine": 0.6091605424880981,
+      "final_label": "vinod_khanna"
+    },
+    {
+      "box": [
+        38.07242965698242,
+        24.582138061523438,
+        50.67145538330078,
+        38.924617767333984
+      ],
+      "det_prob": 0.9984427094459534,
+      "pred_label": "leelavathi",
+      "cosine": 0.6570262312889099,
+      "second_label": "ali",
+      "second_cosine": 0.6089523434638977,
+      "final_label": "leelavathi"
+    },
+    {
+      "box": [
+        157.72239685058594,
+        26.24984359741211,
+        168.9037322998047,
+        39.952693939208984
+      ],
+      "det_prob": 0.9305810332298279,
+      "pred_label": "ramya_krishna",
+      "cosine": 0.6547521948814392,
+      "second_label": "nedumudi_venu",
+      "second_cosine": 0.648231565952301,
+      "final_label": "ramya_krishna"
+    },
+    {
+      "box": [
+        142.47071838378906,
+        23.708505630493164,
+        151.8839874267578,
+        36.44234085083008
+      ],
+      "det_prob": 0.9259828925132751,
+      "pred_label": "ambresh",
+      "cosine": 0.721567690372467,
+      "second_label": "ambresh",
+      "second_cosine": 0.7051406502723694,
+      "final_label": "ambresh"
+    },
+    {
+      "box": [
+        89.14103698730469,
+        37.167816162109375,
+        98.50445556640625,
+        48.562034606933594
+      ],
+      "det_prob": 0.930425226688385,
+      "pred_label": "shobana",
+      "cosine": 0.9001439213752747,
+      "second_label": "ramaprabha",
+      "second_cosine": 0.8395366072654724,
+      "final_label": "shobana"
+    }
+  ]
+}

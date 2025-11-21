@@ -1,0 +1,131 @@
+{
+  "image": "Indian Actors Group Photo (8).jpg",
+  "faces": [
+    {
+      "box": [
+        484.65802001953125,
+        187.4025421142578,
+        546.477783203125,
+        276.3586120605469
+      ],
+      "det_prob": 0.9998051524162292,
+      "pred_label": "amitabh_bachchan",
+      "cosine": 0.8595798015594482,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.8552517294883728,
+      "final_label": "amitabh_bachchan"
+    },
+    {
+      "box": [
+        319.3920593261719,
+        178.1477508544922,
+        381.3872375488281,
+        262.9438171386719
+      ],
+      "det_prob": 0.9999960660934448,
+      "pred_label": "shah_rukh_khan",
+      "cosine": 0.8085175156593323,
+      "second_label": "shah_rukh_khan",
+      "second_cosine": 0.7461037039756775,
+      "final_label": "shah_rukh_khan"
+    },
+    {
+      "box": [
+        622.8923950195312,
+        160.53160095214844,
+        681.5582885742188,
+        239.55535888671875
+      ],
+      "det_prob": 0.9999960660934448,
+      "pred_label": "priyanka_chopra",
+      "cosine": 0.8466687798500061,
+      "second_label": "priyanka_chopra",
+      "second_cosine": 0.842214047908783,
+      "final_label": "priyanka_chopra"
+    },
+    {
+      "box": [
+        181.79103088378906,
+        179.468994140625,
+        234.5870361328125,
+        255.6590118408203
+      ],
+      "det_prob": 0.9986866116523743,
+      "pred_label": "salman_khan",
+      "cosine": 0.791279137134552,
+      "second_label": "salman_khan",
+      "second_cosine": 0.7804840207099915,
+      "final_label": "salman_khan"
+    },
+    {
+      "box": [
+        415.0216369628906,
+        61.42384338378906,
+        472.821044921875,
+        129.99264526367188
+      ],
+      "det_prob": 0.9999909400939941,
+      "pred_label": "saif_ali_khan",
+      "cosine": 0.8641754984855652,
+      "second_label": "saif_ali_khan",
+      "second_cosine": 0.8623055815696716,
+      "final_label": "saif_ali_khan"
+    },
+    {
+      "box": [
+        569.686767578125,
+        63.425804138183594,
+        621.190673828125,
+        129.41424560546875
+      ],
+      "det_prob": 0.9999657869338989,
+      "pred_label": "prabhas",
+      "cosine": 0.5544831156730652,
+      "second_label": "prabhas",
+      "second_cosine": 0.5385448932647705,
+      "final_label": "prabhas"
+    },
+    {
+      "box": [
+        64.89286804199219,
+        137.86419677734375,
+        114.13163757324219,
+        199.57867431640625
+      ],
+      "det_prob": 0.9998373985290527,
+      "pred_label": "vidya_balan",
+      "cosine": 0.7699888944625854,
+      "second_label": "vidya_balan",
+      "second_cosine": 0.7680915594100952,
+      "final_label": "vidya_balan"
+    },
+    {
+      "box": [
+        173.30328369140625,
+        58.35203552246094,
+        219.175537109375,
+        121.12925720214844
+      ],
+      "det_prob": 0.9995378255844116,
+      "pred_label": "siddique",
+      "cosine": 0.6653023958206177,
+      "second_label": "madhavan",
+      "second_cosine": 0.6477428078651428,
+      "final_label": "siddique"
+    },
+    {
+      "box": [
+        299.9823303222656,
+        55.513526916503906,
+        342.6030578613281,
+        111.85064697265625
+      ],
+      "det_prob": 0.9999417066574097,
+      "pred_label": "simran",
+      "cosine": 0.7341963648796082,
+      "second_label": "shobana",
+      "second_cosine": 0.6768818497657776,
+      "final_label": "simran"
+    }
+  ]
+}

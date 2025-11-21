@@ -1,0 +1,61 @@
+{
+  "image": "Bollywood Actors Group Photo (2).jpg",
+  "faces": [
+    {
+      "box": [
+        114.92088317871094,
+        69.18569946289062,
+        197.11219787597656,
+        187.10775756835938
+      ],
+      "det_prob": 0.9991231560707092,
+      "pred_label": "salman_khan",
+      "cosine": 0.8430252075195312,
+      "second_label": "salman_khan",
+      "second_cosine": 0.8407877683639526,
+      "final_label": "salman_khan"
+    },
+    {
+      "box": [
+        439.7254943847656,
+        86.65795135498047,
+        527.337890625,
+        191.7384796142578
+      ],
+      "det_prob": 0.9999978542327881,
+      "pred_label": "mammootty",
+      "cosine": 0.6671304702758789,
+      "second_label": "tenniskrishna",
+      "second_cosine": 0.6647850275039673,
+      "final_label": "mammootty"
+    },
+    {
+      "box": [
+        342.13232421875,
+        163.63082885742188,
+        406.6162414550781,
+        245.4236602783203
+      ],
+      "det_prob": 0.9998573064804077,
+      "pred_label": "savithri",
+      "cosine": 0.5743791460990906,
+      "second_label": "ramesh_arvind",
+      "second_cosine": 0.5591714978218079,
+      "final_label": "savithri"
+    },
+    {
+      "box": [
+        52.47554016113281,
+        167.66412353515625,
+        94.2178955078125,
+        215.26979064941406
+      ],
+      "det_prob": 0.8345189094543457,
+      "pred_label": "thilakan",
+      "cosine": 0.7399818301200867,
+      "second_label": "svr",
+      "second_cosine": 0.724422812461853,
+      "final_label": "thilakan"
+    }
+  ]
+}

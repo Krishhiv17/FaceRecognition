@@ -1,0 +1,61 @@
+{
+  "image": "Bollywood Actors Group Photo.jpg",
+  "faces": [
+    {
+      "box": [
+        103.97343444824219,
+        23.325754165649414,
+        145.388427734375,
+        79.05171966552734
+      ],
+      "det_prob": 0.9999806880950928,
+      "pred_label": "abhay_deol",
+      "cosine": 0.7270569801330566,
+      "second_label": "venkatesh",
+      "second_cosine": 0.7090259790420532,
+      "final_label": "abhay_deol"
+    },
+    {
+      "box": [
+        206.7758331298828,
+        19.75983238220215,
+        242.571044921875,
+        69.87393188476562
+      ],
+      "det_prob": 0.9999314546585083,
+      "pred_label": "ranbir_kapoor",
+      "cosine": 0.8720775246620178,
+      "second_label": "ranbir_kapoor",
+      "second_cosine": 0.8418380618095398,
+      "final_label": "ranbir_kapoor"
+    },
+    {
+      "box": [
+        150.08865356445312,
+        198.734130859375,
+        185.17440795898438,
+        247.6550750732422
+      ],
+      "det_prob": 0.8134076595306396,
+      "pred_label": "ritika",
+      "cosine": 0.7562251091003418,
+      "second_label": "jayaprakash",
+      "second_cosine": 0.7430678009986877,
+      "final_label": "ritika"
+    },
+    {
+      "box": [
+        285.99151611328125,
+        34.6082763671875,
+        320.2481384277344,
+        79.69001770019531
+      ],
+      "det_prob": 0.9975595474243164,
+      "pred_label": "anil_kapoor",
+      "cosine": 0.8084153532981873,
+      "second_label": "anil_kapoor",
+      "second_cosine": 0.7966796159744263,
+      "final_label": "anil_kapoor"
+    }
+  ]
+}

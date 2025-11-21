@@ -1,0 +1,341 @@
+{
+  "image": "Indian Celebrities Group Pictures (5).jpeg",
+  "faces": [
+    {
+      "box": [
+        -21.155879974365234,
+        47.68081283569336,
+        18.941783905029297,
+        90.24886322021484
+      ],
+      "det_prob": 0.9998866319656372,
+      "pred_label": "vajramuni",
+      "cosine": 0.700758159160614,
+      "second_label": "k_viswanath",
+      "second_cosine": 0.679183304309845,
+      "final_label": "vajramuni"
+    },
+    {
+      "box": [
+        14.78897762298584,
+        124.86524963378906,
+        47.198394775390625,
+        168.19381713867188
+      ],
+      "det_prob": 0.9999961853027344,
+      "pred_label": "shobana",
+      "cosine": 0.7208240032196045,
+      "second_label": "bhanupriya",
+      "second_cosine": 0.6697396636009216,
+      "final_label": "shobana"
+    },
+    {
+      "box": [
+        84.76634216308594,
+        108.85987854003906,
+        114.69099426269531,
+        149.68765258789062
+      ],
+      "det_prob": 0.999722421169281,
+      "pred_label": "riteish_deshmukh",
+      "cosine": 0.8279040455818176,
+      "second_label": "riteish_deshmukh",
+      "second_cosine": 0.7865248322486877,
+      "final_label": "riteish_deshmukh"
+    },
+    {
+      "box": [
+        -12.314454078674316,
+        88.25226593017578,
+        21.64449691772461,
+        124.06995391845703
+      ],
+      "det_prob": 0.9979506134986877,
+      "pred_label": "madhuri_dixit",
+      "cosine": 0.6059061884880066,
+      "second_label": "kajal_agarwal",
+      "second_cosine": 0.5814911723136902,
+      "final_label": "madhuri_dixit"
+    },
+    {
+      "box": [
+        138.33743286132812,
+        54.20417785644531,
+        166.18128967285156,
+        94.91777038574219
+      ],
+      "det_prob": 0.9996840953826904,
+      "pred_label": "salman_khan",
+      "cosine": 0.762873649597168,
+      "second_label": "salman_khan",
+      "second_cosine": 0.7394759654998779,
+      "final_label": "salman_khan"
+    },
+    {
+      "box": [
+        283.4355163574219,
+        74.89845275878906,
+        312.9931335449219,
+        108.94510650634766
+      ],
+      "det_prob": 0.9999657869338989,
+      "pred_label": "leelavathi",
+      "cosine": 0.5408380031585693,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.46205195784568787,
+      "final_label": "leelavathi"
+    },
+    {
+      "box": [
+        42.77444076538086,
+        82.21793365478516,
+        67.95274353027344,
+        114.66156768798828
+      ],
+      "det_prob": 0.9999992847442627,
+      "pred_label": "jaya_bhaduri",
+      "cosine": 0.7489745616912842,
+      "second_label": "ranimukherji",
+      "second_cosine": 0.688821017742157,
+      "final_label": "jaya_bhaduri"
+    },
+    {
+      "box": [
+        184.45281982421875,
+        51.73426818847656,
+        207.1470947265625,
+        82.78407287597656
+      ],
+      "det_prob": 0.9998570680618286,
+      "pred_label": "madhuri_dixit",
+      "cosine": 0.6303641200065613,
+      "second_label": "bharathi",
+      "second_cosine": 0.6150513291358948,
+      "final_label": "madhuri_dixit"
+    },
+    {
+      "box": [
+        268.0557861328125,
+        35.44504928588867,
+        291.5055236816406,
+        65.49064636230469
+      ],
+      "det_prob": 0.998190701007843,
+      "pred_label": "pawan_malhotra",
+      "cosine": 0.6763172149658203,
+      "second_label": "avinash",
+      "second_cosine": 0.6638140678405762,
+      "final_label": "pawan_malhotra"
+    },
+    {
+      "box": [
+        84.77957153320312,
+        56.29422378540039,
+        107.11028289794922,
+        86.30459594726562
+      ],
+      "det_prob": 0.9993752837181091,
+      "pred_label": "savithri",
+      "cosine": 0.6626439690589905,
+      "second_label": "rimisen",
+      "second_cosine": 0.6614488959312439,
+      "final_label": "savithri"
+    },
+    {
+      "box": [
+        295.16400146484375,
+        13.88229751586914,
+        318.57635498046875,
+        40.12269973754883
+      ],
+      "det_prob": 0.9961645603179932,
+      "pred_label": "siddique",
+      "cosine": 0.6316074132919312,
+      "second_label": "srihari",
+      "second_cosine": 0.5556948184967041,
+      "final_label": "siddique"
+    },
+    {
+      "box": [
+        240.69937133789062,
+        66.63499450683594,
+        262.71856689453125,
+        94.04915618896484
+      ],
+      "det_prob": 0.9999048709869385,
+      "pred_label": "soundarya",
+      "cosine": 0.6131383776664734,
+      "second_label": "kangana_ranaut",
+      "second_cosine": 0.5953763723373413,
+      "final_label": "soundarya"
+    },
+    {
+      "box": [
+        203.66757202148438,
+        20.607805252075195,
+        224.3075408935547,
+        48.15766143798828
+      ],
+      "det_prob": 0.9999880790710449,
+      "pred_label": "ramana_reddy",
+      "cosine": 0.7134748101234436,
+      "second_label": "nagarjuna",
+      "second_cosine": 0.6567971110343933,
+      "final_label": "ramana_reddy"
+    },
+    {
+      "box": [
+        30.810108184814453,
+        37.71525192260742,
+        51.9334831237793,
+        64.24112701416016
+      ],
+      "det_prob": 0.9999791383743286,
+      "pred_label": "sailendra_mukherjee",
+      "cosine": 0.577394962310791,
+      "second_label": "sailendra_mukherjee",
+      "second_cosine": 0.5743398666381836,
+      "final_label": "sailendra_mukherjee"
+    },
+    {
+      "box": [
+        114.36006927490234,
+        44.41957092285156,
+        135.3318328857422,
+        70.938232421875
+      ],
+      "det_prob": 0.9957868456840515,
+      "pred_label": "amrish_puri",
+      "cosine": 0.6539731621742249,
+      "second_label": "girish_karnad",
+      "second_cosine": 0.6380950808525085,
+      "final_label": "amrish_puri"
+    },
+    {
+      "box": [
+        59.041805267333984,
+        46.05684280395508,
+        78.27922058105469,
+        70.3113784790039
+      ],
+      "det_prob": 0.9991256594657898,
+      "pred_label": "aarthi",
+      "cosine": 0.5378057360649109,
+      "second_label": "kajol",
+      "second_cosine": 0.5021812915802002,
+      "final_label": "aarthi"
+    },
+    {
+      "box": [
+        60.49039840698242,
+        29.151914596557617,
+        76.87601470947266,
+        49.885032653808594
+      ],
+      "det_prob": 0.9944766163825989,
+      "pred_label": "rajat_kapoor",
+      "cosine": 0.5745342969894409,
+      "second_label": "innocent",
+      "second_cosine": 0.5707119703292847,
+      "final_label": "rajat_kapoor"
+    },
+    {
+      "box": [
+        244.25445556640625,
+        29.673097610473633,
+        259.54901123046875,
+        50.416072845458984
+      ],
+      "det_prob": 0.9994497895240784,
+      "pred_label": "pavithralokesh",
+      "cosine": 0.6844596862792969,
+      "second_label": "suryakantham",
+      "second_cosine": 0.6821616888046265,
+      "final_label": "pavithralokesh"
+    },
+    {
+      "box": [
+        169.87835693359375,
+        31.09844970703125,
+        184.65390014648438,
+        50.07229232788086
+      ],
+      "det_prob": 0.9996811151504517,
+      "pred_label": "bharathi",
+      "cosine": 0.7370503544807434,
+      "second_label": "bharathi",
+      "second_cosine": 0.7370503544807434,
+      "final_label": "bharathi"
+    },
+    {
+      "box": [
+        94.74544525146484,
+        29.367111206054688,
+        109.4555435180664,
+        45.969852447509766
+      ],
+      "det_prob": 0.9996803998947144,
+      "pred_label": "innocent",
+      "cosine": 0.6310097575187683,
+      "second_label": "innocent",
+      "second_cosine": 0.6069404482841492,
+      "final_label": "innocent"
+    },
+    {
+      "box": [
+        79.72107696533203,
+        40.79379653930664,
+        93.13056945800781,
+        58.68146514892578
+      ],
+      "det_prob": 0.8799794316291809,
+      "pred_label": "aarthi",
+      "cosine": 0.6080674529075623,
+      "second_label": "suresh_gopi",
+      "second_cosine": 0.6035798192024231,
+      "final_label": "aarthi"
+    },
+    {
+      "box": [
+        187.65704345703125,
+        22.909887313842773,
+        200.42572021484375,
+        39.73040771484375
+      ],
+      "det_prob": 0.9990262985229492,
+      "pred_label": "mukesh",
+      "cosine": 0.6526744961738586,
+      "second_label": "balakrishna",
+      "second_cosine": 0.6343085169792175,
+      "final_label": "mukesh"
+    },
+    {
+      "box": [
+        143.2879638671875,
+        32.07050704956055,
+        156.3297576904297,
+        48.332237243652344
+      ],
+      "det_prob": 0.9282847046852112,
+      "pred_label": "prema_nazir",
+      "cosine": 0.758955717086792,
+      "second_label": "shashikumar",
+      "second_cosine": 0.7310048341751099,
+      "final_label": "prema_nazir"
+    },
+    {
+      "box": [
+        114.2458724975586,
+        21.167448043823242,
+        124.83269500732422,
+        33.41362380981445
+      ],
+      "det_prob": 0.9952527284622192,
+      "pred_label": "innocent",
+      "cosine": 0.7418912649154663,
+      "second_label": "shobana",
+      "second_cosine": 0.6646246314048767,
+      "final_label": "innocent"
+    }
+  ]
+}

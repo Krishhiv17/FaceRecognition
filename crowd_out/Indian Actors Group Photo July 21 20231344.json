@@ -1,0 +1,159 @@
+{
+  "image": "Indian Actors Group Photo July 21 20231344.jpeg",
+  "faces": [
+    {
+      "box": [
+        595.6203002929688,
+        260.068359375,
+        755.31103515625,
+        483.9174499511719
+      ],
+      "det_prob": 1.0,
+      "pred_label": "amitabh_bachchan",
+      "cosine": 0.6499826908111572,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.6450151801109314,
+      "final_label": "amitabh_bachchan"
+    },
+    {
+      "box": [
+        1463.212646484375,
+        201.7040252685547,
+        1625.4769287109375,
+        416.33404541015625
+      ],
+      "det_prob": 0.9981631636619568,
+      "pred_label": "ranveer_singh",
+      "cosine": 0.7800323963165283,
+      "second_label": "ranveer_singh",
+      "second_cosine": 0.7593589425086975,
+      "final_label": "ranveer_singh"
+    },
+    {
+      "box": [
+        970.8512573242188,
+        298.4233093261719,
+        1130.493896484375,
+        498.535888671875
+      ],
+      "det_prob": 0.9999997615814209,
+      "pred_label": "anr",
+      "cosine": 0.769365131855011,
+      "second_label": "sharmila_tagore",
+      "second_cosine": 0.632244884967804,
+      "final_label": "anr"
+    },
+    {
+      "box": [
+        109.23475646972656,
+        381.8457946777344,
+        210.50082397460938,
+        513.422119140625
+      ],
+      "det_prob": 1.0,
+      "pred_label": "huma_qureshi",
+      "cosine": 0.616627037525177,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.5513496398925781,
+      "final_label": "huma_qureshi"
+    },
+    {
+      "box": [
+        1786.44140625,
+        425.53924560546875,
+        1873.8126220703125,
+        533.168701171875
+      ],
+      "det_prob": 0.9999706745147705,
+      "pred_label": "tanikella_bharani",
+      "cosine": 0.6497181057929993,
+      "second_label": "ntr",
+      "second_cosine": 0.6417102813720703,
+      "final_label": "tanikella_bharani"
+    },
+    {
+      "box": [
+        1392.8826904296875,
+        427.86590576171875,
+        1468.5960693359375,
+        519.9325561523438
+      ],
+      "det_prob": 0.999453604221344,
+      "pred_label": "anr",
+      "cosine": 0.6291053295135498,
+      "second_label": "ntr",
+      "second_cosine": 0.6197869777679443,
+      "final_label": "anr"
+    },
+    {
+      "box": [
+        -7.842471122741699,
+        1087.8677978515625,
+        53.52886962890625,
+        1159.14208984375
+      ],
+      "det_prob": 0.9366068840026855,
+      "pred_label": "shivaram",
+      "cosine": 0.7603577375411987,
+      "second_label": "cochinhaneefa",
+      "second_cosine": 0.7553253173828125,
+      "final_label": "shivaram"
+    },
+    {
+      "box": [
+        1258.7952880859375,
+        497.1400451660156,
+        1313.7252197265625,
+        565.9518432617188
+      ],
+      "det_prob": 0.9959720969200134,
+      "pred_label": "bhanupriya",
+      "cosine": 0.8066282868385315,
+      "second_label": "trisha",
+      "second_cosine": 0.776311993598938,
+      "final_label": "bhanupriya"
+    },
+    {
+      "box": [
+        63.574954986572266,
+        1338.66015625,
+        78.49856567382812,
+        1359.2216796875
+      ],
+      "det_prob": 0.8667793273925781,
+      "pred_label": "brahmanandam",
+      "cosine": 0.8979263305664062,
+      "second_label": "ramya_krishna",
+      "second_cosine": 0.8882413506507874,
+      "final_label": "brahmanandam"
+    },
+    {
+      "box": [
+        172.01760864257812,
+        1334.5726318359375,
+        186.43324279785156,
+        1353.2940673828125
+      ],
+      "det_prob": 0.8156194686889648,
+      "pred_label": "brahmanandam",
+      "cosine": 0.9121444821357727,
+      "second_label": "thilakan",
+      "second_cosine": 0.9106460213661194,
+      "final_label": "brahmanandam"
+    },
+    {
+      "box": [
+        1438.5142822265625,
+        594.4288940429688,
+        1452.2967529296875,
+        609.6842651367188
+      ],
+      "det_prob": 0.7047450542449951,
+      "pred_label": "thilakan",
+      "cosine": 0.7651010155677795,
+      "second_label": "mammukoya",
+      "second_cosine": 0.7446156144142151,
+      "final_label": "thilakan"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "image": "Indian Actors Group Photo (7).jpg",
+  "faces": [
+    {
+      "box": [
+        58.62504959106445,
+        105.90911102294922,
+        101.1689224243164,
+        162.2551727294922
+      ],
+      "det_prob": 0.9993107318878174,
+      "pred_label": "randeep_hooda",
+      "cosine": 0.5476363897323608,
+      "second_label": "rajesh_khanna",
+      "second_cosine": 0.5473741292953491,
+      "final_label": "randeep_hooda"
+    },
+    {
+      "box": [
+        140.1622772216797,
+        132.6152801513672,
+        185.125732421875,
+        185.4879150390625
+      ],
+      "det_prob": 0.9994736313819885,
+      "pred_label": "varun_dhawan",
+      "cosine": 0.7589513659477234,
+      "second_label": "varun_dhawan",
+      "second_cosine": 0.7373821139335632,
+      "final_label": "varun_dhawan"
+    },
+    {
+      "box": [
+        90.45608520507812,
+        36.91314697265625,
+        131.67588806152344,
+        89.86759948730469
+      ],
+      "det_prob": 0.998921275138855,
+      "pred_label": "ayushmann_khurrana",
+      "cosine": 0.6237118244171143,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.6008901596069336,
+      "final_label": "ayushmann_khurrana"
+    }
+  ]
+}

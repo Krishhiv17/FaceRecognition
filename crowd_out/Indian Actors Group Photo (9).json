@@ -1,0 +1,75 @@
+{
+  "image": "Indian Actors Group Photo (9).jpg",
+  "faces": [
+    {
+      "box": [
+        32.26335144042969,
+        36.88649368286133,
+        85.61177825927734,
+        104.86932373046875
+      ],
+      "det_prob": 0.9999890327453613,
+      "pred_label": "anupam_kher",
+      "cosine": 0.6519069671630859,
+      "second_label": "venkatesh",
+      "second_cosine": 0.6416172385215759,
+      "final_label": "anupam_kher"
+    },
+    {
+      "box": [
+        389.6522521972656,
+        44.603694915771484,
+        436.03851318359375,
+        103.5853271484375
+      ],
+      "det_prob": 0.999988317489624,
+      "pred_label": "dwarkish",
+      "cosine": 0.688266396522522,
+      "second_label": "amrish_puri",
+      "second_cosine": 0.6772580742835999,
+      "final_label": "dwarkish"
+    },
+    {
+      "box": [
+        524.4835205078125,
+        67.20906066894531,
+        568.3624877929688,
+        128.68084716796875
+      ],
+      "det_prob": 0.9999914169311523,
+      "pred_label": "hrithik_roshan",
+      "cosine": 0.6298703551292419,
+      "second_label": "paresh_raval",
+      "second_cosine": 0.628349244594574,
+      "final_label": "hrithik_roshan"
+    },
+    {
+      "box": [
+        307.23077392578125,
+        59.039756774902344,
+        351.9865417480469,
+        115.90477752685547
+      ],
+      "det_prob": 0.9999998807907104,
+      "pred_label": "kareena_kapoor",
+      "cosine": 0.8067121505737305,
+      "second_label": "kareena_kapoor",
+      "second_cosine": 0.799460768699646,
+      "final_label": "kareena_kapoor"
+    },
+    {
+      "box": [
+        172.58404541015625,
+        35.59352493286133,
+        213.89370727539062,
+        91.39468383789062
+      ],
+      "det_prob": 0.9999901056289673,
+      "pred_label": "madhavan",
+      "cosine": 0.6312451362609863,
+      "second_label": "madhavan",
+      "second_cosine": 0.5829949975013733,
+      "final_label": "madhavan"
+    }
+  ]
+}

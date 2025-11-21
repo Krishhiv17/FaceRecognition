@@ -1,0 +1,117 @@
+{
+  "image": "Indian Celebrities Group Pictures (3).jpeg",
+  "faces": [
+    {
+      "box": [
+        113.29350280761719,
+        40.5059700012207,
+        125.97697448730469,
+        55.89003372192383
+      ],
+      "det_prob": 0.9996441602706909,
+      "pred_label": "aditi",
+      "cosine": 0.7801872491836548,
+      "second_label": "srihari",
+      "second_cosine": 0.6818091869354248,
+      "final_label": "aditi"
+    },
+    {
+      "box": [
+        49.21366500854492,
+        69.8197250366211,
+        61.77751922607422,
+        85.32115936279297
+      ],
+      "det_prob": 0.9998422861099243,
+      "pred_label": "aditi",
+      "cosine": 0.7689494490623474,
+      "second_label": "rajesh_khanna",
+      "second_cosine": 0.5978721380233765,
+      "final_label": "aditi"
+    },
+    {
+      "box": [
+        15.943215370178223,
+        33.8521614074707,
+        26.685993194580078,
+        47.57490158081055
+      ],
+      "det_prob": 0.9984319806098938,
+      "pred_label": "madhu",
+      "cosine": 0.7961866855621338,
+      "second_label": "jose_prakash",
+      "second_cosine": 0.7704095244407654,
+      "final_label": "madhu"
+    },
+    {
+      "box": [
+        173.44090270996094,
+        43.48701858520508,
+        184.3191680908203,
+        56.32850646972656
+      ],
+      "det_prob": 0.9797881245613098,
+      "pred_label": "lakshmidevi",
+      "cosine": 0.7795854210853577,
+      "second_label": "kavya_madhavan",
+      "second_cosine": 0.7787606120109558,
+      "final_label": "lakshmidevi"
+    },
+    {
+      "box": [
+        209.7751007080078,
+        46.92026901245117,
+        219.9113311767578,
+        60.39456558227539
+      ],
+      "det_prob": 0.8531589508056641,
+      "pred_label": "prema_nazir",
+      "cosine": 0.8477253317832947,
+      "second_label": "annapoorna",
+      "second_cosine": 0.8282867074012756,
+      "final_label": "prema_nazir"
+    },
+    {
+      "box": [
+        147.80783081054688,
+        50.34170913696289,
+        157.3160858154297,
+        63.64582061767578
+      ],
+      "det_prob": 0.9281637072563171,
+      "pred_label": "mamootty",
+      "cosine": 0.7049659490585327,
+      "second_label": "hrithik_roshan",
+      "second_cosine": 0.6883291602134705,
+      "final_label": "mamootty"
+    },
+    {
+      "box": [
+        54.903133392333984,
+        40.65962600708008,
+        64.02515411376953,
+        54.2758674621582
+      ],
+      "det_prob": 0.9960567951202393,
+      "pred_label": "shashikumar",
+      "cosine": 0.8217130899429321,
+      "second_label": "ramya_krishna",
+      "second_cosine": 0.8083413243293762,
+      "final_label": "shashikumar"
+    },
+    {
+      "box": [
+        85.39912414550781,
+        37.422691345214844,
+        94.3475341796875,
+        49.450679779052734
+      ],
+      "det_prob": 0.9813164472579956,
+      "pred_label": "nedumudi_venu",
+      "cosine": 0.8528690338134766,
+      "second_label": "kavya_madhavan",
+      "second_cosine": 0.8403260111808777,
+      "final_label": "nedumudi_venu"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "image": "Indian Celebrities Group Pictures (6).jpeg",
+  "faces": [
+    {
+      "box": [
+        203.3006591796875,
+        49.323516845703125,
+        211.71002197265625,
+        60.6539192199707
+      ],
+      "det_prob": 0.9329853057861328,
+      "pred_label": "ramya_krishna",
+      "cosine": 0.7696567177772522,
+      "second_label": "dwarkish",
+      "second_cosine": 0.7652907967567444,
+      "final_label": "ramya_krishna"
+    },
+    {
+      "box": [
+        178.69935607910156,
+        23.29376792907715,
+        186.24948120117188,
+        33.94042205810547
+      ],
+      "det_prob": 0.9754392504692078,
+      "pred_label": "siddique",
+      "cosine": 0.7332947254180908,
+      "second_label": "siddique",
+      "second_cosine": 0.7153627276420593,
+      "final_label": "siddique"
+    }
+  ]
+}

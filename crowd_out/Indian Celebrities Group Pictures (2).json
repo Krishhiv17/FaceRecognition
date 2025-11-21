@@ -1,0 +1,89 @@
+{
+  "image": "Indian Celebrities Group Pictures (2).jpeg",
+  "faces": [
+    {
+      "box": [
+        86.98120880126953,
+        37.21805191040039,
+        97.59960174560547,
+        52.142269134521484
+      ],
+      "det_prob": 0.9953411817550659,
+      "pred_label": "relangi",
+      "cosine": 0.6765511631965637,
+      "second_label": "ntr",
+      "second_cosine": 0.6634230017662048,
+      "final_label": "relangi"
+    },
+    {
+      "box": [
+        20.650651931762695,
+        17.285640716552734,
+        31.59115982055664,
+        30.84853172302246
+      ],
+      "det_prob": 0.7215734720230103,
+      "pred_label": "innocent",
+      "cosine": 0.7218807935714722,
+      "second_label": "svr",
+      "second_cosine": 0.70126873254776,
+      "final_label": "innocent"
+    },
+    {
+      "box": [
+        242.8625946044922,
+        23.47197151184082,
+        253.82559204101562,
+        36.897132873535156
+      ],
+      "det_prob": 0.9770529270172119,
+      "pred_label": "shivaram",
+      "cosine": 0.7001366019248962,
+      "second_label": "lakshmidevi",
+      "second_cosine": 0.6660459041595459,
+      "final_label": "shivaram"
+    },
+    {
+      "box": [
+        51.07884216308594,
+        14.007852554321289,
+        60.82254409790039,
+        26.968387603759766
+      ],
+      "det_prob": 0.9852451682090759,
+      "pred_label": "ramesh_arvind",
+      "cosine": 0.7419530749320984,
+      "second_label": "vinod_khanna",
+      "second_cosine": 0.7324308156967163,
+      "final_label": "ramesh_arvind"
+    },
+    {
+      "box": [
+        16.322011947631836,
+        53.424713134765625,
+        25.10788345336914,
+        65.70552062988281
+      ],
+      "det_prob": 0.9651449918746948,
+      "pred_label": "siddique",
+      "cosine": 0.8474342823028564,
+      "second_label": "lakshmidevi",
+      "second_cosine": 0.8448196649551392,
+      "final_label": "siddique"
+    },
+    {
+      "box": [
+        51.15671157836914,
+        46.12910461425781,
+        59.346038818359375,
+        57.738365173339844
+      ],
+      "det_prob": 0.9807733297348022,
+      "pred_label": "ramya_krishna",
+      "cosine": 0.8698697686195374,
+      "second_label": "shobana",
+      "second_cosine": 0.8557173609733582,
+      "final_label": "ramya_krishna"
+    }
+  ]
+}

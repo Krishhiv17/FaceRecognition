@@ -1,0 +1,61 @@
+{
+  "image": "Bollywood Actors Group Photo (4).jpg",
+  "faces": [
+    {
+      "box": [
+        714.2939453125,
+        179.54119873046875,
+        782.8455810546875,
+        267.2877502441406
+      ],
+      "det_prob": 0.9999394416809082,
+      "pred_label": "ayusha",
+      "cosine": 0.6367043852806091,
+      "second_label": "ayusha",
+      "second_cosine": 0.6125871539115906,
+      "final_label": "ayusha"
+    },
+    {
+      "box": [
+        195.02432250976562,
+        146.51193237304688,
+        257.847900390625,
+        231.83840942382812
+      ],
+      "det_prob": 0.9999850988388062,
+      "pred_label": "akshay_kumar",
+      "cosine": 0.8374961614608765,
+      "second_label": "akshay_kumar",
+      "second_cosine": 0.8037087917327881,
+      "final_label": "akshay_kumar"
+    },
+    {
+      "box": [
+        363.20269775390625,
+        187.78753662109375,
+        424.3956298828125,
+        269.7593078613281
+      ],
+      "det_prob": 0.9999887943267822,
+      "pred_label": "ranimukherji",
+      "cosine": 0.6899535059928894,
+      "second_label": "madhuri_dixit",
+      "second_cosine": 0.6736733317375183,
+      "final_label": "ranimukherji"
+    },
+    {
+      "box": [
+        566.9718627929688,
+        226.11964416503906,
+        621.9953002929688,
+        300.621337890625
+      ],
+      "det_prob": 0.9997895359992981,
+      "pred_label": "rimisen",
+      "cosine": 0.6860307455062866,
+      "second_label": "rimisen",
+      "second_cosine": 0.6711964011192322,
+      "final_label": "rimisen"
+    }
+  ]
+}

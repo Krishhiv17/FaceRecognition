@@ -1,0 +1,117 @@
+{
+  "image": "Indian Celebrities Group Pictures.jpeg",
+  "faces": [
+    {
+      "box": [
+        27.537891387939453,
+        121.361572265625,
+        47.53120422363281,
+        147.890625
+      ],
+      "det_prob": 0.9998925924301147,
+      "pred_label": "anil_kapoor",
+      "cosine": 0.6381223201751709,
+      "second_label": "mamootty",
+      "second_cosine": 0.6262434720993042,
+      "final_label": "anil_kapoor"
+    },
+    {
+      "box": [
+        113.80400848388672,
+        108.433349609375,
+        133.98907470703125,
+        133.9347686767578
+      ],
+      "det_prob": 0.9995748400688171,
+      "pred_label": "madhavan",
+      "cosine": 0.6074581146240234,
+      "second_label": "nedumudi_venu",
+      "second_cosine": 0.5955507755279541,
+      "final_label": "madhavan"
+    },
+    {
+      "box": [
+        108.09799194335938,
+        60.97688674926758,
+        126.71732330322266,
+        84.195556640625
+      ],
+      "det_prob": 0.9988839030265808,
+      "pred_label": "thilakan",
+      "cosine": 0.7157256007194519,
+      "second_label": "atul_kulkarni",
+      "second_cosine": 0.7068018913269043,
+      "final_label": "thilakan"
+    },
+    {
+      "box": [
+        64.26538848876953,
+        85.00543975830078,
+        82.1785888671875,
+        107.13082885742188
+      ],
+      "det_prob": 0.9995125532150269,
+      "pred_label": "nagarjuna",
+      "cosine": 0.7123264074325562,
+      "second_label": "kareena_kapoor",
+      "second_cosine": 0.6760797500610352,
+      "final_label": "nagarjuna"
+    },
+    {
+      "box": [
+        164.85809326171875,
+        85.1379165649414,
+        182.01853942871094,
+        107.02116394042969
+      ],
+      "det_prob": 0.9997836947441101,
+      "pred_label": "kareena_kapoor",
+      "cosine": 0.6575732231140137,
+      "second_label": "simran",
+      "second_cosine": 0.6517542600631714,
+      "final_label": "kareena_kapoor"
+    },
+    {
+      "box": [
+        160.66592407226562,
+        42.40370559692383,
+        176.78485107421875,
+        64.561767578125
+      ],
+      "det_prob": 0.9989771842956543,
+      "pred_label": "ajay_devgn",
+      "cosine": 0.5509311556816101,
+      "second_label": "rajit_kapoor",
+      "second_cosine": 0.5381760001182556,
+      "final_label": "ajay_devgn"
+    },
+    {
+      "box": [
+        72.61613464355469,
+        40.934696197509766,
+        87.27780151367188,
+        60.262794494628906
+      ],
+      "det_prob": 0.9949353337287903,
+      "pred_label": "arshad_warsi",
+      "cosine": 0.6851745247840881,
+      "second_label": "rajat_kapoor",
+      "second_cosine": 0.6726394891738892,
+      "final_label": "arshad_warsi"
+    },
+    {
+      "box": [
+        131.91632080078125,
+        16.685731887817383,
+        147.3296356201172,
+        35.02323913574219
+      ],
+      "det_prob": 0.9995946288108826,
+      "pred_label": "shashikumar",
+      "cosine": 0.6850290298461914,
+      "second_label": "suresh_gopi",
+      "second_cosine": 0.6843612790107727,
+      "final_label": "shashikumar"
+    }
+  ]
+}

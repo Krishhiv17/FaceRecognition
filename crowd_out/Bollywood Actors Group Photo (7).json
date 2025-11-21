@@ -1,0 +1,61 @@
+{
+  "image": "Bollywood Actors Group Photo (7).jpg",
+  "faces": [
+    {
+      "box": [
+        224.79330444335938,
+        38.355533599853516,
+        294.1570129394531,
+        136.61936950683594
+      ],
+      "det_prob": 0.9999995231628418,
+      "pred_label": "akshay_kumar",
+      "cosine": 0.7901155948638916,
+      "second_label": "akshay_kumar",
+      "second_cosine": 0.7896298766136169,
+      "final_label": "akshay_kumar"
+    },
+    {
+      "box": [
+        319.90924072265625,
+        65.92134094238281,
+        364.4483947753906,
+        122.04777526855469
+      ],
+      "det_prob": 0.999607264995575,
+      "pred_label": "rakhee_gulzar",
+      "cosine": 0.6913349628448486,
+      "second_label": "bhanupriya",
+      "second_cosine": 0.6752558350563049,
+      "final_label": "rakhee_gulzar"
+    },
+    {
+      "box": [
+        458.7965087890625,
+        -11.168041229248047,
+        502.4600524902344,
+        44.77766418457031
+      ],
+      "det_prob": 0.9999984502792358,
+      "pred_label": "kajal_agarwal",
+      "cosine": 0.6454105377197266,
+      "second_label": "kajal_agarwal",
+      "second_cosine": 0.6403674483299255,
+      "final_label": "kajal_agarwal"
+    },
+    {
+      "box": [
+        16.046781539916992,
+        18.30461311340332,
+        57.101444244384766,
+        73.3795394897461
+      ],
+      "det_prob": 0.9999696016311646,
+      "pred_label": "rimisen",
+      "cosine": 0.7980547547340393,
+      "second_label": "rimisen",
+      "second_cosine": 0.7844268679618835,
+      "final_label": "rimisen"
+    }
+  ]
+}

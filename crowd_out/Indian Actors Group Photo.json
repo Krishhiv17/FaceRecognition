@@ -1,0 +1,61 @@
+{
+  "image": "Indian Actors Group Photo.png",
+  "faces": [
+    {
+      "box": [
+        139.0502471923828,
+        90.395263671875,
+        205.9308624267578,
+        183.064208984375
+      ],
+      "det_prob": 0.9999955892562866,
+      "pred_label": "arshad_warsi",
+      "cosine": 0.7445976734161377,
+      "second_label": "prakash_raj",
+      "second_cosine": 0.7322404980659485,
+      "final_label": "arshad_warsi"
+    },
+    {
+      "box": [
+        751.998779296875,
+        80.41778564453125,
+        821.2958374023438,
+        169.72007751464844
+      ],
+      "det_prob": 0.9999592304229736,
+      "pred_label": "chinoy",
+      "cosine": 0.5960818529129028,
+      "second_label": "ranveer_singh",
+      "second_cosine": 0.5919144749641418,
+      "final_label": "chinoy"
+    },
+    {
+      "box": [
+        537.1799926757812,
+        161.08261108398438,
+        597.437255859375,
+        243.89657592773438
+      ],
+      "det_prob": 0.9997355341911316,
+      "pred_label": "rimisen",
+      "cosine": 0.6134433746337891,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.6099291443824768,
+      "final_label": "rimisen"
+    },
+    {
+      "box": [
+        356.67144775390625,
+        137.06898498535156,
+        416.8119812011719,
+        215.64402770996094
+      ],
+      "det_prob": 0.9999707937240601,
+      "pred_label": "katrina_kaif",
+      "cosine": 0.6594546437263489,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.6554818153381348,
+      "final_label": "katrina_kaif"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "backbone": "facenet_vggface2",
+  "flip_tta": true,
+  "train_images": 32569,
+  "val_images": 8140,
+  "num_classes": 231,
+  "batch_size": 128,
+  "results": {
+    "svm": {
+      "acc": 0.6197788697788698,
+      "prec": 0.6334645191445653,
+      "rec": 0.6197788697788698,
+      "f1": 0.6148949093854298
+    },
+    "1nn": {
+      "acc": 0.6501228501228501,
+      "prec": 0.6570682768892788,
+      "rec": 0.6501228501228501,
+      "f1": 0.6507901708165822
+    },
+    "svm_star": {
+      "acc": 0.6362407862407863,
+      "prec": 0.6364225756546718,
+      "rec": 0.6362407862407863,
+      "f1": 0.6242419808265481,
+      "C": 0.5,
+      "class_weight": null,
+      "loss": "squared_hinge",
+      "multi": "ovr",
+      "dual": false,
+      "tried": 3
+    },
+    "logreg_star": {
+      "acc": 0.6428746928746929,
+      "prec": 0.6682358626151496,
+      "rec": 0.6428746928746929,
+      "f1": 0.6481997247859453,
+      "C": 5.0
+    },
+    "ensemble": {
+      "acc": 0.662039312039312,
+      "prec": 0.6657711161883337,
+      "rec": 0.662039312039312,
+      "f1": 0.6552926931372892
+    }
+  },
+  "artifacts": {
+    "emb_train_npy": "deep_out_indian_opt/emb_facenet_vggface2_d48321bee3_train.npy",
+    "emb_val_npy": "deep_out_indian_opt/emb_facenet_vggface2_d48321bee3_val.npy",
+    "svm_pickle": "deep_out_indian_opt/svm_facenet_vggface2_d48321bee3.pkl",
+    "knn_pickle": "deep_out_indian_opt/knn_facenet_vggface2_d48321bee3.pkl",
+    "confusion_matrix_png": "deep_out_indian_opt/confusion_matrix_facenet_vggface2_d48321bee3.png",
+    "metrics_json": "deep_out_indian_opt/metrics_facenet_vggface2_d48321bee3.json"
+  }
+}

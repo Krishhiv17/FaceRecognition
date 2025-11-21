@@ -1,0 +1,47 @@
+{
+  "image": "Indian Celebrities Group Pictures (7).jpeg",
+  "faces": [
+    {
+      "box": [
+        66.45039367675781,
+        95.80904388427734,
+        77.71471405029297,
+        110.2373275756836
+      ],
+      "det_prob": 0.9993595480918884,
+      "pred_label": "k_viswanath",
+      "cosine": 0.535650908946991,
+      "second_label": "mammootty",
+      "second_cosine": 0.5235906839370728,
+      "final_label": "k_viswanath"
+    },
+    {
+      "box": [
+        178.77613830566406,
+        92.58686828613281,
+        190.05865478515625,
+        106.82234191894531
+      ],
+      "det_prob": 0.8756165504455566,
+      "pred_label": "nedumudi_venu",
+      "cosine": 0.7183099985122681,
+      "second_label": "ramaprabha",
+      "second_cosine": 0.7069351077079773,
+      "final_label": "nedumudi_venu"
+    },
+    {
+      "box": [
+        100.94914245605469,
+        61.13128662109375,
+        110.316162109375,
+        72.90467834472656
+      ],
+      "det_prob": 0.8362783789634705,
+      "pred_label": "rameshbhatt",
+      "cosine": 0.7078462243080139,
+      "second_label": "aamair_khan",
+      "second_cosine": 0.6971235871315002,
+      "final_label": "rameshbhatt"
+    }
+  ]
+}

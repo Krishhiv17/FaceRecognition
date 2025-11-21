@@ -1,0 +1,103 @@
+{
+  "image": "Bollywood Actors Group Photo (6).jpg",
+  "faces": [
+    {
+      "box": [
+        932.1286010742188,
+        202.1870880126953,
+        1016.3556518554688,
+        314.65399169921875
+      ],
+      "det_prob": 0.9999817609786987,
+      "pred_label": "chiranjeevi",
+      "cosine": 0.6202371120452881,
+      "second_label": "prabhu_deva",
+      "second_cosine": 0.5818372368812561,
+      "final_label": "chiranjeevi"
+    },
+    {
+      "box": [
+        758.297607421875,
+        252.52064514160156,
+        823.7910766601562,
+        338.0690612792969
+      ],
+      "det_prob": 0.9999971389770508,
+      "pred_label": "paresh_raval",
+      "cosine": 0.699752926826477,
+      "second_label": "shreyas_talpade",
+      "second_cosine": 0.6722836494445801,
+      "final_label": "paresh_raval"
+    },
+    {
+      "box": [
+        434.7153625488281,
+        213.37452697753906,
+        500.7300720214844,
+        297.0886535644531
+      ],
+      "det_prob": 0.9999872446060181,
+      "pred_label": "rishi_kapoor",
+      "cosine": 0.5470022559165955,
+      "second_label": "rajesh_khanna",
+      "second_cosine": 0.5124526023864746,
+      "final_label": "rishi_kapoor"
+    },
+    {
+      "box": [
+        573.988037109375,
+        224.28799438476562,
+        636.508056640625,
+        307.56134033203125
+      ],
+      "det_prob": 0.9999926090240479,
+      "pred_label": "anil_kapoor",
+      "cosine": 0.8358625173568726,
+      "second_label": "anil_kapoor",
+      "second_cosine": 0.8355839848518372,
+      "final_label": "anil_kapoor"
+    },
+    {
+      "box": [
+        59.43678283691406,
+        202.30345153808594,
+        117.57950592041016,
+        277.2662048339844
+      ],
+      "det_prob": 0.9999983310699463,
+      "pred_label": "amitabh_bachchan",
+      "cosine": 0.751707136631012,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.7011632323265076,
+      "final_label": "amitabh_bachchan"
+    },
+    {
+      "box": [
+        323.1130065917969,
+        238.46661376953125,
+        377.9503173828125,
+        311.53314208984375
+      ],
+      "det_prob": 0.999968409538269,
+      "pred_label": "madhuri_dixit",
+      "cosine": 0.643007218837738,
+      "second_label": "madhuri_dixit",
+      "second_cosine": 0.6368197202682495,
+      "final_label": "madhuri_dixit"
+    },
+    {
+      "box": [
+        208.49981689453125,
+        234.54385375976562,
+        251.66903686523438,
+        299.9626770019531
+      ],
+      "det_prob": 0.999868631362915,
+      "pred_label": "rajesh_khanna",
+      "cosine": 0.71885746717453,
+      "second_label": "rajesh_khanna",
+      "second_cosine": 0.7053021788597107,
+      "final_label": "rajesh_khanna"
+    }
+  ]
+}

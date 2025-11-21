@@ -1,0 +1,131 @@
+{
+  "image": "Indian Actors Group Photo (6).jpg",
+  "faces": [
+    {
+      "box": [
+        549.0009155273438,
+        85.54491424560547,
+        592.824951171875,
+        146.72384643554688
+      ],
+      "det_prob": 0.9999995231628418,
+      "pred_label": "sharukh_khan",
+      "cosine": 0.6471376419067383,
+      "second_label": "bhanupriya",
+      "second_cosine": 0.639976441860199,
+      "final_label": "sharukh_khan"
+    },
+    {
+      "box": [
+        464.939453125,
+        67.21358489990234,
+        505.35546875,
+        119.12748718261719
+      ],
+      "det_prob": 0.9999618530273438,
+      "pred_label": "kareena_kapoor",
+      "cosine": 0.8209139704704285,
+      "second_label": "kareena_kapoor",
+      "second_cosine": 0.7884117960929871,
+      "final_label": "kareena_kapoor"
+    },
+    {
+      "box": [
+        365.3159484863281,
+        50.32956314086914,
+        404.73284912109375,
+        102.95649719238281
+      ],
+      "det_prob": 0.9997068047523499,
+      "pred_label": "amitabh_bachchan",
+      "cosine": 0.7094361186027527,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.6855332851409912,
+      "final_label": "amitabh_bachchan"
+    },
+    {
+      "box": [
+        155.45822143554688,
+        58.7304573059082,
+        194.57936096191406,
+        108.00267791748047
+      ],
+      "det_prob": 0.9998599290847778,
+      "pred_label": "avinash",
+      "cosine": 0.7001240849494934,
+      "second_label": "avinash",
+      "second_cosine": 0.6705932021141052,
+      "final_label": "avinash"
+    },
+    {
+      "box": [
+        258.9072265625,
+        63.93617630004883,
+        294.8329162597656,
+        112.7821044921875
+      ],
+      "det_prob": 0.999974250793457,
+      "pred_label": "dwarkish",
+      "cosine": 0.7470738291740417,
+      "second_label": "babu_mohan",
+      "second_cosine": 0.7036057710647583,
+      "final_label": "dwarkish"
+    },
+    {
+      "box": [
+        42.887062072753906,
+        103.10301208496094,
+        74.75202178955078,
+        147.44851684570312
+      ],
+      "det_prob": 0.9999761581420898,
+      "pred_label": "umashri",
+      "cosine": 0.6826657652854919,
+      "second_label": "deepti_naval",
+      "second_cosine": 0.6812174320220947,
+      "final_label": "umashri"
+    },
+    {
+      "box": [
+        197.12522888183594,
+        73.20313262939453,
+        221.2709197998047,
+        111.03815460205078
+      ],
+      "det_prob": 0.9672602415084839,
+      "pred_label": "madhu",
+      "cosine": 0.7544705271720886,
+      "second_label": "babu_mohan",
+      "second_cosine": 0.7003744840621948,
+      "final_label": "madhu"
+    },
+    {
+      "box": [
+        115.99641418457031,
+        86.73753356933594,
+        136.53285217285156,
+        113.65504455566406
+      ],
+      "det_prob": 0.9960970282554626,
+      "pred_label": "venkatesh",
+      "cosine": 0.6523774862289429,
+      "second_label": "nedumudi_venu",
+      "second_cosine": 0.6338355541229248,
+      "final_label": "venkatesh"
+    },
+    {
+      "box": [
+        21.275524139404297,
+        77.24600982666016,
+        39.70958709716797,
+        99.84639739990234
+      ],
+      "det_prob": 0.9882839918136597,
+      "pred_label": "ashwath",
+      "cosine": 0.6512898206710815,
+      "second_label": "lakshmidevi",
+      "second_cosine": 0.6472796201705933,
+      "final_label": "ashwath"
+    }
+  ]
+}

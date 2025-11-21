@@ -1,0 +1,131 @@
+{
+  "image": "32811pitch-(8).jpg",
+  "faces": [
+    {
+      "box": [
+        298.8216552734375,
+        216.06008911132812,
+        389.7050476074219,
+        340.80322265625
+      ],
+      "det_prob": 0.999963641166687,
+      "pred_label": "varun_dhawan",
+      "cosine": 0.6482829451560974,
+      "second_label": "ntr",
+      "second_cosine": 0.6141366362571716,
+      "final_label": "varun_dhawan"
+    },
+    {
+      "box": [
+        519.6390991210938,
+        49.925201416015625,
+        610.3571166992188,
+        168.6624755859375
+      ],
+      "det_prob": 0.9999992847442627,
+      "pred_label": "anr",
+      "cosine": 0.740305483341217,
+      "second_label": "radhika_apte",
+      "second_cosine": 0.7007095217704773,
+      "final_label": "anr"
+    },
+    {
+      "box": [
+        652.8355102539062,
+        45.107147216796875,
+        738.8727416992188,
+        166.85533142089844
+      ],
+      "det_prob": 0.9999955892562866,
+      "pred_label": "ranveer_singh",
+      "cosine": 0.766690194606781,
+      "second_label": "ranveer_singh",
+      "second_cosine": 0.7553990483283997,
+      "final_label": "ranveer_singh"
+    },
+    {
+      "box": [
+        117.94921875,
+        195.76910400390625,
+        205.62486267089844,
+        312.1249084472656
+      ],
+      "det_prob": 0.9999998807907104,
+      "pred_label": "pankaj_tripathi",
+      "cosine": 0.8157097101211548,
+      "second_label": "pankaj_tripathi",
+      "second_cosine": 0.8038576245307922,
+      "final_label": "pankaj_tripathi"
+    },
+    {
+      "box": [
+        623.2356567382812,
+        231.66688537597656,
+        709.2330932617188,
+        348.4307556152344
+      ],
+      "det_prob": 0.9999997615814209,
+      "pred_label": "deepika_padukone",
+      "cosine": 0.8137110471725464,
+      "second_label": "deepika_padukone",
+      "second_cosine": 0.7944058179855347,
+      "final_label": "deepika_padukone"
+    },
+    {
+      "box": [
+        472.65130615234375,
+        216.20925903320312,
+        553.8819580078125,
+        327.00518798828125
+      ],
+      "det_prob": 0.9997469782829285,
+      "pred_label": "amitabh_bachchan",
+      "cosine": 0.675637423992157,
+      "second_label": "amitabh_bachchan",
+      "second_cosine": 0.6308633089065552,
+      "final_label": "amitabh_bachchan"
+    },
+    {
+      "box": [
+        61.608428955078125,
+        26.802536010742188,
+        131.1094970703125,
+        125.73735046386719
+      ],
+      "det_prob": 0.9999961853027344,
+      "pred_label": "siddique",
+      "cosine": 0.625428318977356,
+      "second_label": "rahul_a",
+      "second_cosine": 0.6071523427963257,
+      "final_label": "siddique"
+    },
+    {
+      "box": [
+        221.3302764892578,
+        42.8291130065918,
+        291.54296875,
+        135.97418212890625
+      ],
+      "det_prob": 0.9998899698257446,
+      "pred_label": "ayushmann_khurrana",
+      "cosine": 0.7127421498298645,
+      "second_label": "ayushmann_khurrana",
+      "second_cosine": 0.6957609057426453,
+      "final_label": "ayushmann_khurrana"
+    },
+    {
+      "box": [
+        320.2968444824219,
+        63.88590621948242,
+        391.23968505859375,
+        150.009521484375
+      ],
+      "det_prob": 0.9999144077301025,
+      "pred_label": "katrina_kaif",
+      "cosine": 0.6053080558776855,
+      "second_label": "katrina_kaif",
+      "second_cosine": 0.6031977534294128,
+      "final_label": "katrina_kaif"
+    }
+  ]
+}
