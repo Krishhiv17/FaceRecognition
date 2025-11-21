@@ -1,11 +1,9 @@
-# ------------- CONFIG -------------
 SRC_ROOT    = "./Indian_Face_Dataset"   # contains train/ and val/
 OUT_ROOT    = "./indian_clean_closedset"
 MIN_PER_ID  = 5                         # drop identities with <5 images
 VAL_RATIO   = 0.2
 USE_SYMLINK = True                      # will fallback to copy if symlink fails
 SEED        = 42
-# -----------------------------------
 
 import re, os, random, shutil
 from pathlib import Path

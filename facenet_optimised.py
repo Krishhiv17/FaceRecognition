@@ -1,12 +1,3 @@
-"""
-deep_faces_baseline_optimized.py
-Closed-set face recognition baseline with ArcFace or FaceNet embeddings.
-- Quiet + bounded SVM/LogReg tuning (no convergence spam).
-- Safe lazy imports (no crash if a backbone lib is missing).
-- Robust caching, confusion matrix & reports.
-"""
-
-# ---------------- CONFIG ----------------
 DATA_ROOT        = "./indian_clean_closedset"
 OUT_DIR          = "./deep_out_indian_opt"
 
@@ -30,7 +21,6 @@ ENABLE_ID_FILTER = False
 MIN_TRAIN_PER_ID = 5
 MIN_VAL_PER_ID   = 1
 MAX_TRAIN_PER_ID = None
-# ----------------------------------------
 
 import os, io, gc, json, time, pickle, hashlib, random, collections, itertools, warnings
 from pathlib import Path
@@ -38,6 +28,10 @@ from typing import List, Tuple
 import numpy as np
 from PIL import Image, ImageFile
 ImageFile.LOAD_TRUNCATED_IMAGES = True
+
+import torch
+from torchvision import transforms
+from facenet_pytorch import InceptionResnetV1
 
 import matplotlib.pyplot as plt
 from sklearn.svm import LinearSVC
@@ -49,7 +43,6 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 
 np.random.seed(RANDOM_SEED); random.seed(RANDOM_SEED)
 
-# ----------------- data helpers -----------------
 VALID_EXT = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 def list_imgs(root: Path) -> Tuple[List[Path], List[str], List[str]]:
@@ -74,11 +67,7 @@ def load_rgb(path: Path) -> Image.Image:
 def pil_hflip(im: Image.Image) -> Image.Image:
     return im.transpose(Image.FLIP_LEFT_RIGHT)
 
-# ----------------- backbones -----------------
 class ArcFaceEmbedder:
-    """
-    InsightFace ArcFace (r100) via onnxruntime.
-    """
     def __init__(self):
         try:
             from insightface import model_zoo
@@ -111,15 +100,7 @@ class ArcFaceEmbedder:
         return embs
 
 class FaceNetEmbedder:
-    """
-    FaceNet InceptionResnetV1 (facenet-pytorch, pretrained='vggface2').
-    Uses MPS on Apple Silicon if available, else CUDA, else CPU.
-    """
     def __init__(self):
-        import torch
-        from torchvision import transforms
-        from facenet_pytorch import InceptionResnetV1
-
         self.torch = torch
         if torch.backends.mps.is_available():
             self.device = torch.device("mps")

@@ -1,45 +1,17 @@
-"""
-deep_faces_baseline.py
-Strong closed-set face recognition baseline with ArcFace or FaceNet embeddings.
-
-Layout expected:
-  DATA_ROOT/
-    train/<identity>/*.jpg|png|...
-    val/<identity>/*.jpg|png|...
-
-What it does:
-- Try ArcFace (InsightFace, r100 from buffalo_l). If unavailable, fallback to FaceNet (facenet-pytorch)
-- Batch-embed train & val (with optional flip TTA), L2-normalize
-- Train Linear SVM on train embeddings; evaluate on val
-- Also evaluate 1-NN (cosine) as a non-parametric baseline
-- Save metrics, confusion matrix, and cached embeddings for reuse
-
-Install (pick what you need):
-  pip install insightface onnxruntime  # or onnxruntime-silicon on M1
-  pip install facenet-pytorch torch torchvision
-  pip install scikit-learn pillow numpy matplotlib
-"""
-
-# ---------------- CONFIG ----------------
 DATA_ROOT      = "./indian_clean_closedset"
 OUT_DIR        = "./deep_out_indian"
 
-# Choose backbone preference; script auto-falls back from ARC -> FACENET if needed
 PREFERRED_BACKBONE = "arcface_r100"     # "arcface_r100" or "facenet_vggface2"
 
-# Embedding options
 BATCH_SIZE     = 64
 USE_FLIP_TTA   = True                   # average emb(img) and emb(flipped img)
 RANDOM_SEED    = 42
 
-# Image sizes & normalization per backbone
 ARCFACE_SIZE   = 112                    # ArcFace training size
 FACENET_SIZE   = 160                    # FaceNet training size
 
-# Classifier options
 SVM_C          = 1.0
 SVM_BALANCED   = True
-# ----------------------------------------
 
 import os, io, gc, json, time, pickle, math
 from pathlib import Path
@@ -53,12 +25,15 @@ from sklearn.svm import LinearSVC
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, confusion_matrix, classification_report
 
+import torch
+from torchvision import transforms
+from facenet_pytorch import InceptionResnetV1
+
 import warnings
 warnings.filterwarnings("ignore", category=FutureWarning)
 
 np.random.seed(RANDOM_SEED)
 
-# ----------------- data helpers -----------------
 VALID_EXT = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 def list_imgs(root: Path) -> Tuple[List[Path], List[str], List[str]]:
@@ -85,13 +60,7 @@ def hflip_np(arr: np.ndarray) -> np.ndarray:
     # arr: HxWxC
     return np.ascontiguousarray(arr[:, ::-1, :])
 
-# ----------------- backbones -----------------
 class ArcFaceEmbedder:
-    """
-    InsightFace ArcFace (r100) using onnxruntime via insightface.
-    Input: RGB uint8 image, center-cropped to square, resized to 112, normalized to [-1,1].
-    Output: 512-dim L2-normalized embedding (we still L2 norm again just in case).
-    """
     def __init__(self, model_name="buffalo_l", backend="onnx"):
         try:
             import insightface
@@ -130,16 +99,7 @@ class ArcFaceEmbedder:
         return embs
 
 class FaceNetEmbedder:
-    """
-    FaceNet InceptionResnetV1 (facenet-pytorch, pretrained='vggface2').
-    Input: RGB image, center-cropped, resized to 160, normalized to [-1,1] via (x-0.5)/0.5 after ToTensor.
-    Output: 512-dim L2-normalized embedding.
-    """
     def __init__(self):
-        import torch
-        from torchvision import transforms
-        from facenet_pytorch import InceptionResnetV1
-
         self.torch = torch
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.model = InceptionResnetV1(pretrained='vggface2', classify=False).eval().to(self.device)
@@ -164,9 +124,6 @@ class FaceNetEmbedder:
         return z
 
 def build_embedder(preferred: str):
-    """
-    Returns (name, embedder), preferring ArcFace if available.
-    """
     if preferred == "arcface_r100":
         try:
             emb = ArcFaceEmbedder()
@@ -186,7 +143,6 @@ def build_embedder(preferred: str):
             emb = ArcFaceEmbedder()
             return "arcface_r100", emb
 
-# ----------------- embedding runners -----------------
 def embed_paths(paths: List[Path], embedder, batch=BATCH_SIZE, flip=USE_FLIP_TTA) -> np.ndarray:
     """
     Compute embeddings for a list of image paths with optional flip TTA.
@@ -221,7 +177,6 @@ def embed_paths(paths: List[Path], embedder, batch=BATCH_SIZE, flip=USE_FLIP_TTA
             print(f"[embed] {done}/{N} ({100.0*done/N:5.1f}%)  {done/dt:6.1f} img/s", flush=True)
     return embs.astype(np.float32)
 
-# ----------------- main -----------------
 def main():
     np.random.seed(RANDOM_SEED)
 

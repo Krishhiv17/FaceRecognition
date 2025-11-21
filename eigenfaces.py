@@ -1,4 +1,3 @@
-# ---------------- CONFIG ----------------
 DATA_ROOT     = "./indian_clean_closedset"
 OUT_DIR       = "./eigenfaces_out_indian"
 RESIZE_TO     = 160           # grayscale target size (HxW)
@@ -6,7 +5,6 @@ N_COMPONENTS  = 128           # capped to <= first batch size and <= num_train-1
 BATCH_SIZE    = 128           # reduce to 64 if memory is tight
 GALLERY_CHUNK = 4096          # rows per chunk during cosine search
 SEED          = 42
-# ---------------------------------------
 
 import io, os, gc, json, math, pickle, time
 from pathlib import Path
@@ -22,7 +20,6 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support, cla
 
 rng = np.random.default_rng(SEED)
 
-# ---------------- utils ----------------
 def _progress(stage, done, total, start_t, every=2000):
     if done % every == 0 or done == total:
         dt = max(1e-6, time.time() - start_t)
@@ -88,7 +85,6 @@ def save_eigenfaces_grid(components: np.ndarray, H: int, W: int, out_path: Path,
     plt.figure(figsize=(6,6)); plt.axis('off'); plt.imshow(grid, cmap='gray')
     plt.tight_layout(pad=0); plt.savefig(out_path, dpi=200, bbox_inches='tight'); plt.close()
 
-# --------------- main ----------------
 def main():
     np.random.seed(SEED)
 
@@ -115,7 +111,6 @@ def main():
     H = W = RESIZE_TO
     d = H * W
 
-    # -------- Pass 1: global mean on TRAIN --------
     print("[stage] pass 1/3: computing global mean (train)", flush=True)
     count = 0
     mean_vec = np.zeros((d,), dtype=np.float64)
@@ -132,7 +127,6 @@ def main():
     mean_vec = (mean_vec / count).astype(np.float32)
     print("[done ] mean", flush=True)
 
-    # -------- Pass 2: IncrementalPCA fit on centered TRAIN --------
     print("[stage] pass 2/3: fitting IncrementalPCA (train)", flush=True)
     effective_nc = max(1, min(N_COMPONENTS, count - 1))
     if BATCH_SIZE < effective_nc:
@@ -151,7 +145,6 @@ def main():
     k = ipca.n_components_
     print(f"[done ] IPCA trained with k={k} components.", flush=True)
 
-    # -------- Pass 3: project TRAIN (gallery) to eigenspace --------
     print("[stage] pass 3/3: projecting TRAIN to eigenspace (memmap)", flush=True)
     gallery_dat  = out_dir / "gallery_proj.dat"
     gallery_json = out_dir / "gallery_proj.json"
@@ -178,7 +171,6 @@ def main():
     save_eigenfaces_grid(ipca.components_, H, W, out_dir / "eigenfaces_grid.png", k_show=min(16, k))
     print("[done ] gallery memmap & artifacts saved", flush=True)
 
-    # -------- Evaluate on VAL (closed-set) --------
     print("[stage] evaluating on VAL (closed-set 1-NN cosine)", flush=True)
     gallery_mm = memmap_open(gallery_dat)
     gal_labels = np.load(labels_path, allow_pickle=True)
@@ -218,7 +210,6 @@ def main():
         del imgs, X, Q, best_idx, best_sim
         gc.collect()
 
-    # -------- Metrics & confusion matrix --------
     if len(gold_all) == 0:
         print("[WARN] No validation samples; skipping metrics.", flush=True)
         acc = p = r = f1 = 0.0
@@ -242,7 +233,6 @@ def main():
 
     print(f"[VAL] Acc={acc:.4f}  Prec={p:.4f}  Rec={r:.4f}  F1={f1:.4f}", flush=True)
 
-    # -------- Save summary --------
     meta = {
         "img_size": RESIZE_TO,
         "n_components": int(k),

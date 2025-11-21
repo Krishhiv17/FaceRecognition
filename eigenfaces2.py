@@ -1,4 +1,3 @@
-# ---------------- CONFIG ----------------
 DATA_ROOT      = "./indian_clean_closedset"
 OUT_DIR        = "./eigenfaces2_out_indian"
 RESIZE_TO      = 160            # grayscale target size (HxW)
@@ -7,24 +6,19 @@ BATCH_SIZE     = 128            # set 64 if memory is tight
 GALLERY_CHUNK  = 4096           # rows per chunk during cosine search & class pooling
 SEED           = 42
 
-# Preprocessing
 GAMMA          = 0.8            # try {None, 0.7, 0.8, 0.9}; None disables gamma
 USE_EQUALIZE   = True           # histogram equalization (toggle to A/B)
 
-# PCA / classifier options
 USE_WHITENING       = False     # start False (safer on messy data)
 WHITEN_VAR_FLOOR_FR = 1e-3      # variance floor as fraction of median var (if whitening True)
 
-# Evaluators (run any combination)
 EVAL_1NN        = True          # classic 1-NN cosine over the full gallery
 EVAL_CENTROIDS  = False         # cosine vs per-ID mean (can hurt on multi-modal classes)
 EVAL_CLASS_MAX  = True          # cosine per class via max over gallery members
 TOPM_CLASS_AVG  = 3             # set None for pure max; or small int (e.g., 3 or 5) to avg top-M
 
-# Optional robustness (off by default to keep it fast)
 USE_FLIP_AVG_G  = False         # flip-avg gallery projections
 USE_FLIP_AVG_Q  = False         # flip-avg query projections
-# ---------------------------------------
 
 import io, os, gc, json, math, pickle, time
 from pathlib import Path
@@ -41,7 +35,6 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support, cla
 
 rng = np.random.default_rng(SEED)
 
-# ---------------- utils ----------------
 def _progress(stage, done, total, start_t, every=2000):
     if done % every == 0 or done == total:
         dt = max(1e-6, time.time() - start_t)
@@ -116,7 +109,6 @@ def save_eigenfaces_grid(components: np.ndarray, H: int, W: int, out_path: Path,
     plt.figure(figsize=(6,6)); plt.axis('off'); plt.imshow(grid, cmap='gray')
     plt.tight_layout(pad=0); plt.savefig(out_path, dpi=200, bbox_inches='tight'); plt.close()
 
-# --------------- main ----------------
 def main():
     np.random.seed(SEED)
 
@@ -142,7 +134,6 @@ def main():
     H = W = RESIZE_TO
     d = H * W
 
-    # -------- Pass 1: global mean on TRAIN --------
     print("[stage] pass 1/3: computing global mean (train)", flush=True)
     count = 0
     mean_vec = np.zeros((d,), dtype=np.float64)
@@ -159,7 +150,6 @@ def main():
     mean_vec = (mean_vec / count).astype(np.float32)
     print("[done ] mean", flush=True)
 
-    # -------- Pass 2: IncrementalPCA fit on centered TRAIN --------
     print("[stage] pass 2/3: fitting IncrementalPCA (train)", flush=True)
     effective_nc = max(1, min(N_COMPONENTS, count - 1))
     if BATCH_SIZE < effective_nc:
@@ -178,7 +168,6 @@ def main():
     k = ipca.n_components_
     print(f"[done ] IPCA trained with k={k} components.", flush=True)
 
-    # -------- Whitening vector with CLAMP (optional) --------
     if USE_WHITENING:
         ev = ipca.explained_variance_.astype(np.float32)  # (k,)
         med = np.median(ev)
@@ -189,7 +178,6 @@ def main():
     else:
         whiten_vec = None
 
-    # -------- Pass 3: project TRAIN (gallery) to eigenspace --------
     print("[stage] pass 3/3: projecting TRAIN to eigenspace (memmap)", flush=True)
     gallery_dat  = out_dir / "gallery_proj.dat"
     gallery_json = out_dir / "gallery_proj.json"
@@ -238,11 +226,9 @@ def main():
     save_eigenfaces_grid(ipca.components_, H, W, out_dir / "eigenfaces_grid.png", k_show=min(16, k))
     print("[done ] gallery memmap & artifacts saved", flush=True)
 
-    # -------- Open gallery + labels --------
     gallery_mm = memmap_open(gallery_dat)
     gal_labels = np.load(labels_path, allow_pickle=True)
 
-    # -------- Optionally build centroids --------
     centroids = None
     centroid_labels = None
     if EVAL_CENTROIDS:
@@ -268,7 +254,6 @@ def main():
         centroid_labels = np.array(labels_unique, dtype=object)
         print("[done ] centroids ready", flush=True)
 
-    # -------- Build per-class index lists (for class-max/top-M) --------
     class_ix_arrays = None
     class_names = None
     if EVAL_CLASS_MAX:
@@ -280,7 +265,6 @@ def main():
         class_ix_arrays = [np.array(sorted(class_indices[n]), dtype=np.int64) for n in class_names]
         print(f"[stage] class-max evaluator: {len(class_names)} classes", flush=True)
 
-    # -------- Helpers to project queries --------
     def project_queries(p_batch_imgs: List[np.ndarray]) -> np.ndarray:
         if USE_FLIP_AVG_Q:
             Qs = []
@@ -301,7 +285,6 @@ def main():
             if USE_WHITENING: Q *= whiten_vec
             return l2_normalize_rows(Q)
 
-    # -------- Evaluators --------
     def eval_1nn():
         preds, gold = [], []
         first_print = False
@@ -381,7 +364,6 @@ def main():
             del imgs, Q, class_scores; gc.collect()
         return gold, preds
 
-    # -------- Run evaluations --------
     results = {}
     if EVAL_1NN:
         print("[stage] evaluating 1-NN cosine ...", flush=True)
@@ -407,7 +389,6 @@ def main():
         results["CLSMAX"] = {"acc": acc, "prec": p, "rec": r, "f1": f1}
         print(f"[CLSMAX] Acc={acc:.4f} Prec={p:.4f} Rec={r:.4f} F1={f1:.4f}", flush=True)
 
-    # pick best for confusion matrix / summary
     if results:
         best_key = max(results, key=lambda k: results[k]["acc"])
         best_stats = results[best_key]
@@ -423,7 +404,6 @@ def main():
         print("[WARN] No evaluation selected.", flush=True)
         y_true, y_pred = [], []
 
-    # -------- Confusion matrix for best model --------
     if len(y_true) == 0:
         print("[WARN] No validation samples; skipping metrics/CM.", flush=True)
     else:
@@ -438,7 +418,6 @@ def main():
         plt.colorbar(); plt.tight_layout()
         plt.savefig(out_dir / "confusion_matrix.png", dpi=200); plt.close(fig)
 
-    # -------- Save summary --------
     meta = {
         "img_size": RESIZE_TO,
         "n_components": int(k),

@@ -1,25 +1,3 @@
-"""
-beyond_raw_accuracy.py
-Evaluate face recognition "beyond raw accuracy" in 5 buckets:
-1) Lighting changes, 2) Image quality, 3) Occlusions, 4) Explainability (occlusion sensitivity),
-5) Bias analysis (per-attribute subgroup metrics).
-
-Layout expected:
-  DATA_ROOT/
-    train/<identity>/*.jpg|png|...
-    val/<identity>/*.jpg|png|...
-
-Outputs:
-  OUT_DIR/
-    baseline_metrics.json / .csv
-    bucket_metrics.json   / .csv        (per bucket, per condition, plus Δ from baseline)
-    examples/heatmaps_*.png             (explainability)
-    grids/occlusion_examples.png        (quick occlusion sanity grid)
-"""
-
-# =======================
-# ======  CONFIG  =======
-# =======================
 DATA_ROOT     = "./indian_clean_closedset"    # train/val folders inside
 OUT_DIR       = "./beyond_out"                # all artifacts here
 
@@ -47,9 +25,6 @@ PATCH_STRIDE       = 12
 ATTR_FILE     = None  # e.g., "./celeba/list_attr_celeba.csv" or "./attributes.csv"
 ATTR_COLUMN   = "Male" # For CelebA; ignored for custom attributes.csv (which uses 'group')
 
-# =======================
-# ======  IMPORTS  ======
-# =======================
 import os, io, gc, json, csv, math, time, random, hashlib
 from pathlib import Path
 from typing import List, Tuple, Dict, Optional
@@ -66,9 +41,6 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support
 
 np.random.seed(RANDOM_SEED); random.seed(RANDOM_SEED)
 
-# =======================
-# ======  DATA I/O  =====
-# =======================
 VALID_EXT = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 def list_imgs(root: Path) -> Tuple[List[Path], List[str], List[str]]:
@@ -93,9 +65,6 @@ def center_crop_to_square(img: Image.Image) -> Image.Image:
 def pil_hflip(im: Image.Image) -> Image.Image:
     return im.transpose(Image.FLIP_LEFT_RIGHT)
 
-# ==========================
-# ======  BACKBONES   ======
-# ==========================
 class FaceNetEmbedder:
     """FaceNet InceptionResnetV1 (facenet-pytorch, pretrained='vggface2')."""
     def __init__(self, size=160):
@@ -163,9 +132,6 @@ def build_embedder(name: str):
     emb = FaceNetEmbedder(size=SIZE_FACENET)
     return "facenet_vggface2", emb, SIZE_FACENET, BATCH_FACENET
 
-# =========================================
-# ======  EMBEDDING / INFERENCE CORE  =====
-# =========================================
 def embed_paths(paths: List[Path], embedder, batch: int, flip: bool) -> np.ndarray:
     N = len(paths)
     embs = None
@@ -197,9 +163,6 @@ def eval_knn1(Ztr, y_tr, Zva, y_va) -> Dict[str,float]:
     p, r, f1, _ = precision_recall_fscore_support(y_va, pred, average='weighted', zero_division=0)
     return {"acc":float(acc), "prec":float(p), "rec":float(r), "f1":float(f1)}
 
-# =======================================
-# ======  PERTURBATION FUNCTIONS   ======
-# =======================================
 def adjust_brightness(img: Image.Image, factor: float) -> Image.Image:
     return ImageEnhance.Brightness(img).enhance(factor)
 
@@ -244,9 +207,6 @@ def simulate_occlusion(img: Image.Image, mode: str = "lower_strip") -> Image.Ima
     else:
         return img
 
-# ===========================================
-# ======  EXPLAINABILITY (SALIENCY)   =======
-# ===========================================
 def occlusion_sensitivity_map(img: Image.Image, embedder, gallery_centroids: np.ndarray,
                               patch=24, stride=12) -> np.ndarray:
     """
@@ -290,17 +250,7 @@ def overlay_heatmap(img: Image.Image, heat: np.ndarray, patch=24, stride=12, alp
     out = np.clip(out*255.0, 0, 255).astype(np.uint8)
     return Image.fromarray(out)
 
-# =======================================
-# ======  BIAS (SUBGROUP) METRICS  ======
-# =======================================
 def read_attributes_map(attr_file: str) -> Optional[Dict[str, str]]:
-    """
-    Supports:
-      - CelebA list_attr_celeba.csv: columns [image_id, 40 attributes ...], values -1/1
-        We use ATTR_COLUMN to map to groups ('pos'/'neg').
-      - Custom attributes.csv: 'image,group'
-    Returns dict: filename -> group_name
-    """
     if attr_file is None or not Path(attr_file).exists():
         return None
     attr_file = Path(attr_file)
@@ -369,9 +319,6 @@ def subgroup_metrics(val_paths: List[Path], val_labels: List[str], classes: List
         results[g] = {"acc":float(acc), "prec":float(p), "rec":float(r), "f1":float(f1), "n":int(len(paths_g))}
     return results
 
-# =======================================
-# ======  MAIN EXPERIMENT SCRIPT   ======
-# =======================================
 def main():
     out_dir = Path(OUT_DIR); out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir/"examples").mkdir(exist_ok=True, parents=True)

@@ -1,27 +1,3 @@
-"""
-crowd_recognizer.py
-Multi-face (crowd) recognition over group photos using your closed-set gallery.
-
-Expected layout:
-  DATA_ROOT/
-    train/<identity>/*.jpg|png|...
-    val/<identity>/*.jpg|png|...
-  crowd_input/
-    *.jpg|jpeg|png...
-
-Outputs (OUT_DIR):
-  annotated/*.jpg       - crowd images with boxes + labels
-  <image>.json          - per-image detections (boxes, scores, top-2 matches)
-  crowd_results.csv     - one row per detected face (for spreadsheets)
-
-Notes:
-  - Defaults to FaceNet (facenet-pytorch). If insightface is installed,
-    you can set BACKBONE = "arcface_r100".
-  - MTCNN face detector is run on CPU to avoid Apple MPS pooling bug.
-  - Unknown threshold is a cosine similarity cutoff; tune for your data.
-"""
-
-# ================== CONFIG ==================
 DATA_ROOT        = "./indian_clean_closedset"   # your closed-set data (train/val)
 CROWD_INPUT_DIR  = "./crowd_input"              # folder of group photos
 OUT_DIR          = "./crowd_out"
@@ -44,7 +20,6 @@ UNKNOWN_THRESHOLD = 0.38                        # cosine threshold; < thresh => 
 
 # Detection speed tweak
 MAX_SIDE_FOR_DET  = 2048                        # shrink large images before MTCNN (keeps aspect)
-# ============================================
 
 import os, io, gc, json, csv, time, random, hashlib, imghdr
 from pathlib import Path
@@ -55,6 +30,10 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 import numpy as np
 from PIL import Image, ImageFile, ImageDraw
 ImageFile.LOAD_TRUNCATED_IMAGES = True
+
+import torch
+from torchvision import transforms
+from facenet_pytorch import InceptionResnetV1
 
 np.random.seed(RANDOM_SEED); random.seed(RANDOM_SEED)
 
@@ -72,7 +51,6 @@ def list_imgs(root: Path) -> Tuple[List[Path], List[str], List[str]]:
     return paths, labels, classes
 
 def robust_open(path: Path) -> Optional[Image.Image]:
-    """Return RGB PIL.Image or None if unreadable/corrupt/non-image."""
     try:
         if path.stat().st_size == 0:
             return None
@@ -126,16 +104,9 @@ def draw_box_with_label(img: Image.Image, box, label: str, score: float, color=(
     return img
 
 
-# ---------- backbones (lazy imports) ----------
 class FaceNetEmbedder:
-    """
-    FaceNet InceptionResnetV1 (facenet-pytorch, pretrained='vggface2').
-    Uses MPS on Apple Silicon if available (big speed win), else CUDA, else CPU.
-    """
     def __init__(self, size=160):
-        import torch
-        from torchvision import transforms
-        from facenet_pytorch import InceptionResnetV1
+        
         self.torch = torch
         if torch.backends.mps.is_available():
             self.device = torch.device("mps")
@@ -160,9 +131,6 @@ class FaceNetEmbedder:
         return l2norm(z)
 
 class ArcFaceEmbedder:
-    """
-    ArcFace (insightface, arcface_r100_v1) via onnxruntime; runs on CPU/CoreML.
-    """
     def __init__(self, size=112):
         try:
             from insightface import model_zoo
@@ -193,11 +161,7 @@ def build_embedder(name: str):
     return "facenet_vggface2", emb, FACENET_SIZE
 
 
-# ---------- detector (MTCNN on CPU) ----------
 class FaceDetectorAligner:
-    """
-    facenet_pytorch.MTCNN for detection + alignment; device='cpu' to avoid MPS pooling bug.
-    """
     def __init__(self, out_size: int):
         from facenet_pytorch import MTCNN
         self.mtcnn = MTCNN(
@@ -210,9 +174,6 @@ class FaceDetectorAligner:
         self.size = out_size
 
     def __call__(self, img: Image.Image):
-        """
-        Returns list of aligned PIL crops, list of boxes (x1,y1,x2,y2), and detection probs.
-        """
         boxes, probs = self.mtcnn.detect(img)
         if boxes is None or len(boxes) == 0:
             return [], [], []
@@ -225,12 +186,7 @@ class FaceDetectorAligner:
         return pil_faces, boxes, probs
 
 
-# ---------- gallery building / loading ----------
 def try_load_cached_gallery(cache_dir: Path, preferred_name: str):
-    """
-    Try to load a cached train embedding file (emb_<backbone>_*_train.npy) and its meta JSON
-    from your deep baseline run. If not found/usable, return None.
-    """
     if cache_dir is None or not cache_dir.exists():
         return None
     cands = sorted(cache_dir.glob(f"emb_{preferred_name}_*_train.npy"),
@@ -255,10 +211,6 @@ def try_load_cached_gallery(cache_dir: Path, preferred_name: str):
         return None
 
 def embed_gallery_from_train(data_root: Path, embedder, resize_to: int, flip: bool):
-    """
-    Compute gallery embeddings directly from DATA_ROOT/train.
-    Returns Ztr, tr_labels(list), classes(list).
-    """
     tr_paths, tr_labels, classes = list_imgs(data_root/"train")
     embs = []
     for s in range(0, len(tr_paths), BATCH_EMBEDS):
@@ -284,7 +236,6 @@ def embed_gallery_from_train(data_root: Path, embedder, resize_to: int, flip: bo
     return Ztr, tr_labels, classes
 
 
-# ---------- main ----------
 def main():
     out_dir = Path(OUT_DIR); out_dir.mkdir(parents=True, exist_ok=True)
     ann_dir = out_dir/"annotated"; ann_dir.mkdir(exist_ok=True, parents=True)
